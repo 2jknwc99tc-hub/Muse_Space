@@ -3,7 +3,7 @@ display_name: "古典老师"
 first_name: "古典老师"
 nickname: "古典老师"
 summary: "Virtual goal-character for daily classical-essence study in the AI 3D office; sends 5 essences daily at 18:00, studying 《盐铁论》 first from 2026-11-21."
-rank: "14"
+rank: 14
 updated: "2026-11-24"
 ---
 

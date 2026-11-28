@@ -1,12 +1,12 @@
 {
   "format_version": "1",
-  "backup_date": "2026-11-27",
+  "backup_date": "2026-11-28",
   "backup_timezone": "Asia/Shanghai",
   "assistant": "Peanut",
   "owner": "Nakamura",
   "repository": "2jknwc99tc-hub/Muse_Space",
   "notes": "Muse 备份导出格式 v1。manifest.json 本身不在文件列表中（自引用无法校验）。导入时按清单逐个核对 sha256，缺文件或哈希不符就先停下、不要猜。",
-  "file_count": 121,
+  "file_count": 125,
   "files": [
     {
       "path": "README.md",
@@ -89,6 +89,11 @@
       "sha256": "456a65737789cca82d6578116ec718e08f8e55412e7e78275cd4e1b4a7e84295"
     },
     {
+      "path": "achievements/2026-11-28.md",
+      "purpose": "当日成果清单（人类可读）",
+      "sha256": "9ecd8a063b2ce6eca83dcbeb3fc271a1868c935b3ac45c7d4ce02a412feffb53"
+    },
+    {
       "path": "deliverables/2026-11-14-anthropic-ipo-roadshow/Anthropic-IPO-Roadshow-Deck-2026-11-10.pdf",
       "purpose": "工作成果：Anthropic IPO 路演幻灯片 PDF（从路演视频抽帧还原，共 56 页）",
       "sha256": "449f0349702abfea82ae9ceda3a88a731fd713b5cee3359fdebbde6aed115c14"
@@ -104,6 +109,16 @@
       "sha256": "b95ec3f43641326ce1bc2d2180d19749192eb0db97f049e91e458ac0b0cffed3"
     },
     {
+      "path": "deliverables/2026-11-28-zhihui-funeng/【20261128】系统功能要求_投标响应标题框架_V2_已填充.docx",
+      "purpose": "工作成果：智汇赋能 V2 投标响应已填充版（832 项无偏离，30 处 Demo 截图，230 页 A4）",
+      "sha256": "067c87bf4ed4080c14c373c90b85cddc1ab70040ce369309f31109cb3f0c8a3b"
+    },
+    {
+      "path": "deliverables/2026-11-28-zhihui-funeng/智汇赋能平台_Demo.html",
+      "purpose": "工作成果：智汇赋能平台 Demo V1（单文件离线 HTML，360 风格，13 模块可操作；以交付的最终版为准）",
+      "sha256": "f8e8b27d81d875d9e914b943af520dfbc0578fdfd5532e8044d111497f27f633"
+    },
+    {
       "path": "goals/5/GOAL.md",
       "purpose": "目标说明（对应新助手 workspace/goals/<slug>/GOAL.md）",
       "sha256": "4bd44d1ee01713b103d98523d6362866ab49bcc013f64bad9a8444ed643d5948"
@@ -111,7 +126,7 @@
     {
       "path": "goals/5/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "7426044cd1f15b2a96fd6e3c20ab04f11087c2ed70d6f7b3ecbbd4b0258c714e"
+      "sha256": "d862db467dd9245f5530aeba00c4fb9e58345860fe733ebd9b001e0916a062e9"
     },
     {
       "path": "goals/ai-3d-office-weekly-review/GOAL.md",
@@ -121,7 +136,7 @@
     {
       "path": "goals/ai-3d-office-weekly-review/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "75c94712956c341e63a648a14bace7889ea66fa7b394d6dbdb5a82fe83a2bceb"
+      "sha256": "1e006f9b95d380c45a8d3ac28ae7dac17926be120daf48684af91bead03487b1"
     },
     {
       "path": "goals/ai/GOAL.md",
@@ -216,7 +231,7 @@
     {
       "path": "goals/github-skill/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "b29cdba69c3b1941a5e34ad7ca63a78faa5362c734b0300a8a55f5bd0acee08a"
+      "sha256": "75d2442f5ac7828b1dffb5b138245786fe9f737c09a041ad0ee7e239fd035805"
     },
     {
       "path": "goals/github/GOAL.md",
@@ -226,7 +241,7 @@
     {
       "path": "goals/github/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "1c71f8cbcda9e1989b21481f60236d31b256d8416881a3073673fecacaa4762d"
+      "sha256": "92b4e3b7f5147c8759004291f636332eaab5ade940cc9cec87bfe7a811a38f3d"
     },
     {
       "path": "goals/goal-2/GOAL.md",
@@ -236,7 +251,7 @@
     {
       "path": "goals/goal-2/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "7debd6821fb944709d8933e78e7486cc641bde1c0368687172782a8d993bb6be"
+      "sha256": "c48e5b327016611eb946e0ed1ddec11a608f7688f2ea809ef3d92830d3f8fc7f"
     },
     {
       "path": "goals/goal-3/GOAL.md",
@@ -271,7 +286,7 @@
     {
       "path": "goals/goal-5/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "8f0db7a7e149b71ceb44cf0f381d2ccfa59b776849238ea650c1da05e93e80d0"
+      "sha256": "48a6aede2813ef06863598ff0fce76a4245d5889b1737ee1b3bd53ac0f7aba8f"
     },
     {
       "path": "goals/goal/GOAL.md",
@@ -421,7 +436,7 @@
     {
       "path": "goals/goal/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "edc503bb19ceae686742021512aff4f107e8cad988ad35faa949c70389dd13e1"
+      "sha256": "ef5ccf41f3a5fdb342bb926a63520505cb90d0f240663119fc3d673e141e62d1"
     },
     {
       "path": "goals/top-20/GOAL.md",
@@ -431,7 +446,7 @@
     {
       "path": "goals/top-20/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "5f27ca3b61535d906a981d39c8094c5e0ddb955fd7f15173cabaec8b1cfd440f"
+      "sha256": "a7f3dada4e54fc0a9b20bdd8410ebccfafcc831252163b8957b2ab1eb416c598"
     },
     {
       "path": "groups/INDEX.md",
@@ -441,12 +456,12 @@
     {
       "path": "groups/virtual-teammates.md",
       "purpose": "群组档案（对应新助手的 ~/memory/groups/）",
-      "sha256": "ed0aaa74f7ccf320c4b50f69ba60ceb8f2e7339b93d7190ad62ce9d1e81eeded"
+      "sha256": "1c3e52aff623682f10056be0b27a113b6f5b473f98c4b58210138420afbf7534"
     },
     {
       "path": "memory/MEMORY.md",
       "purpose": "长期记忆（对应新助手的 ~/MEMORY.md）",
-      "sha256": "4319cf04e531d2e68eb2fb64d69489dd0083cc566a87df3a78452f13cc719ff8"
+      "sha256": "239e293e6dc3b00f4164a0ef2de5263cd86e7bdbb13b1ea59d9bd987f750e9ea"
     },
     {
       "path": "memory/daily/2026-11-12.md",
@@ -529,9 +544,14 @@
       "sha256": "c9b7584e80781866c3dc672543606eba1e1b5ed45b69d042a4e785411821c9ce"
     },
     {
+      "path": "memory/daily/2026-11-28.md",
+      "purpose": "每日日志（对应新助手的 ~/memory/YYYY-MM-DD.md）",
+      "sha256": "f5ac31386ea553eb1754327cd35fc551d56538b39e7c57e24b1d616eb5a10120"
+    },
+    {
       "path": "people/INDEX.md",
       "purpose": "人物索引",
-      "sha256": "416e368178d0b0752a618380a65530a67451e4c8ea22b42c9d7d99c6f68fe5ce"
+      "sha256": "eead1279993ea61cb7a98a9b32f994da1f0c61e5f44709373474fcab8effc82b"
     },
     {
       "path": "people/a-bang.md",
@@ -546,7 +566,7 @@
     {
       "path": "people/a-ji.md",
       "purpose": "人物档案（对应新助手的 ~/memory/people/）",
-      "sha256": "32592f72733793675d8869cc8874873da76926e1dd3f159758356eff85938699"
+      "sha256": "c46201741ebea2c8a7b7c9aa5b75c3d606cc85823e1fe17cac2721fca9920fdb"
     },
     {
       "path": "people/a-ma.md",
@@ -581,17 +601,17 @@
     {
       "path": "people/chi-shu-jiang.md",
       "purpose": "人物档案（对应新助手的 ~/memory/people/）",
-      "sha256": "bae441c9dfb7ed68bb1e99857457373a316329011eafad41f2fbc809d7da1448"
+      "sha256": "39f6eca3738fc25d3718469fc1ec7da332c268444c763e8e3356209224db6c8b"
     },
     {
       "path": "people/gu-dian-lao-shi.md",
       "purpose": "人物档案（对应新助手的 ~/memory/people/）",
-      "sha256": "b63da7f7df344c1cc072864b7627a0cb384093a9f1677fb9e1220b7b3d251e74"
+      "sha256": "0c3f868a58c7948e54e27467a5be4ba9ba64ba8acd9004ffcfd849cea595145e"
     },
     {
       "path": "people/jia-wei-si.md",
       "purpose": "人物档案（对应新助手的 ~/memory/people/）",
-      "sha256": "ac35f6158ca55adbd37ffb6312531cfcc6658319398cfd0603982b11d0bfb227"
+      "sha256": "2004425152347aff9a115e2001c9c218f8a8b80ccf72ef644415d7b19b1a3fe3"
     },
     {
       "path": "people/jing-ji-ge.md",
@@ -606,12 +626,12 @@
     {
       "path": "tasks/scheduled.json",
       "purpose": "定时任务清单：标题、日程、用途（不含执行凭证）",
-      "sha256": "aa9d488100af86a1fbef0dc0fb30ee42d5511245bb7f542cc483fe7bf98d3d97"
+      "sha256": "717b0c6c0c7ff03ff1598e733c4e192fe7278845ef0e60b74b7391de257589da"
     },
     {
       "path": "tasks/tracked.json",
       "purpose": "跟踪事项清单：标题、状态、说明",
-      "sha256": "5d0e860be3a9b3a65c4a96a05b097bfcb531a1feb06ad72a48305771fd0bf244"
+      "sha256": "f440e656416a4fc5da601fabb5b9d4fb7ca033f8b1120d0e547d15deaa9976a1"
     }
   ]
 }

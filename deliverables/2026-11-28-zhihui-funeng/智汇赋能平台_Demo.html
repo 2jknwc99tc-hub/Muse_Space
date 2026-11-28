@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>智汇赋能平台 · 功能演示（离线交互版）</title>
+<style>
+:root{--blue:#2f7cf6;--blue-d:#1f6ae0;--blue-l:#e8f1fe;--bg:#eef2f8;--card:#fff;--ink:#1f2d3d;--ink2:#3d4e63;--mut:#8492a6;--line:#e6ebf2;--orange:#f5a623;--green:#19be6b;--red:#ed4014;--amber:#ff9900;--pink:#fff1f0;--radius:10px;--shadow:0 1px 4px rgba(16,24,40,.07)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scrollbar-gutter:stable}
+body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.55}
+a{color:var(--blue);text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+input,select,textarea{font-family:inherit;font-size:14px;color:var(--ink)}
+/* ===== 顶栏（360 控制台风格） ===== */
+.topbar{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 6px rgba(16,24,40,.08)}
+.topbar-in{max-width:1280px;margin:0 auto;height:56px;display:flex;align-items:center;gap:26px;padding:0 20px}
+.logo{display:flex;align-items:center;gap:9px;font-size:19px;font-weight:700;color:var(--ink);white-space:nowrap;cursor:pointer}
+.logo-mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#3a8bfd,#1f6ae0);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;box-shadow:0 2px 6px rgba(47,124,246,.35)}
+.logo small{font-size:11px;color:var(--mut);font-weight:400;display:block;line-height:1.1}
+.nav{display:flex;align-items:center;gap:2px;height:56px}
+.nav button{border:0;background:none;font-size:15px;color:var(--ink2);padding:0 14px;height:56px;position:relative}
+.nav button:hover{color:var(--blue)}
+.nav button.active{color:var(--blue);font-weight:600}
+.nav button.active::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--blue)}
+.top-search{margin-left:auto;display:flex;align-items:center}
+.top-search input{width:210px;height:34px;border:1px solid var(--line);border-radius:17px;padding:0 12px 0 32px;background:#f5f8fc url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="%238492a6" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>') no-repeat 11px center;outline:none}
+.top-search input:focus{border-color:var(--blue);background-color:#fff}
+.top-right{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid transparent;border-radius:6px;padding:7px 14px;font-size:14px;background:var(--blue);color:#fff;transition:.15s}
+.btn:hover{background:var(--blue-d)}
+.btn.ghost{background:#fff;border-color:#d5deea;color:var(--ink2)}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue)}
+.btn.warn{background:#fff;border-color:var(--orange);color:#e8890c}
+.btn.warn:hover{background:#fff7e8}
+.btn.link{background:none;border:0;color:var(--blue);padding:4px 6px}
+.btn.link:hover{text-decoration:underline}
+.btn.danger{background:#fff;border-color:#f3c1b5;color:var(--red)}
+.btn.sm{padding:4px 10px;font-size:13px;border-radius:5px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.icon-btn{width:34px;height:34px;border-radius:50%;border:0;background:#f5f8fc;color:var(--ink2);font-size:16px;position:relative}
+.icon-btn:hover{background:var(--blue-l);color:var(--blue)}
+.icon-btn .dot{position:absolute;top:5px;right:5px;width:8px;height:8px;border-radius:50%;background:var(--red);border:2px solid #fff}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#7db4fc,#2f7cf6);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;cursor:pointer}
+/* ===== 三栏布局 ===== */
+.wrap{max-width:1280px;margin:0 auto;padding:16px 20px 40px}
+.cols{display:grid;grid-template-columns:282px minmax(0,1fr) 302px;gap:16px;align-items:start}
+.col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px}
+.card h3{font-size:15px;font-weight:600;display:flex;align-items:center;gap:6px}
+.card h3 .more{margin-left:auto;font-size:12px;color:var(--mut);font-weight:400;cursor:pointer}
+.card h3 .more:hover{color:var(--blue)}
+.sub{font-size:12px;color:var(--mut);margin-top:2px}
+.hr{height:1px;background:var(--line);margin:12px -18px}
+/* 平台标识卡 */
+.brand-card{background:linear-gradient(160deg,#eaf3ff 0%,#fff 55%);border:1px solid #dbe9fd}
+.brand-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mut)}
+.brand-top b{color:var(--ink2);font-size:13px}
+.brand-top .cert{color:var(--blue);cursor:pointer}
+.brand-name{font-size:21px;font-weight:700;margin:12px 0 4px;display:flex;align-items:center;gap:6px}
+.brand-name .edit{font-size:14px;color:var(--mut);cursor:pointer}
+.brand-meta{font-size:13px;color:var(--ink2);display:flex;gap:14px;flex-wrap:wrap}
+.brand-meta .tag{font-size:11px;background:#e3edff;color:var(--blue-d);border-radius:4px;padding:1px 6px}
+.brand-actions{display:flex;gap:8px;margin-top:12px}
+.kv{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.kv:last-child{border-bottom:0}
+.kv .k{color:var(--mut)}
+.kv .v{font-weight:600}
+.kv .v .eye{cursor:pointer;color:var(--mut);margin-left:4px}
+/* 模块导航 */
+.mod-nav{display:flex;flex-direction:column;gap:2px}
+.mod-group{font-size:12px;color:var(--mut);padding:8px 4px 4px;font-weight:600}
+.mod-item{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:7px;border:0;background:none;text-align:left;font-size:13.5px;color:var(--ink2);width:100%}
+.mod-item:hover{background:#f2f7ff;color:var(--blue)}
+.mod-item.active{background:var(--blue-l);color:var(--blue-d);font-weight:600}
+.mod-item .no{font-size:11px;color:var(--mut);background:#f0f4fa;border-radius:4px;padding:0 5px}
+.mod-item.active .no{background:#fff;color:var(--blue-d)}
+/* 常用功能 */
+.func-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.func-grid button{border:1px solid var(--line);background:#fbfdff;border-radius:7px;padding:9px 6px;font-size:13px;color:var(--ink2)}
+.func-grid button:hover{border-color:var(--blue);color:var(--blue);background:#f2f7ff}
+/* KPI 行 */
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 0}
+.kpi{text-align:center;border-right:1px solid var(--line);cursor:pointer}
+.kpi:last-child{border-right:0}
+.kpi .n{font-size:24px;font-weight:700;color:var(--ink)}
+.kpi .l{font-size:12px;color:var(--mut);margin-top:2px}
+.kpi:hover .n{color:var(--blue)}
+/* 步骤 */
+.steps{display:flex;gap:0;margin:14px 0}
+.step{flex:1;text-align:center;position:relative;padding:0 8px}
+.step::before{content:"";position:absolute;top:15px;left:-50%;width:100%;height:2px;background:#dbe7f7;z-index:0}
+.step:first-child::before{display:none}
+.step .num{width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:700;position:relative;z-index:1;box-shadow:0 0 0 4px #fff}
+.step.done .num{background:var(--green)}
+.step .t{font-weight:600;margin-top:8px;font-size:13.5px}
+.step .d{font-size:12px;color:var(--mut);margin-top:2px}
+.center{text-align:center}
+/* 表格 */
+table.tbl{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+.tbl th{text-align:left;color:var(--mut);font-weight:500;padding:8px 10px;border-bottom:1px solid var(--line);background:#f8fafd;white-space:nowrap}
+.tbl td{padding:9px 10px;border-bottom:1px solid #f0f3f8;vertical-align:top}
+.tbl tr:hover td{background:#f8fbff}
+.tbl tr.sel td{background:var(--blue-l)}
+.tbl tr.clickable{cursor:pointer}
+/* 徽标 / 标签 */
+.badge{display:inline-block;font-size:12px;border-radius:4px;padding:1px 8px;line-height:1.7}
+.badge.green{background:#e6f7ee;color:#0a9d58}
+.badge.red{background:#fdecea;color:#d93025}
+.badge.amber{background:#fef3e2;color:#b26a00}
+.badge.blue{background:var(--blue-l);color:var(--blue-d)}
+.badge.gray{background:#f0f3f7;color:var(--mut)}
+.badge.purple{background:#f1eafd;color:#6a3fd4}
+.chip{display:inline-block;background:#f0f4fa;border-radius:12px;padding:2px 10px;font-size:12px;color:var(--ink2);margin:2px 4px 2px 0}
+.chip.hot{background:var(--blue-l);color:var(--blue-d)}
+.chip .x{cursor:pointer;color:var(--mut);margin-left:4px}
+/* 表单 */
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13px;color:var(--ink2);margin-bottom:5px}
+.field label .req{color:var(--red)}
+.field input[type=text],.field input[type=number],.field select,.field textarea{width:100%;border:1px solid #d5deea;border-radius:6px;padding:8px 10px;outline:none;background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(47,124,246,.12)}
+.field .hint{font-size:12px;color:var(--mut);margin-top:4px}
+.field .src{font-size:12px;color:var(--blue-d)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.checkline{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink2)}
+.checkline label{display:flex;align-items:center;gap:5px;cursor:pointer}
+/* 面板内标题 */
+.panel-t{font-size:14px;font-weight:600;margin:16px 0 8px;display:flex;align-items:center;gap:8px}
+.panel-t:first-child{margin-top:0}
+.panel-t .tagline{font-size:12px;color:var(--mut);font-weight:400}
+.note{background:#f6f9ff;border:1px solid #dbe9fd;border-radius:8px;padding:10px 12px;font-size:13px;color:var(--ink2)}
+.note.warn{background:#fff8ec;border-color:#fbe3b8}
+.note.err{background:#fdf0ee;border-color:#f6c9c0}
+.note.ok{background:#eafaf1;border-color:#bfe8d2}
+.note b{color:var(--ink)}
+/* tabs */
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.tabs button{border:0;background:none;padding:8px 12px;font-size:14px;color:var(--ink2);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.active{color:var(--blue);font-weight:600;border-bottom-color:var(--blue)}
+.tabs.sm button{font-size:13px;padding:6px 10px}
+/* 流程时间线 */
+.flow{position:relative;padding-left:22px}
+.flow::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:#dbe7f7}
+.flow-step{position:relative;padding:0 0 16px 12px}
+.flow-step::before{content:"";position:absolute;left:-20px;top:5px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.flow-step.done::before{background:var(--green);border-color:var(--green)}
+.flow-step.current::before{background:var(--blue);border-color:var(--blue);box-shadow:0 0 0 4px rgba(47,124,246,.18)}
+.flow-step .t{font-weight:600;font-size:13.5px}
+.flow-step .d{font-size:12.5px;color:var(--mut);margin-top:2px}
+/* 进度条 */
+.bar{height:8px;background:#edf1f7;border-radius:4px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--blue);border-radius:4px;transition:width .4s}
+.bar.green>i{background:var(--green)}
+.bar.amber>i{background:var(--amber)}
+/* 图谱 */
+.graph-wrap{border:1px solid var(--line);border-radius:8px;background:linear-gradient(180deg,#fbfdff,#f4f8fd);overflow:hidden}
+.graph-wrap svg{display:block;width:100%;height:auto}
+.gnode{cursor:pointer}
+.gnode circle{stroke:#fff;stroke-width:2}
+.gnode text{font-size:12px;fill:var(--ink)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+/* 弹窗 / 提示 */
+dialog{border:0;border-radius:12px;padding:0;width:min(680px,92vw);box-shadow:0 12px 40px rgba(16,24,40,.25)}
+dialog::backdrop{background:rgba(15,23,42,.45)}
+.dlg-h{display:flex;align-items:center;padding:16px 20px 0;font-size:16px;font-weight:600}
+.dlg-h .x{margin-left:auto;border:0;background:none;font-size:20px;color:var(--mut);cursor:pointer}
+.dlg-b{padding:14px 20px 20px;font-size:14px}
+#toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%);background:#1f2d3d;color:#fff;padding:10px 18px;border-radius:8px;font-size:14px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:80vw}
+#toast.error{background:#d93025}
+#toast.ok{background:#0a9d58}
+/* 右栏 */
+.promo{background:linear-gradient(120deg,#ffe9e7,#ffd9d4 55%,#ffeef2);border:1px solid #ffd2cc}
+.promo h3{color:#c81e1e;font-size:16px}
+.promo p{font-size:12.5px;color:#8a4b3f;margin:6px 0 10px}
+.promo .btn{background:#e5484d}
+.promo .btn:hover{background:#d13438}
+.empty{text-align:center;color:var(--mut);padding:26px 0 10px;font-size:13px}
+.empty .pic{font-size:40px;opacity:.55}
+.log-list{font-size:12.5px}
+.log-item{display:flex;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.log-item:last-child{border-bottom:0}
+.log-item .tm{color:var(--mut);white-space:nowrap}
+.log-item .tx b{color:var(--blue-d);font-weight:600}
+.todo-item{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.todo-item:last-child{border-bottom:0}
+.todo-item .go{margin-left:auto}
+/* 对比列 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.compare .box{border:1px solid var(--line);border-radius:8px;padding:12px;background:#fbfdff}
+.compare .box h4{font-size:13px;margin-bottom:6px}
+mark.hl{background:#ffe58f;border-radius:3px;padding:0 2px}
+mark.add{background:#c8f5d6;border-radius:3px;padding:0 2px}
+mark.del{background:#ffd6d0;text-decoration:line-through;border-radius:3px;padding:0 2px}
+/* 悬浮工具条 */
+.float-bar{position:fixed;right:14px;top:50%;transform:translateY(-50%);background:#fff;border-radius:10px;box-shadow:0 2px 12px rgba(16,24,40,.14);display:flex;flex-direction:column;padding:6px;gap:2px;z-index:40}
+.float-bar button{width:36px;height:36px;border:0;background:none;border-radius:8px;font-size:17px;color:var(--ink2)}
+.float-bar button:hover{background:var(--blue-l);color:var(--blue)}
+/* 模拟扫描件 */
+.scan{border:1px solid #d8dee8;border-radius:8px;background:repeating-linear-gradient(0deg,#fff,#fff 26px,#f4f7fb 26px,#f4f7fb 27px);padding:16px;position:relative;overflow:hidden}
+.scan::after{content:"扫描件 · 300dpi";position:absolute;right:10px;top:8px;font-size:11px;color:var(--mut)}
+.scan .stamp{position:absolute;right:22px;bottom:16px;width:92px;height:92px;border:3px solid rgba(213,48,37,.55);border-radius:50%;color:rgba(213,48,37,.75);display:flex;align-items:center;justify-content:center;font-size:12px;transform:rotate(-12deg);text-align:center;line-height:1.4}
+.scan h4{font-size:15px;margin-bottom:8px}
+.scan p{font-size:13px;color:var(--ink2)}
+.scan .blur{color:#9aa7b8}
+/* 问询气泡 */
+.chat-bubble{background:#f2f7ff;border:1px solid #dbe9fd;border-radius:10px 10px 10px 2px;padding:10px 12px;font-size:13.5px;max-width:92%}
+.chat-bubble.me{background:#eef6ee;border-color:#cfe8d2;border-radius:10px 10px 2px 10px;margin-left:auto}
+.chat-row{display:flex;margin:8px 0}
+/* 状态灯 */
+.dot-ok{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:5px}
+.dot-bad{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:5px}
+.dot-warn{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amber);margin-right:5px}
+@media (max-width:1080px){.cols{grid-template-columns:240px minmax(0,1fr)}.col.right{display:none}.top-search{display:none}}
+/* 消息中心：宽高随视口收缩，列表独立滚动 */
+.message-trigger{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+#message-dialog{margin:auto;width:min(760px,calc(100vw - 24px));max-width:calc(100vw - 24px);height:min(680px,calc(100vh - 32px));height:min(680px,calc(100dvh - 32px));max-height:calc(100dvh - 32px);overflow:hidden}
+#message-dialog[open]{display:flex;flex-direction:column}
+#message-dialog .dlg-h{padding:16px 20px;flex-shrink:0;border-bottom:1px solid var(--line)}
+.message-content{display:flex;flex-direction:column;flex:1;min-height:0;padding:0 20px}
+.message-content .tabs{flex-shrink:0;margin:0}
+.message-list{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 0}
+.message-list .todo-item{padding:14px 0;align-items:flex-start}
+.message-list .todo-item>span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
+.message-list .go{white-space:nowrap;flex-shrink:0}
+.message-pagination{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0 16px;border-top:1px solid var(--line);font-size:13px;color:var(--mut);flex-shrink:0}
+.message-page-buttons{display:flex;align-items:center;gap:8px}
+@media(max-width:480px){#message-dialog .dlg-h{padding:12px 14px}.message-content{padding:0 14px}.message-content .tabs button{padding:10px 8px;font-size:13px}.message-pagination{gap:8px}.message-page-buttons{gap:4px}.message-page-buttons .btn{padding:5px 8px}}
+/* 知识资产卡片：按钮统一底部对齐 */
+.knowledge-assets>.note{display:flex;flex-direction:column;align-items:center;gap:4px}
+.knowledge-assets>.note>.btn{margin-top:auto;align-self:center;flex-shrink:0}
+.knowledge-assets>.note>.sub{margin-bottom:16px}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <div class="logo" data-action="nav" data-page="overview"><span class="logo-mark">智</span><span>智汇赋能平台<small>广州政务服务 · 离线演示</small></span></div>
+  <nav class="nav" id="topnav"></nav>
+  <div class="top-search"><input id="top-search" placeholder="搜索功能 / 接口 / 事项" aria-label="搜索"></div>
+  <div class="top-right">
+    <button class="icon-btn message-trigger" data-action="open-messages" title="消息" aria-label="消息" aria-haspopup="dialog" aria-controls="message-dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><span class="dot"></span></button>
+    <span class="avatar" title="平台管理员">管理</span>
+  </div>
+</div></header>
+
+<div class="wrap"><div class="cols">
+  <div class="col left">
+    <div class="card brand-card">
+      <div class="brand-top"><b>平台标识</b></div>
+      <div class="brand-name">广州政务服务智汇赋能平台 <span class="edit" data-action="demo-note" data-msg="演示：平台名称由管理端维护，此处不可编辑。">✎</span></div>
+      <div class="brand-meta"><span>130****9308 · 平台管理员</span><span class="tag">已授权</span></div>
+      <div class="hr"></div>
+      <div class="kv"><span class="k">运行模式</span><span class="v">受控接入 · 最小必要</span></div>
+      <div class="kv"><span class="k">本体版本</span><span class="v">v2.3.0（2026-11-20 生效）</span></div>
+      <div class="kv"><span class="k">今日调用</span><span class="v">1,284 次 · 成功率 99.2%</span></div>
+    </div>
+    <div class="card" id="modnav-card">
+      <h3>功能导航</h3>
+      <div class="mod-nav" id="modnav"></div>
+    </div>
+    <div class="card">
+      <h3>常用功能 <span class="more" data-action="demo-note" data-msg="演示：常用功能可在管理端自定义排序，此处为演示固定项。">编辑</span></h3>
+      <div class="func-grid">
+        <button data-action="nav" data-page="iface">接口目录</button>
+        <button data-action="nav" data-page="skill">技能匹配</button>
+        <button data-action="nav" data-page="ontology">本体建模</button>
+        <button data-action="nav" data-page="path">路径规划</button>
+        <button data-action="nav" data-page="premise">办事预填</button>
+        <button data-action="nav" data-page="reviewexec">智能审查</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="col center" id="view"></div>
+
+  <div class="col right">
+    <div class="card promo">
+      <h3>🎉 能力市场上新</h3>
+      <p>新增「电子证照核验接口」「印章识别技能」已完成受控接入，可直接引用到办事路径中。</p>
+      <button class="btn sm" data-action="nav" data-page="market">查看详情</button>
+    </div>
+    <div class="card">
+      <h3>操作日志 <span class="more" data-action="clear-log">清空</span></h3>
+      <div class="log-list" id="op-log"></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="float-bar">
+  <button data-action="scroll-top" title="回到顶部">↑</button>
+  <button data-action="reset-demo" title="重置演示数据">↻</button>
+  <button data-action="show-help" title="使用说明">?</button>
+</div>
+
+<dialog id="dlg"><div class="dlg-h"><span id="dlg-title"></span><button class="x" data-action="close-dialog">×</button></div><div class="dlg-b" id="dlg-body"></div></dialog>
+<dialog id="message-dialog" aria-labelledby="message-title"><div class="dlg-h"><span id="message-title">消息中心</span><button class="x" data-action="close-messages" aria-label="关闭消息中心">×</button></div><div class="message-content"><div class="tabs sm" id="message-tabs" aria-label="消息分类"></div><div class="message-list" id="message-list" aria-live="polite"></div><div class="message-pagination" id="message-pagination"></div></div></dialog>
+<div id="toast" hidden></div>
+
+<script>
+'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clone=x=>JSON.parse(JSON.stringify(x));
+let toastTimer;
+function toast(t,ok=false){clearTimeout(toastTimer);const el=$('#toast');el.textContent=t;el.className=ok?'ok':'';el.hidden=false;toastTimer=setTimeout(()=>el.hidden=true,ok?3000:4200)}
+function errToast(t){clearTimeout(toastTimer);const el=$('#toast');el.textContent=t;el.className='error';el.hidden=false;toastTimer=setTimeout(()=>el.hidden=true,6000)}
+function showDialog(title,html){$('#dlg-title').textContent=title;$('#dlg-body').innerHTML=html;const d=$('#dlg');if(!d.open)d.showModal()}
+function closeDialog(){const d=$('#dlg');if(d.open)d.close()}
+function btn(label,action,cls='',attrs=''){return `<button type="button" class="btn ${cls}" data-action="${action}" ${attrs}>${label}</button>`}
+function demoBtn(label,msg,cls=''){return `<button type="button" class="btn ${cls}" data-action="demo-note" data-msg="${esc(msg)}">${label}</button>`}
+function badge(text,cls='blue'){return `<span class="badge ${cls}">${esc(text)}</span>`}
+function panel(title,body,more=''){return `<div class="card" style="margin-bottom:16px"><h3>${title}${more?`<span class="more">${more}</span>`:''}</h3>${body}</div>`}
+function table(head,rows){return `<table class="tbl"><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`}
+function input(label,id,value='',type='text',attrs=''){return `<div class="field"><label>${label}</label><input id="${id}" type="${type}" value="${esc(value)}" ${attrs}></div>`}
+function select(label,id,options,value='',attrs=''){return `<div class="field"><label>${label}</label><select id="${id}" ${attrs}>${options.map(o=>`<option ${o===value?'selected':''}>${esc(o)}</option>`).join('')}</select></div>`}
+function nowTime(){return new Date().toLocaleTimeString('zh-CN',{hour12:false})}
+/* ================= 数据（演示数据，均取自应答框架口径） ================= */
+const INTERFACES=[
+ {id:'IF-001',name:'统一身份核验接口',use:'身份核验',items:['全部事项'],scope:'读 · 身份信息',pub:'市政务大数据中心',st:'已发布',desc:'核验办事人身份信息，返回核验结果与脱敏身份摘要。'},
+ {id:'IF-002',name:'电子证照查询接口',use:'证照查询、核验',items:['企业开办','食品经营许可','施工许可'],scope:'读 · 证照信息',pub:'市电子证照系统',st:'已发布',desc:'按证照类型与持有人查询电子证照照面字段。'},
+ {id:'IF-003',name:'办件状态查询接口',use:'事项状态查询',items:['全部事项'],scope:'读 · 办件状态',pub:'一窗综合受理审批系统',st:'已发布',desc:'查询办件当前环节、办理进度与结果。'},
+ {id:'IF-004',name:'材料提交接口',use:'提交材料',items:['企业开办','食品经营许可'],scope:'写 · 材料提交',pub:'统一在线申办系统',st:'已发布',desc:'将已确认的材料提交至原业务系统，写入类动作。'},
+ {id:'IF-005',name:'证照复用核验接口',use:'证照复用',items:['企业开办','医保参保登记'],scope:'读 · 证照核验结果',pub:'市电子证照系统',st:'已发布',desc:'复用历史证照并核验有效性，支撑材料免交。'},
+ {id:'IF-006',name:'统一支付接口',use:'费用缴纳',items:['施工许可','食品经营许可'],scope:'写 · 支付指令',pub:'市财政支付平台',st:'已发布',desc:'发起办事费用缴纳，写入类动作。'},
+ {id:'IF-007',name:'事项数据查询接口',use:'事项要素查询',items:['全部事项'],scope:'读 · 事项要素',pub:'市政务服务事项数据应用管理系统',st:'已发布',desc:'查询事项要素、受理条件与材料目录。'},
+ {id:'IF-008',name:'EMS物流查询接口',use:'证照寄送状态',items:['全部事项'],scope:'读 · 物流状态',pub:'广州邮政速递EMS系统',st:'受限',desc:'查询证照寄送物流状态，仅限已授权事项。'}];
+const SCENARIOS=[
+ {name:'企业经办',id:'统一身份：企业法人身份核验通过',perm:'事项权限：企业开办、食品经营许可',auth:'服务授权：材料提交、证照复用',can:['IF-001','IF-002','IF-003','IF-004','IF-005','IF-007']},
+ {name:'窗口受理',id:'统一身份：窗口工作人员身份核验通过',perm:'事项权限：全部受理事项',auth:'服务授权：材料核验、状态查询、结果承接',can:['IF-001','IF-002','IF-003','IF-005','IF-007','IF-008']},
+ {name:'跨部门协同',id:'统一身份：协同部门账号授权通过',perm:'事项权限：联办事项',auth:'服务授权：证照查询、状态同步',can:['IF-001','IF-002','IF-003','IF-007']}];
+const SKILLS=[
+ {id:'SK-01',name:'文字识别 OCR',types:['身份证','营业执照','申请表','证明文件'],problems:['文字不清','手写内容','模糊扫描'],out:['全文文本','结构化字段'],score:'',why:'对证照与表格类材料识别准确率高，支持手写体。'},
+ {id:'SK-02',name:'版面解析',types:['申请表','合同','多页材料'],problems:['版面复杂','多栏表格','多页'],out:['版面结构','表格还原'],score:'',why:'还原多栏、多表版面结构，保持字段与表格对应关系。'},
+ {id:'SK-03',name:'字段提取',types:['申请表','营业执照','身份证'],problems:['字段缺失','字段错位','需结构化'],out:['结构化字段'],score:'',why:'按事项要素抽取关键字段，直接对接表单。'},
+ {id:'SK-04',name:'印章识别与遮挡修复',types:['营业执照','证明文件','合同'],problems:['印章遮挡','印章重叠'],out:['印章区域还原','遮挡字段补全'],score:'',why:'识别印章区域并修复被遮挡的文字字段。'},
+ {id:'SK-05',name:'证照比对核验',types:['营业执照','身份证','许可证'],problems:['证照存疑','需核验真伪'],out:['核验结果'],score:'',why:'与证照库比对，输出真伪与有效性核验结果。'},
+ {id:'SK-06',name:'材料分类打标',types:['批量材料','证明文件'],problems:['批量','分类不清'],out:['分类标签'],score:'',why:'批量材料自动分类并打标，便于归档与复用。'},
+ {id:'SK-07',name:'倾斜纠正与图像增强',types:['申请表','证明文件','扫描件'],problems:['倾斜','模糊扫描','对比度低'],out:['修正后图像'],score:'',why:'纠正倾斜、增强对比度，提升后续识别效果。'}];
+const ONTO=[
+ {type:'政务事项',color:'#2f7cf6',attrs:[['事项编码','字符串','必填，唯一','内部'],['事项名称','字符串','必填','公开'],['主管部门','字符串','必填','公开'],['办理时限','整数（工作日）','≥0','公开'],['适用情形','枚举','多值','公开']]},
+ {type:'办事情形',color:'#19be6b',attrs:[['情形编码','字符串','必填，唯一','内部'],['情形名称','字符串','必填','公开'],['主体条件','文本','可空','公开'],['适用区域','枚举','多值','公开']]},
+ {type:'申请材料',color:'#ff9900',attrs:[['材料编码','字符串','必填，唯一','内部'],['材料名称','字符串','必填','公开'],['材料类型','枚举','原件/复印件','公开'],['必要性','枚举','必要/容缺','公开'],['有效期','日期','可空','内部']]},
+ {type:'办事人',color:'#6a3fd4',attrs:[['主体类型','枚举','自然人/法人','内部'],['姓名/名称','字符串','必填','敏感'],['证件号码','字符串','加密存储','敏感'],['联系电话','字符串','必填','敏感']]},
+ {type:'电子证照',color:'#0aa7a0',attrs:[['证照类型','枚举','必填','公开'],['证照编号','字符串','必填，唯一','内部'],['持有人','字符串','必填','敏感'],['有效期至','日期','必填','公开'],['签发机关','字符串','必填','公开']]},
+ {type:'政策依据',color:'#d93025',attrs:[['法规名称','字符串','必填','公开'],['条款编号','字符串','必填','公开'],['生效状态','枚举','现行/失效','公开'],['原文位置','字符串','必填','公开']]},
+ {type:'审查要点',color:'#b26a00',attrs:[['要点编码','字符串','必填，唯一','内部'],['要点名称','字符串','必填','公开'],['核对对象','字符串','必填','公开'],['依据条款','字符串','必填','公开'],['风险等级','枚举','高/中/低','内部']]},
+ {type:'办件',color:'#8492a6',attrs:[['办件编号','字符串','必填，唯一','内部'],['事项编码','字符串','必填','内部'],['当前环节','枚举','受理/审查/办结','内部'],['提交时间','日期时间','必填','内部']]}];
+const REL_RULES=[
+ {id:'RL-01',from:'政务事项',rel:'需要',to:'申请材料',card:'1 : N',desc:'一个事项需要一份或多份申请材料。'},
+ {id:'RL-02',from:'办事人',rel:'持有',to:'电子证照',card:'1 : N',desc:'一个办事人可持有多本电子证照。'},
+ {id:'RL-03',from:'申请材料',rel:'证明',to:'办事情形',card:'N : 1',desc:'多份材料可共同证明一种办事情形。'},
+ {id:'RL-04',from:'政务事项',rel:'依据',to:'政策依据',card:'N : M',desc:'事项与政策依据多对多关联。'},
+ {id:'RL-05',from:'办件',rel:'属于',to:'政务事项',card:'N : 1',desc:'多件办件属于同一政务事项。'},
+ {id:'RL-06',from:'审查要点',rel:'关联',to:'申请材料',card:'N : M',desc:'审查要点关联一份或多份申请材料。'}];
+const QUERY_INDEX=[
+ {type:'政务事项',name:'企业开办一件事',key:'440100-2026-001',src:'事项数据管理系统',upd:'2026-11-20'},
+ {type:'政务事项',name:'食品经营许可证核发',key:'440100-2026-014',src:'事项数据管理系统',upd:'2026-11-18'},
+ {type:'申请材料',name:'营业执照（副本）',key:'MAT-002',src:'材料目录库',upd:'2026-11-20'},
+ {type:'申请材料',name:'经营场所证明',key:'MAT-007',src:'材料目录库',upd:'2026-11-15'},
+ {type:'电子证照',name:'营业执照（电子）',key:'LIC-2026112801',src:'市电子证照系统',upd:'2026-11-28'},
+ {type:'办事人',name:'广州示例科技有限公司',key:'ENT-9134****',src:'统一身份平台',upd:'2026-11-27'},
+ {type:'政策依据',name:'《公司登记管理条例》第十八条',key:'LAW-018',src:'政策法规库',upd:'2026-10-01'},
+ {type:'审查要点',name:'营业执照真实性核查',key:'CHK-001',src:'审查要点库',upd:'2026-11-20'},
+ {type:'办件',name:'企业开办-20261128-001',key:'BJ-20261128001',src:'一窗综合受理审批系统',upd:'2026-11-28'}];
+const PATH_GOALS={
+ '网申填报':{item:'企业开办一件事',steps:[['字段解释','知识查询','认知服务 · 事项识别',false],['材料解析','辅助生成','材料处理技能 · 文字识别OCR',false],['候选值生成','辅助生成','智能体 · 网申填报',false],['校验提示','知识查询','认知服务 · 规则校验',false],['确认提交','确认后调用','政务接口 · 材料提交接口',true]]},
+ '事项组合办理':{item:'企业开办一件事 + 食品经营许可',steps:[['事项清单整理','知识查询','认知服务 · 事项识别',false],['办理顺序规划','辅助生成','智能体 · 协同办事',false],['共享材料确认','确认后调用','政务接口 · 证照复用核验接口',true],['并联提交','确认后调用','政务接口 · 材料提交接口',true],['结果承接','确认后调用','工作流 · 联办结果承接',true]]},
+ '跨部门联办':{item:'施工许可联办',steps:[['联办事项确认','知识查询','认知服务 · 事项识别',false],['部门协同路由','辅助生成','工作流 · 跨部门协同',false],['材料一次提交','确认后调用','政务接口 · 材料提交接口',true],['并联审批跟踪','知识查询','政务接口 · 办件状态查询接口',false],['结果同步','确认后调用','政务接口 · 办件状态查询接口',false]]},
+ '续办':{item:'食品经营许可证延续',steps:[['历史办件引用','知识查询','认知服务 · 办件检索',false],['变化与失效提示','辅助生成','智能体 · 协同办事',false],['差异内容核对','确认后调用','政务接口 · 证照复用核验接口',true],['提交续办','确认后调用','政务接口 · 材料提交接口',true]]}};
+const FEEDBACKS=[
+ {id:'FB-01',src:'在线客服 · 2026-11-26',problem:'多名群众咨询“一件事联办是否需先办营业执照”，知识库无对应政策条款，客服无法引用依据作答。',attr:'政策条款缺失',type:'政务知识更新候选',suggest:'补充《市场主体登记管理条例》关于联办前置条件的条款说明，适用事项：企业开办一件事。',evidence:'客服会话 12 次引用失败',impact:['客服辅助智能体','企业开办一件事','政策法规库']},
+ {id:'FB-02',src:'网申填报 · 2026-11-25',problem:'“个体工商户变更登记”多次被识别为“个体工商户新设”，导致材料清单错误。',attr:'事项识别错误',type:'事项条件修正候选',suggest:'修正事项识别条件：增加“已有统一社会信用代码”作为变更情形的判定条件，适用区域全市。',evidence:'识别错误 7 次（近 7 日）',impact:['网申填报智能体','个体工商户变更登记','事项识别模型']},
+ {id:'FB-03',src:'窗口受理 · 2026-11-24',problem:'营业执照“住所”字段多次被误填为“经营场所”，退回 3 次。',attr:'材料字段对应问题',type:'材料与字段关系修正候选',suggest:'明确“住所”与“经营场所”的字段对应关系：住所→注册地址字段，经营场所→经营场所字段，并增加填写示例。',evidence:'退回记录 3 次，字段修改 11 次',impact:['事项要素预填','营业执照字段提取','窗口受理']},
+ {id:'FB-04',src:'审批审查 · 2026-11-22',problem:'退补规则命中结果与审批人员人工处理长期不一致，规则建议退回、人工予以通过。',attr:'规则冲突',type:'业务规则优化候选',suggest:'复核退补规则 R-118 的触发条件：补充“容缺受理”例外分支，记录来源规则与影响任务。',evidence:'规则与人工不一致 9 次',impact:['智能审查智能体','退补规则 R-118','审批审查']},
+ {id:'FB-05',src:'接口调用 · 2026-11-21',problem:'证照接口返回的“有效期至”字段被解释为“发证日期”，导致有效期校验误判。',attr:'接口字段偏差',type:'接口字段映射修正候选',suggest:'修正接口字段映射：IF-002 返回字段 valid_until 映射为“有效期至”，不再映射为“发证日期”。',evidence:'接口调用错误 4 次',impact:['电子证照查询接口','证照复用核验','网申填报']}];
+const ITEMS_2A=[
+ {name:'企业开办一件事',conds:[['已完成企业名称自主申报','满足'],['经营场所证明齐全','满足'],['法定代表人身份核验通过','满足'],['注册资本认缴出资已确认','待确认'],['涉及前置审批事项已办结','不涉及']],order:['名称申报','材料准备','在线填报','预校验','提交受理'],prefill:[['企业名称','广州示例科技有限公司','统一身份平台'],['统一社会信用代码','91440101MA9X****','电子证照库'],['法定代表人','张三','统一身份平台'],['注册地址','广州市天河区示例路88号','历史办件'],['注册资本','100 万元','历史办件'],['联系电话','','待补充']]},
+ {name:'食品经营许可证核发',conds:[['经营场所符合食品安全要求','满足'],['食品安全管理人员已配备','待确认'],['设备布局图已准备','满足'],['从业人员健康证明齐全','不满足'],['前置审批已办结','不涉及']],order:['条件自查','材料准备','在线填报','预校验','提交受理'],prefill:[['企业名称','广州示例餐饮有限公司','统一身份平台'],['统一社会信用代码','91440106MA7Y****','电子证照库'],['法定代表人','李四','统一身份平台'],['经营场所地址','广州市越秀区示例街12号','历史办件'],['经营项目','热食类食品制售','待补充'],['联系电话','138****5678','统一身份平台']]}];
+const RECIPES0=[
+ {name:'开办企业联办配方',items:'企业开办一件事 + 食品经营许可',mats:'营业执照、经营场所证明、法定代表人身份证',note:'联办流程复用，材料一次提交。'},
+ {name:'餐饮开店配方',items:'食品经营许可 + 户外招牌设置',mats:'经营场所证明、设备布局图、健康证明',note:'开店高频组合，已用 6 次。'}];
+const FIELDS_2C=[
+ {field:'企业名称',src:'营业执照 · 企业名称',val:'广州示例科技有限公司',conf:0.98},
+ {field:'法定代表人',src:'营业执照 · 法定代表人',val:'张三',conf:0.97},
+ {field:'注册地址',src:'营业执照 · 住所',val:'广州市天河区示例路88号',conf:0.86},
+ {field:'注册资本',src:'营业执照 · 注册资本',val:'100 万元',conf:0.72},
+ {field:'经营范围',src:'营业执照 · 经营范围',val:'技术服务、技术开发（节选）',conf:0.64}];
+const REVIEW_BASE=[
+ {code:'CHK-001',name:'营业执照真实性核查',obj:'营业执照',rule:'《公司登记管理条例》第十八条',risk:'高'},
+ {code:'CHK-002',name:'法定代表人身份一致性核查',obj:'法定代表人身份证',rule:'统一身份核验规范',risk:'高'},
+ {code:'CHK-003',name:'注册地址有效性核查',obj:'经营场所证明',rule:'《市场主体登记管理条例》第二十一条',risk:'中'}];
+const REVIEW_RULES=[
+ {rule:'证照有效期校验',tool:'证照比对核验',desc:'核验营业执照是否在有效期内'},
+ {rule:'身份一致性校验',tool:'统一身份核验接口',desc:'法定代表人身份与证照持有人是否一致'},
+ {rule:'地址一致性校验',tool:'字段提取 + 规则校验',desc:'注册地址与经营场所证明是否一致'},
+ {rule:'材料齐全性校验',tool:'材料清单核对',desc:'按事项材料目录核对是否缺失'},
+ {rule:'重复办件校验',tool:'办件状态查询接口',desc:'是否存在重复提交的在办办件'}];
+const GUIDE_ITEMS=[
+ {name:'企业开办一件事',checks:[['受理条件完整','通过','列出 5 项适用条件'],['申请材料清单完整','通过','8 项材料均列明'],['办理流程完整','通过','5 个环节齐全'],['设定依据现行有效','存疑','引用《公司登记管理条例》2016版，需核对最新修订'],['办理时限明确','通过','3 个工作日']]} ,
+ {name:'食品经营许可证核发',checks:[['受理条件完整','通过','列出 4 项适用条件'],['申请材料清单完整','存疑','缺少“设备布局图”示例'],['办理流程完整','通过','5 个环节齐全'],['设定依据现行有效','通过','引用现行有效法规'],['收费标准明确','通过','不收费']]}];
+const FORM_TESTS=[
+ {op:'填写企业名称（标准数据）',exp:'正常填写，无校验提示',act:'正常填写',res:'通过'},
+ {op:'注册资本填入负数',exp:'触发“请输入大于 0 的金额”',act:'已触发校验提示',res:'通过'},
+ {op:'身份证号填入 15 位',exp:'触发“身份证号格式不正确”',act:'已触发校验提示',res:'通过'},
+ {op:'必填项留空后提交',exp:'定位到第一个缺失项并提示',act:'已定位并提示',res:'通过'},
+ {op:'超长经营范围（>200 字）',exp:'触发字数上限提示',act:'未触发提示，允许提交',res:'存疑'}];
+
+/* ================= 状态 ================= */
+const S={
+ page:'overview', rightTab:'todo',
+ logs:[], todos:[
+  {t:'低置信度字段待人工确认：经营范围（0.64）',page:'mapping'},
+  {t:'优化候选 FB-01 待业务审核',page:'opt'},
+  {t:'指南检测发现 1 项存疑：企业开办一件事',page:'monitor'}],
+ authRecords:[], judgeRecords:[], plans:[], adopted:[], recipes:clone(RECIPES0),
+ ontoAttrs:clone(ONTO), relRules:clone(REL_RULES),
+ mappings:{}, confirmed:{}, reviewPoints:clone(REVIEW_BASE), reviewFeedback:[],
+ reviewResult:null, guideResult:null, formResult:null,
+ prefillDone:{}, matFixed:{tilt:false,contrast:false,seal:false},
+ stuck:null, askLog:[], trace:[]
+};
+function log(text,page){S.logs.unshift({time:nowTime(),text});S.logs=S.logs.slice(0,30);const el=$('#op-log');if(el)el.innerHTML=S.logs.map(l=>`<div class="log-item"><span class="tm">${l.time}</span><span class="tx">${l.text}</span></div>`).join('')||'<div class="empty">暂无操作记录</div>';if(page){const i=S.todos.findIndex(t=>t.page===page);}}
+function addTodo(t,page){S.todos.unshift({t,page});renderRightTab();}
+
+/* ================= 页面结构 ================= */
+const PAGES=[
+ ['overview','总览','总览'],
+ ['iface','政务接口受控接入','运行支撑环境'],
+ ['skill','材料处理技能匹配','运行支撑环境'],
+ ['ontology','本体认知构建','运行支撑环境'],
+ ['oquery','本体接口统一查询','运行支撑环境'],
+ ['path','场景化业务路径规划','运行支撑环境'],
+ ['opt','知识规则优化建议','运行支撑环境'],
+ ['premise','办事前提与预填预校验','AI应用能力开发'],
+ ['material','图文材料修正与配方','AI应用能力开发'],
+ ['mapping','填报要素映射与回填','AI应用能力开发'],
+ ['page','页面感知与卡顿问询','AI应用能力开发'],
+ ['reviewpts','审查要点即席构建','AI应用能力开发'],
+ ['reviewexec','智能化审查执行','AI应用能力开发'],
+ ['monitor','服务效能监测智能体','AI应用能力开发'],
+ ['market','能力市场','能力市场']];
+const TOPNAV=[['overview','总览'],['iface','运行支撑环境'],['premise','AI应用能力开发'],['market','能力市场']];
+function renderShell(){
+ $('#topnav').innerHTML=TOPNAV.map(([id,label])=>`<button class="${(S.page===id||(id==='iface'&&['iface','skill','ontology','oquery','path','opt'].includes(S.page))||(id==='premise'&&['premise','material','mapping','page','reviewpts','reviewexec','monitor'].includes(S.page)))?'active':''}" data-action="nav" data-page="${id}">${label}</button>`).join('');
+ const group=PAGES.find(([id])=>id===S.page)?.[2];
+ const showModnav=group==='运行支撑环境'||group==='AI应用能力开发';
+ $('#modnav-card').hidden=!showModnav;
+ $('#modnav-card h3').textContent=showModnav?group:'';
+ $('#modnav').innerHTML=showModnav?PAGES.filter(([, ,pageGroup])=>pageGroup===group).map(([id,label])=>`<button class="mod-item ${S.page===id?'active':''}" data-action="nav" data-page="${id}">${label}</button>`).join(''):'';
+ renderRightTab();
+ if(!S.logs.length)log('演示已加载：13 个功能模块就绪，数据均为演示数据。');
+}
+const MESSAGE_TABS=[['todo','待办提醒'],['msg','站内消息'],['log2','更新日志']];
+const MESSAGE_RECORDS={
+ msg:[
+  {t:'接口 IF-002 电子证照查询接口版本 v1.4 已发布，字段 valid_until 语义已澄清。'},
+  {t:'本体版本 v2.3.0 已生效，新增“审查要点”对象类型。'},
+  {t:'能力市场新增「印章识别技能」，可直接引用。'}],
+ log2:[
+  {t:'v2.3.0 2026-11-20：本体新增审查要点对象，优化证照字段映射。'},
+  {t:'v2.2.1 2026-11-13：路径规划新增转人工确认节点。'},
+  {t:'v2.2.0 2026-11-05：上线置信度分级填充与标识。'}]
+};
+const MESSAGE_PAGE_SIZE=10;
+const messageState={tab:'todo',pages:{todo:1,msg:1,log2:1}};
+function messageRecords(tab){return tab==='todo'?S.todos:(MESSAGE_RECORDS[tab]||[])}
+function messageRows(records,inDialog=false){
+ return records.map(t=>`<div class="todo-item"><span>•</span><span>${esc(t.t)}</span>${t.page?`<button class="btn link sm go" data-action="${inDialog?'message-go':'nav'}" data-page="${esc(t.page)}">去处理 ›</button>`:''}</div>`).join('');
+}
+function renderRightTab(){
+ if($('#message-dialog').open)renderMessages();
+}
+function renderMessages(){
+ const tab=messageState.tab,records=messageRecords(tab);
+ const totalPages=Math.max(1,Math.ceil(records.length/MESSAGE_PAGE_SIZE));
+ const page=messageState.pages[tab]=Math.max(1,Math.min(messageState.pages[tab],totalPages));
+ $('#message-tabs').innerHTML=MESSAGE_TABS.map(([id,label])=>`<button class="${tab===id?'active':''}" data-action="message-tab" data-name="${id}" aria-pressed="${tab===id}">${label}</button>`).join('');
+ $('#message-list').innerHTML=records.length?messageRows(records.slice((page-1)*MESSAGE_PAGE_SIZE,page*MESSAGE_PAGE_SIZE),true):'<div class="empty">暂无'+MESSAGE_TABS.find(([id])=>id===tab)[1]+'</div>';
+ $('#message-pagination').innerHTML=`<span>共 ${records.length} 条 · 每页 ${MESSAGE_PAGE_SIZE} 条</span><div class="message-page-buttons"><button class="btn ghost sm" data-action="message-page" data-step="-1" ${page===1?'disabled':''}>上一页</button><span aria-live="polite">${page} / ${totalPages}</span><button class="btn ghost sm" data-action="message-page" data-step="1" ${page===totalPages?'disabled':''}>下一页</button></div>`;
+ $('#message-list').scrollTop=0;
+}
+function openMessages(){
+ renderMessages();const d=$('#message-dialog');if(!d.open)d.showModal();
+}
+function closeMessages(){const d=$('#message-dialog');if(d.open)d.close()}
+
+function render(){
+ renderShell();
+ const v=VIEWS[S.page]||VIEWS.overview;
+ $('#view').innerHTML=v();
+ window.scrollTo({top:0});
+}
+function go(page){S.page=page;render();}
+/* ================= 视图 ================= */
+const VIEWS={
+/* ---------- 总览 ---------- */
+overview(){return `
+<div class="kpi-row">
+ <div class="kpi" data-action="nav" data-page="iface"><div class="n">8</div><div class="l">已接入政务接口</div></div>
+ <div class="kpi" data-action="nav" data-page="market"><div class="n">9</div><div class="l">在册智能体</div></div>
+ <div class="kpi" data-action="nav" data-page="ontology"><div class="n">8</div><div class="l">本体对象类型</div></div>
+ <div class="kpi" data-action="nav" data-page="reviewexec"><div class="n">126</div><div class="l">今日办件（件）</div></div>
+</div>
+${panel('三步接入平台',`<p class="sub">完成接入后，可在办事路径中引用接口、智能体与工作流，支持按授权范围受控调用。</p><div class="steps"><div class="step"><div class="num">1</div><div class="t">确认接入方式</div><div class="d">受控接入 · 最小必要</div></div><div class="step"><div class="num">2</div><div class="t">引用接口目录</div><div class="d">引用能力名称、适用事项与授权范围</div></div><div class="step"><div class="num">3</div><div class="t">完成授权承接</div><div class="d">承接统一身份、事项权限与服务授权</div></div></div><div class="center">${btn('开始接入','nav','', 'data-page="iface"')}</div>`)}
+${panel('平台运行状态 <span class="tagline">ⓘ 实时检测中</span>',`<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+ <div><b>接口调用</b>${[['调用成功','1,272'],['调用超时','12'],['鉴权失败','3']].map(([k,v])=>`<div class="kv"><span class="k">● ${k}</span><span class="v">${v}</span></div>`).join('')}</div>
+ <div><b>智能体运行</b>${[['运行中','9'],['待确认','2'],['执行异常','0']].map(([k,v])=>`<div class="kv"><span class="k">● ${k}</span><span class="v">${v}</span></div>`).join('')}</div>
+ <div><b>本体服务</b>${[['对象类型','8'],['关联规则','6'],['待审核变更','1']].map(([k,v])=>`<div class="kv"><span class="k">● ${k}</span><span class="v">${v}</span></div>`).join('')}</div>
+ <div><b>审查辅助</b>${[['已辅助审查','42'],['存疑待复核','3'],['采纳率','88%']].map(([k,v])=>`<div class="kv"><span class="k">● ${k}</span><span class="v">${v}</span></div>`).join('')}</div>
+</div>`)}
+${panel('知识资产 <span class="tagline">本体 · 规则 · 经验</span>',`<div class="form-row3 knowledge-assets">
+ <div class="note"><b>本体对象 8 类</b><span class="sub">属性字典 41 项 · 关联规则 6 条</span>${btn('查看本体','nav','sm','data-page="ontology"')}</div>
+ <div class="note"><b>优化候选 5 项</b><span class="sub">待业务审核 2 项 · 已采纳 1 项</span>${btn('处理候选','nav','sm','data-page="opt"')}</div>
+ <div class="note"><b>经验资产 18 条</b><span class="sub">客服口径 6 · 受理经验 5 · 审查案例 7</span>${demoBtn('查看资产','演示：经验资产明细见反馈层，此处仅展示汇总。','sm')}</div>
+</div>`)}`;
+},
+/* ---------- 1A 政务接口受控接入 ---------- */
+iface(){
+ const auth=S.authRecords, judge=S.judgeRecords;
+ return `
+${panel('政务接口能力目录引用 <span class="tagline">接口发布仍由原平台管理 · 点击行查看详情并引用</span>',table(['接口编号','能力名称','业务动作','适用事项','授权范围','发布方','状态'],INTERFACES.map(f=>{const items=f.items.join('、');return [`<a href="javascript:void(0)" data-action="iface-detail" data-id="${f.id}"><b>${f.id}</b></a>`,f.name,f.use,items,f.scope,f.pub,f.st==='已发布'?badge('已发布','green'):badge('受限','amber')]})))}
+<div class="note" style="margin:-8px 0 16px">点击接口编号查看能力详情并引用到办事路径；引用仅记录能力名称、适用事项与授权范围，不改变原平台的接口发布状态。</div>
+${panel('接口授权范围承接',`<div class="form-row"><div class="field"><label>业务场景</label><select id="auth-scene">${SCENARIOS.map(s=>`<option>${s.name}</option>`).join('')}</select></div><div class="field"><label>当前任务</label><select id="auth-task"><option>企业开办一件事</option><option>食品经营许可证核发</option><option>施工许可联办</option></select></div></div><div class="actions">${btn('计算可用接口范围','auth-calc','primary')}</div><div id="auth-result" style="margin-top:12px">${S._authHtml||'<p class="sub">选择业务场景后，平台承接统一身份、事项权限与服务授权，计算当前任务可使用的接口范围。</p>'}</div>`)}
+${panel('判定接口适用范围',`<div class="form-row3">${select('接口','judge-iface',INTERFACES.map(f=>f.id+' '+f.name))}${select('事项','judge-item',['企业开办一件事','食品经营许可证核发','施工许可联办','医保参保登记'])}${select('动作类型','judge-act',['读','写'])}</div><div class="actions">${btn('执行判定','judge-run','primary')}</div><div id="judge-result" style="margin-top:12px">${S._judgeHtml||'<p class="sub">判定接口调用是否在授权及适用事项范围内进行，写入类动作同时标识人工确认与安全裁决要求。</p>'}</div>`)}
+${panel('承接与判定记录',auth.length||judge.length?table(['时间','类型','场景 / 接口','结果'],[...auth.map(a=>[a.time,'授权承接',a.scene,a.result]),...judge.map(j=>[j.time,'适用判定',j.iface,j.result])]):'<div class="empty"><div class="pic">📋</div>暂无记录，完成一次承接或判定后在此展示</div>')}`;
+},
+/* ---------- 1B 材料处理技能匹配 ---------- */
+skill(){
+ const picked=S.pickedSkills||[];
+ return `
+${panel('材料处理技能与工具候选匹配 <span class="tagline">根据材料类型、当前问题和预期结果，从已登记技能与工具中匹配</span>',`
+<div class="form-row3">${select('材料类型','sk-type',['身份证','营业执照','申请表','证明文件','合同','多页材料'])}${select('当前问题','sk-problem',['文字不清','版面复杂','字段缺失','印章遮挡','手写内容','批量','证照存疑','倾斜','模糊扫描'])}${select('预期结果','sk-out',['全文文本','结构化字段','版面结构','证照核验结果','分类标签','修正后图像'])}</div>
+<div class="actions">${btn('开始匹配','skill-match','primary')}${btn('清空已选方案','skill-clear','ghost')}</div>
+<div id="skill-result" style="margin-top:12px">${S._skillHtml||'<p class="sub">匹配结果按匹配度排序，并说明匹配原因；采用后形成调用顺序，可直接用于路径规划。</p>'}</div>`)}
+${panel('已选调用方案',picked.length?`<div class="flow">${picked.map((p,i)=>`<div class="flow-step ${i===0?'current':''}"><div class="t">第 ${i+1} 步 · ${esc(p.name)}</div><div class="d">匹配度 ${p.score}% · 输出：${p.out.join('、')} · ${esc(p.why)}</div></div>`).join('')}</div><div class="actions">${btn('应用到路径规划','skill-apply','primary')}${btn('移除最后一步','skill-pop','ghost')}</div>`:'<div class="empty"><div class="pic">🧩</div>尚未选择技能，先完成一次匹配并采用候选</div>')}`;
+},
+/* ---------- 1C 本体认知构建 ---------- */
+ontology(){
+ const tab=S.ontoTab||'model';
+ const types=S.ontoAttrs.map(o=>o.type);
+ let body='';
+ if(tab==='model'){
+  const nodes=S.ontoAttrs, n=nodes.length;
+  const pos=nodes.map((o,i)=>{const a=2*Math.PI*i/n-Math.PI/2;return [350+250*Math.cos(a),170+105*Math.sin(a)]});
+  const colOf=t=>{const o=nodes.find(x=>x.type===t);return o?o.color:'#8492a6'};
+  const edges=S.relRules.map(r=>{const a=nodes.findIndex(x=>x.type===r.from),b=nodes.findIndex(x=>x.type===r.to);if(a<0||b<0)return '';const [x1,y1]=pos[a],[x2,y2]=pos[b];const mx=(x1+x2)/2,my=(y1+y2)/2;return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#c8d1df" stroke-width="1.5"/><text x="${mx}" y="${my-4}" font-size="11" fill="#8492a6" text-anchor="middle">${esc(r.rel)} · ${esc(r.card)}</text>`}).join('');
+  const circles=nodes.map((o,i)=>`<g class="gnode" data-action="onto-node" data-name="${esc(o.type)}"><circle cx="${pos[i][0]}" cy="${pos[i][1]}" r="34" fill="${o.color}" opacity="0.92"/><text x="${pos[i][0]}" y="${pos[i][1]+4}" text-anchor="middle" fill="#fff" font-size="12" font-weight="600">${esc(o.type)}</text></g>`).join('');
+  const sel=S.ontoSel||'政务事项';
+  const obj=nodes.find(o=>o.type===sel)||nodes[0];
+  body=`<p class="sub">定义政务事项、办事情形、申请材料等业务实体的对象类型规范，作为知识图谱节点类型的结构约束。点击节点查看对象详情。</p>
+  <div class="graph-wrap"><svg viewBox="0 0 700 350">${edges}${circles}</svg></div>
+  <div class="legend">${nodes.map(o=>`<span><i style="background:${o.color}"></i>${o.type}</span>`).join('')}</div>
+  ${panel('对象详情 · '+esc(obj.type),table(['属性','数据类型','取值约束','敏感等级'],obj.attrs.map(a=>[a[0],a[1],a[2],a[3]==='敏感'?badge('敏感','red'):a[3]==='内部'?badge('内部','amber'):badge('公开','green')]))+`<p class="sub" style="margin-top:8px">关联关系：${S.relRules.filter(r=>r.from===obj.type||r.to===obj.type).map(r=>`${r.from} —${r.rel}→ ${r.to}（${r.card}）`).join('；')||'无'}</p>`)}
+  <div class="field" style="margin-top:12px"><label>新增对象类型</label><div style="display:flex;gap:8px"><input id="onto-new" type="text" placeholder="如：收费项目" style="flex:1;border:1px solid #d5deea;border-radius:6px;padding:8px 10px">${btn('新增对象','onto-add','primary')}</div><p class="hint">新增后需在“属性字典”中补齐属性集合，方可用于一致建模。</p></div>`;
+ }else if(tab==='dict'){
+  const sel=S.dictSel||'政务事项';
+  const obj=S.ontoAttrs.find(o=>o.type===sel)||S.ontoAttrs[0];
+  body=`<p class="sub">为各类对象类型定义属性集合及数据类型、取值约束和敏感等级，支持跨对象类型的一致建模与属性元数据集中管理。</p>
+  <div class="field"><label>对象类型</label><select id="dict-type">${types.map(t=>`<option ${t===sel?'selected':''}>${t}</option>`).join('')}</select></div>
+  ${table(['属性名','数据类型','取值约束','敏感等级','操作'],obj.attrs.map((a,i)=>[a[0],a[1],a[2],a[3],`<button class="btn link sm" data-action="dict-del" data-i="${i}">删除</button>`]))}
+  <div class="panel-t">新增属性</div><div class="form-row3">${input('属性名','attr-name')}${select('数据类型','attr-type',['字符串','整数','日期','日期时间','枚举','文本'])}${select('敏感等级','attr-level',['公开','内部','敏感'])}</div>${input('取值约束','attr-rule','','text','placeholder="如：必填，唯一"')}<div class="actions">${btn('添加属性','dict-add','primary')}</div>`;
+ }else{
+  body=`<p class="sub">定义对象类型之间允许的业务关系模板及基数约束，确保图谱关系实例符合定义、保障关系数据一致性。</p>
+  ${table(['规则编号','源对象','关系','目标对象','基数约束','说明'],S.relRules.map(r=>[r.id,r.from,r.rel,r.to,r.card,r.desc]))}
+  <div class="panel-t">新增关联规则</div><div class="form-row3">${select('源对象类型','rel-from',types)}${select('关系','rel-name',['需要','持有','证明','依据','属于','关联','包含','引用'])}${select('目标对象类型','rel-to',types)}</div><div class="form-row3">${select('基数约束','rel-card',['1 : 1','1 : N','N : 1','N : M'])}${input('说明','rel-desc','','text','placeholder="如：一个事项需要多份材料"')}</div><div class="actions">${btn('添加规则','rel-add','primary')}</div><p class="hint">仅允许已定义的对象类型之间建立关系；保存时校验两端类型是否存在。</p>`;
+ }
+ return `${panel('本体认知构建',`<div class="tabs">${[['model','本体对象概念模型'],['dict','本体属性字典'],['rule','本体实体关联链接规则库']].map(([k,l])=>`<button class="${tab===k?'active':''}" data-action="onto-tab" data-name="${k}">${l}</button>`).join('')}</div>${body}`)}`;
+},
+/* ---------- 1D 本体接口统一查询 ---------- */
+oquery(){
+ const types=[...new Set(QUERY_INDEX.map(x=>x.type))];
+ const sel=S.qTypes||types;
+ const kw=(S.qKw||'').trim();
+ const rows=QUERY_INDEX.filter(x=>sel.includes(x.type)&&(!kw||x.name.includes(kw)||x.key.includes(kw)));
+ return `
+${panel('统一能力契约 <span class="tagline">对多种对象类型进行一致建模和统一查询</span>',`<p class="sub">同一份契约约束全部对象类型：每个对象都以 <b>对象类型 / 对象名称 / 关键标识 / 来源系统 / 更新时间</b> 五个统一字段建模与返回，跨类型检索无需关心底层来源差异。</p><div>${types.map(t=>`<span class="chip hot">${t}</span>`).join('')}</div>`)}
+${panel('多对象类型统一查询',`<div class="field"><label>关键词</label><div style="display:flex;gap:8px"><input id="q-kw" type="text" value="${esc(S.qKw||'')}" placeholder="如：企业开办、营业执照、张三" style="flex:1;border:1px solid #d5deea;border-radius:6px;padding:8px 10px">${btn('统一查询','oquery-run','primary')}</div></div><div class="field"><label>对象类型（可多选）</label><div class="checkline">${types.map(t=>`<label><input type="checkbox" data-qtype="${t}" ${sel.includes(t)?'checked':''}>${t}</label>`).join('')}</div></div>
+${table(['对象类型','对象名称','关键标识','来源系统','更新时间'],rows.map(r=>[badge(r.type,'blue'),`<a href="javascript:void(0)" data-action="oquery-detail" data-name="${esc(r.name)}">${esc(r.name)}</a>`,r.key,r.src,r.upd]))}
+<p class="sub" style="margin-top:8px">共 ${rows.length} 条结果 · 统一契约返回 · 点击名称查看对象详情与关联关系。</p>`)}`;
+},
+/* ---------- 1E 场景化业务路径规划 ---------- */
+path(){
+ const goal=S.pathGoal||'网申填报';
+ const g=PATH_GOALS[goal];
+ const steps=S._plan||null;
+ return `
+${panel('场景化业务路径规划 <span class="tagline">根据任务目标、事项关系和业务规则，形成智能体业务编排方案</span>',`
+<div class="form-row"><div class="field"><label>任务目标</label><select id="path-goal">${Object.keys(PATH_GOALS).map(k=>`<option ${k===goal?'selected':''}>${k}</option>`).join('')}</select></div><div class="field"><label>事项</label><select id="path-item"><option>${g.item}</option><option>企业开办一件事</option><option>食品经营许可证核发</option><option>施工许可联办</option></select></div></div>
+<div class="field"><label>业务规则（影响处理方式选择）</label><div class="checkline"><label><input type="checkbox" id="rule-mat" checked>材料齐全</label><label><input type="checkbox" id="rule-auth" checked>授权已确认</label><label><input type="checkbox" id="rule-time">有时限要求</label><label><input type="checkbox" id="rule-human">高风险需人工确认</label></div></div>
+<div class="actions">${btn('生成编排方案','path-gen','primary')}</div>`)}
+${steps?panel('编排方案 · '+esc(goal)+' · '+esc(g.item),`
+<div class="flow">${steps.map((s,i)=>`<div class="flow-step ${S._planDone>i?'done':S._planRunning&&S._planDone===i?'current':''}" id="ps-${i}"><div class="t">第 ${i+1} 步 · ${esc(s[0])} ${s[4]?badge('需确认','amber'):''}</div><div class="d">处理方式：${esc(s[1])} ｜ 调用对象：${esc(s[2])} ｜ ${i===0?'入口步骤':steps[i-1]?'前置：'+esc(steps[i-1][0]):''}</div></div>`).join('')}</div>
+<div class="note" style="margin-top:4px"><b>AI办理边界标注：</b>知识查询与辅助生成由平台完成；<b>确认后调用</b>步骤须经办事人/工作人员确认后方可调用政务接口或工作流；写入类动作须经人工确认与安全裁决。辅助建议不视为正式办理结论。</div>
+<div class="note ok" style="margin-top:8px"><b>适用性校验：</b>依据当前主体条件与最新事项关系校验，组合办理模板适用；法定办理边界已引用事项办理条件、材料要求与审批权限作为约束。</div>
+<div class="actions">${btn(S._planRunning?'执行中…':'确认执行方案','path-run','primary',S._planRunning?'disabled':'')}${btn('调整目标','path-gen','ghost')}${btn('转人工','path-human','danger')}</div>
+<div id="plan-log" style="margin-top:10px">${S._planLog||''}</div>`):panel('编排方案','<div class="empty"><div class="pic">🗺️</div>选择任务目标并生成方案，系统将按步骤依赖整理处理顺序，明确调用对象与确认节点</div>')}`;
+},
+/* ---------- 1F 知识规则优化建议 ---------- */
+opt(){
+ const sel=S.optSel||'FB-01';
+ const fb=FEEDBACKS.find(f=>f.id===sel);
+ const status=id=>S.adopted.find(a=>a.id===id)?.status||'待处理';
+ return `
+<div style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px;align-items:start">
+${panel('问题归因（已确认）',FEEDBACKS.map(f=>`<div class="todo-item" style="cursor:pointer" data-action="opt-sel" data-name="${f.id}"><span>${f.id===sel?'🔵':'⚪'}</span><span><b>${esc(f.attr)}</b> · ${esc(f.problem.slice(0,42))}…<br><span class="sub">${f.src} ｜ ${status(f.id)==='已采纳'?badge('已采纳','green'):status(f.id)==='已退回'?badge('已退回','gray'):badge('待处理','amber')}</span></span></div>`).join(''))}
+${panel('优化候选 · '+esc(fb.type),`
+<div class="kv"><span class="k">归因结论</span><span class="v">${esc(fb.attr)}</span></div>
+<div class="kv"><span class="k">来源证据</span><span class="v">${esc(fb.evidence)}</span></div>
+<div class="kv"><span class="k">问题描述</span><span class="v" style="font-weight:400;max-width:340px;text-align:right">${esc(fb.problem)}</span></div>
+<div class="note" style="margin-top:10px"><b>优化建议：</b>${esc(fb.suggest)}</div>
+<div class="actions">${btn('采纳候选','opt-adopt','primary')}${btn('退回候选','opt-reject','ghost')}${btn('影响分析','opt-impact')}</div>
+<p class="hint">采纳后进入业务配置影响分析：关联可能影响的事项、模板、规则和接口，安排灰度与回退范围。</p>`)}
+</div>
+${panel('候选管理',table(['编号','归因','候选类型','状态','操作'],FEEDBACKS.map(f=>[f.id,f.attr,f.type,status(f.id)==='已采纳'?badge('已采纳','green'):status(f.id)==='已退回'?badge('已退回','gray'):badge('待处理','amber'),`<button class="btn link sm" data-action="opt-sel" data-name="${f.id}">查看</button>`])))}`;
+},
+/* ---------- 2A 办事前提与预填预校验 ---------- */
+premise(){
+ const item=ITEMS_2A.find(x=>x.name===(S.premItem||ITEMS_2A[0].name));
+ const conds=S._conds&&S._condsItem===item.name?S._conds:item.conds;
+ return `
+${panel('办事前提规划 <span class="tagline">展示事项适用条件和前置要求，提供建议办理顺序及后续引导</span>',`
+<div class="field"><label>办理事项</label><select id="prem-item">${ITEMS_2A.map(x=>`<option ${x.name===item.name?'selected':''}>${x.name}</option>`).join('')}</select></div>
+${table(['前提条件','状态','操作'],conds.map((c,i)=>[c[0],c[1]==='满足'?badge('满足','green'):c[1]==='待确认'?badge('待确认','amber'):c[1]==='不涉及'?badge('不涉及','gray'):badge('不满足','red'),`<button class="btn link sm" data-action="cond-toggle" data-i="${i}">切换状态</button>`]))}
+<div class="panel-t">建议办理顺序</div><div class="steps">${item.order.map((o,i)=>`<div class="step ${i<2?'done':''}"><div class="num">${i+1}</div><div class="t">${o}</div></div>`).join('')}</div>`)}
+${panel('事项要素预填 <span class="tagline">整合可复用信息形成预填候选，提示缺失内容，由办事人核对</span>',`
+<div class="form-row">${item.prefill.map((f,i)=>`<div class="field"><label>${f[0]} ${f[2]?`<span class="src">来源：${f[2]}</span>`:''}</label><input id="pref-${i}" type="text" value="${esc(f[1])}" placeholder="${f[1]?'':'待补充'}" style="${f[1]?'':'border-color:#f5a623;background:#fffaf0'}"></div>`).join('')}</div>
+${item.prefill.some(f=>!f[1])?'<div class="note warn">⚠ 有 <b>'+item.prefill.filter(f=>!f[1]).length+'</b> 项缺失（'+item.prefill.filter(f=>!f[1]).map(f=>f[0]).join('、')+'），请补充后提交预校验。</div>':''}
+<div class="actions">${btn('保存预填（待核对）','pref-save','primary')}</div>`)}
+${panel('审查预校验 <span class="tagline">提交前信息和材料预校验，提供问题及修正提示</span>',`
+<div class="actions">${btn('运行预校验','precheck-run','primary')}</div><div id="precheck-result" style="margin-top:12px">${S._precheckHtml||'<p class="sub">校验内容：必填完整性、证照有效期、字段格式、材料齐全性。发现问题会给出修正提示并可一键定位到对应字段。</p>'}</div>`)}`;
+},
+/* ---------- 2B 图文材料修正与配方 ---------- */
+material(){
+ const f=S.matFixed;
+ const fixedAll=f.tilt&&f.contrast&&f.seal;
+ const ocrBefore=`企业名称：广州示例科技有限公司<br>统一社会信用代码：91440101MA9X****<br>法定代表人：张三<br>住&emsp;所：<span class="blur">广州市天河区■■■88号（印章遮挡）</span><br>注册资本：<span class="blur">100万■（模糊）</span><br>成立日期：2024-03-18`;
+ const ocrAfter=`企业名称：广州示例科技有限公司<br>统一社会信用代码：91440101MA9X****<br>法定代表人：张三<br>住&emsp;所：<mark class="add">广州市天河区示例路88号</mark><br>注册资本：<mark class="add">100 万元</mark><br>成立日期：2024-03-18`;
+ return `
+${panel('图文材料修正 <span class="tagline">技术修正及效果对比，经办事人确认后采用，保持实质内容不变</span>',`
+<div class="compare">
+ <div class="box"><h4>修正前 · 营业执照扫描件</h4><div class="scan"><h4>营业执照（副本）</h4><p>${ocrBefore}</p><div class="stamp">广州市市场<br>监督管理局</div></div>
+ <p style="margin-top:8px">${badge('倾斜 8°','amber')} ${badge('对比度低','amber')} ${badge('印章遮挡','red')}</p></div>
+ <div class="box"><h4>修正后 · OCR 识别结果</h4><div class="scan"><h4>营业执照（副本）</h4><p>${fixedAll?ocrAfter:ocrBefore}</p><div class="stamp">广州市市场<br>监督管理局</div></div>
+ <p style="margin-top:8px">${f.tilt?badge('已纠正倾斜','green'):badge('待纠正倾斜','gray')} ${f.contrast?badge('已增强对比','green'):badge('待增强对比','gray')} ${f.seal?badge('已修复遮挡','green'):badge('待修复遮挡','gray')}</p></div>
+</div>
+<div class="actions">${btn('倾斜纠正','mat-fix','', 'data-k="tilt"')}${btn('对比度增强','mat-fix','', 'data-k="contrast"')}${btn('印章遮挡修复','mat-fix','', 'data-k="seal"')}${btn('重新识别','mat-rerec','ghost')}</div>
+<div class="actions">${btn(fixedAll?'确认采用修正结果':'完成三项修正后可确认采用','mat-adopt','primary',fixedAll?'':'disabled')}</div>
+<p class="hint">修正仅针对图像技术问题（倾斜、对比度、遮挡），不改变证照实质内容；采用前须由办事人确认。</p>`)}
+${panel('用户个性化办事配方管理 <span class="tagline">保存和管理个性化办事配方，便于联办流程复用</span>',`
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">${S.recipes.map((r,i)=>`<div class="note"><b>${esc(r.name)}</b><br><span class="sub">事项：${esc(r.items)}</span><br><span class="sub">材料：${esc(r.mats)}</span><br><span class="sub">${esc(r.note)}</span><div class="actions"><button class="btn sm" data-action="recipe-apply" data-i="${i}">应用配方</button><button class="btn ghost sm" data-action="recipe-del" data-i="${i}">删除</button></div></div>`).join('')}</div>
+<div class="panel-t">新建配方</div><div class="form-row">${input('配方名称','recipe-name','','text','placeholder="如：开办企业联办配方"')}${select('包含事项','recipe-item',['企业开办一件事','食品经营许可证核发','企业开办一件事 + 食品经营许可'])}</div><div class="actions">${btn('保存配方','recipe-save','primary')}</div>`)}`;
+},
+/* ---------- 2C 填报要素映射与回填 ---------- */
+mapping(){
+ const mapped=Object.keys(S.mappings).length;
+ const confCls=c=>c>=0.9?['高','green']:c>=0.7?['中','amber']:['低','red'];
+ const lowCount=FIELDS_2C.filter(f=>f.conf<0.7).length;
+ return `
+${panel('事项填报要素动态映射与回填 <span class="tagline">事项要素与页面字段匹配，辅助信息回填 · 按候选信息可靠程度分级标识</span>',`
+<div style="display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px;align-items:start">
+<div>
+<div class="panel-t">材料字段（营业执照识别结果）</div>
+${table(['材料字段','来源','识别值','置信度'],FIELDS_2C.map(f=>{const [t,c]=confCls(f.conf);return [f.field,f.src,f.val,badge(t+' · '+f.conf.toFixed(2),c)]}))}
+</div>
+<div>
+<div class="panel-t">申报表单（待回填）</div>
+${FIELDS_2C.map((f,i)=>{const m=S.mappings[f.field];const confirmed=S.confirmed[f.field];const [t,c]=confCls(f.conf);
+ return `<div class="field"><label>${f.field} ${m?badge('已映射 · '+t+'置信度 '+f.conf.toFixed(2),confirmed?'green':c):''} ${m&&!confirmed&&f.conf<0.7?badge('需人工确认','red'):''} ${confirmed?badge('已确认','green'):''}</label><div style="display:flex;gap:8px"><input id="map-${i}" type="text" value="${esc(m||'')}" placeholder="待映射" style="flex:1;border:1px solid #d5deea;border-radius:6px;padding:8px 10px" ${m?'':'disabled'}><button class="btn ghost sm" data-action="map-one" data-i="${i}">映射</button>${m&&!confirmed?`<button class="btn sm" data-action="map-confirm" data-i="${i}">确认</button>`:''}</div></div>`}).join('')}
+<div class="actions">${btn('一键映射全部','map-all','primary')}${btn('回填到表单','map-fill','primary')}${btn('清空映射','map-clear','ghost')}</div>
+</div>
+</div>
+<div class="note ${mapped===FIELDS_2C.length?'ok':''}" style="margin-top:12px">已映射 <b>${mapped} / ${FIELDS_2C.length}</b> 项 · 高置信度 ${FIELDS_2C.filter(f=>f.conf>=0.9).length} 项 · 中置信度 ${FIELDS_2C.filter(f=>f.conf>=0.7&&f.conf<0.9).length} 项 · 低置信度 ${lowCount} 项（须人工确认后方可采用）。${S._mapMsg||''}</div>`)}`;
+},
+/* ---------- 2D 页面感知与卡顿问询 ---------- */
+page(){
+ const st=S.pageState||{focus:'未聚焦',filled:0,page:'网申填报 · 企业开办一件事'};
+ const total=4;
+ const stuck=S.stuck;
+ return `
+<div style="display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px;align-items:start">
+${panel('网申填报页面（模拟） <span class="tagline">点击或聚焦字段，右侧实时感知页面状态</span>',`
+<div class="form-row">${['申请人姓名','身份证号'].map((l,i)=>`<div class="field"><label>${l}</label><input id="pg-f${i}" type="text" placeholder="点击聚焦" data-pg="${l}" value="${esc(S['pg-f'+i]||'')}" style="border:1px solid #d5deea;border-radius:6px;padding:8px 10px;width:100%"></div>`).join('')}</div>
+<div class="form-row">${['联系电话','申请事项'].map((l,i)=>`<div class="field"><label>${l}</label><input id="pg-f${i+2}" type="text" placeholder="点击聚焦" data-pg="${l}" value="${esc(S['pg-f'+(i+2)]||'')}" style="border:1px solid #d5deea;border-radius:6px;padding:8px 10px;width:100%"></div>`).join('')}</div>
+<div class="actions">${btn('模拟卡顿（停留过久 + 反复修改）','stuck-sim','primary')}${btn('清除卡顿状态','stuck-clear','ghost')}</div>
+${stuck?`<div class="note warn" style="margin-top:12px"><b>⚠ 检测到填报卡顿：</b>字段「${esc(stuck.field)}」停留 ${stuck.dwell} 秒、反复修改 ${stuck.edits} 次，已触发主动问询（提醒频率：${S.askFreq||'中'}）。</div>
+<div class="chat-row"><div class="chat-bubble"><b>智能助手：</b>检测到您在「${esc(stuck.field)}」停留较久，是否需要帮助？<div class="actions"><button class="btn sm" data-action="ask-guide">查看办事指南</button><button class="btn sm" data-action="ask-sample">查看材料示例</button><button class="btn ghost sm" data-action="ask-human">转人工客服</button></div></div></div>
+<div id="ask-answer">${S._askHtml||''}</div>`:''}
+`)}
+<div>
+${panel('页面状态实时感知',`
+<div class="kv"><span class="k">当前页面</span><span class="v">${esc(st.page)}</span></div>
+<div class="kv"><span class="k">焦点字段</span><span class="v" id="focus-field">${esc(st.focus)}</span></div>
+<div class="kv"><span class="k">已填进度</span><span class="v" id="fill-count">${st.filled} / ${total} 项</span></div>
+<div class="bar" style="margin:6px 0"><i id="fill-bar" style="width:${st.filled/total*100}%"></i></div>
+<div class="kv"><span class="k">当前字段停留</span><span class="v"><span id="dwell-time">0</span> 秒</span></div>
+<div class="kv"><span class="k">提醒频率</span><span class="v"><select id="ask-freq" style="border:1px solid #d5deea;border-radius:5px;padding:3px 6px"><option ${S.askFreq==='低'?'selected':''}>低</option><option ${!S.askFreq||S.askFreq==='中'?'selected':''}>中</option><option ${S.askFreq==='高'?'selected':''}>高</option></select></span></div>`)}
+${panel('用户行为轨迹',S.trace.length?S.trace.slice(0,8).map(t=>`<div class="log-item"><span class="tm">${t.time}</span><span class="tx">${esc(t.text)}</span></div>`).join(''):'<div class="empty"><div class="pic">👣</div>聚焦或填写字段后，行为轨迹将实时记录</div>')}
+</div>
+</div>`;
+},
+/* ---------- 2E 审查要点即席构建 ---------- */
+reviewpts(){
+ return `
+${panel('审查中动态审查要点即席构建 <span class="tagline">根据审查人员提出的问题动态形成新增审查要点 · 仅供参考，不形成正式审批结论</span>',`
+<div class="note"><b>当前办件：</b>企业开办-20261128-001 ｜ 事项：企业开办一件事 ｜ 材料：营业执照、经营场所证明、法定代表人身份证（3 份已齐）</div>
+<div class="field" style="margin-top:12px"><label>审查人员提问（输入问题，即席生成审查要点）</label><div style="display:flex;gap:8px"><input id="rp-q" type="text" placeholder="如：注册地址与租赁合同上的地址不一致，是否需要核查？" style="flex:1;border:1px solid #d5deea;border-radius:6px;padding:8px 10px">${btn('生成审查要点','rp-gen','primary')}</div></div>
+${table(['要点编码','审查要点','核对对象','依据条款','风险','来源','操作'],S.reviewPoints.map((p,i)=>[p.code,p.name,p.obj,p.rule,p.risk==='高'?badge('高','red'):p.risk==='中'?badge('中','amber'):badge('低','green'),p.src||'要点库',`<button class="btn link sm" data-action="rp-risk" data-i="${i}">调整风险</button> <button class="btn link sm" data-action="rp-del" data-i="${i}">删除</button>`]))}
+<div class="panel-t">要点库推荐（可一键采用）</div>
+<div>${REVIEW_BASE.filter(b=>!S.reviewPoints.some(p=>p.code===b.code)).map(b=>`<span class="chip">${b.name} <a href="javascript:void(0)" data-action="rp-adopt" data-code="${b.code}" style="color:var(--blue)">+ 采用</a></span>`).join('')||'<span class="sub">要点库内容已全部采用</span>'}</div>`)}`;
+},
+/* ---------- 2F 智能化审查执行 ---------- */
+reviewexec(){
+ const r=S.reviewResult;
+ return `
+${panel('智能化审查执行 <span class="tagline">按审查方案执行规则及工具调用，展示辅助审查结果</span>',`
+<div class="panel-t">审查方案 · 规则链与工具调用顺序</div>
+${table(['顺序','审查规则','核验工具','说明'],REVIEW_RULES.map((x,i)=>[i+1,x.rule,x.tool,x.desc]))}
+<div class="actions">${btn(S._reviewRunning?'执行中…':'执行审查','review-run','primary',S._reviewRunning?'disabled':'')}</div>
+${S._reviewRunning?'<div style="margin-top:10px"><div class="bar"><i id="rv-bar" style="width:10%"></i></div><p class="sub" id="rv-status">正在执行规则链…</p></div>':''}
+${r?`<div class="panel-t">辅助审查结果（${r.time}）</div>
+${table(['审查要点','核查结果','证据','依据'],r.rows.map(x=>[x.name,x.res==='通过'?badge('通过','green'):badge('存疑','red'),x.ev,x.rule]))}
+<div class="note warn" style="margin-top:10px"><b>结论说明：</b>以上为辅助审查结果，仅供审批人员参考；正式审批结论仍由审批人员作出。存疑项须人工复核后方可继续办理。</div>
+${r.rows.filter(x=>x.res==='存疑').map((x,i)=>`<div class="note" style="margin-top:8px"><b>存疑项：${esc(x.name)}</b> — ${esc(x.ev)}<div class="actions"><button class="btn sm" data-action="review-adopt" data-i="${i}">采纳提示</button><button class="btn sm" data-action="review-fix" data-i="${i}">标记已修正</button><button class="btn ghost sm" data-action="review-note" data-i="${i}">补充意见</button></div>${S.reviewFeedback.filter(f=>f.i===i).map(f=>`<p class="sub" style="margin-top:6px">▪ ${esc(f.text)}（${f.time}）</p>`).join('')}</div>`).join('')}`:''}`)}
+${panel('审查要点（当前方案）',table(['要点编码','审查要点','核对对象','依据条款','风险'],S.reviewPoints.map(p=>[p.code,p.name,p.obj,p.rule,p.risk])))}`;
+},
+/* ---------- 2G 服务效能监测智能体 ---------- */
+monitor(){
+ const tab=S.monTab||'guide';
+ const gitem=S.monItem||GUIDE_ITEMS[0].name;
+ const g=GUIDE_ITEMS.find(x=>x.name===gitem);
+ let body='';
+ if(tab==='guide'){
+  body=`<div class="form-row">${select('检测事项','mon-item',GUIDE_ITEMS.map(x=>x.name),gitem)}<div class="field"><label>&nbsp;</label>${btn('运行指南检测','guide-run','primary')}</div></div>
+  ${S.guideResult?`<div class="panel-t">检测结果 · ${esc(S.guideResult)}</div>${table(['检查项','结果','说明'],g.checks.map(c=>[c[0],c[1]==='通过'?badge('通过','green'):badge('存疑','amber'),c[2]]))}<div class="note ${g.checks.some(c=>c[1]==='存疑')?'warn':'ok'}" style="margin-top:10px">${g.checks.some(c=>c[1]==='存疑')?'发现 '+g.checks.filter(c=>c[1]==='存疑').length+' 项存疑，已记入问题台账，待责任部门复核。':'全部检查通过，指南完整、规范，依据现行有效。'}</div>`:'<div class="empty"><div class="pic">📖</div>选择事项并运行检测，核验办事指南的完整性、规范性及依据有效性</div>'}`;
+ }else{
+  body=`<div class="form-row3">${select('检测表单','mon-form',['企业开办申请表','食品经营许可申请表'])}${select('测试数据集','mon-data',['标准数据','边界数据','异常数据'])}<div class="field"><label>&nbsp;</label>${btn('运行表单检测','form-run','primary')}</div></div>
+  ${S.formResult?`<div class="panel-t">检测结果 · 使用测试数据，不产生真实申报</div>${table(['测试操作','预期','实际','结果'],FORM_TESTS.map(t=>[t.op,t.exp,t.act,t.res==='通过'?badge('通过','green'):badge('存疑','amber')]))}<div class="note warn" style="margin-top:10px">存疑项 1 项：超长经营范围未触发字数上限提示，已记入问题台账。</div>`:'<div class="empty"><div class="pic">📝</div>选择表单与测试数据集并运行检测，使用测试数据检测表单操作及校验提示，避免产生真实申报</div>'}`;
+ }
+ return `
+<div class="kpi-row" style="margin-bottom:16px">
+ <div class="kpi"><div class="n">12</div><div class="l">巡检任务（本月）</div></div>
+ <div class="kpi"><div class="n">8</div><div class="l">指南检测（次）</div></div>
+ <div class="kpi"><div class="n">6</div><div class="l">表单检测（次）</div></div>
+ <div class="kpi"><div class="n">3</div><div class="l">问题台账（待处理）</div></div>
+</div>
+${panel('政务服务效能监测智能体 <span class="tagline">独立部署 · 非侵入式运行</span>',`<div class="tabs">${[['guide','指南检测'],['form','表单检测']].map(([k,l])=>`<button class="${tab===k?'active':''}" data-action="mon-tab" data-name="${k}">${l}</button>`).join('')}</div>${body}`)}`;
+},
+/* ---------- 能力市场 ---------- */
+market(){
+ const kw=(S.marketKw||'').trim();
+ const catalog=[
+  ...INTERFACES.map(f=>({name:f.name,type:'政务接口',use:f.use,st:f.st,go:'iface'})),
+  ...[['网申填报智能体','网申填报'],['协同办事智能体','事项组合办理'],['客服辅助智能体','在线客服'],['智能审查智能体','审批审查'],['辅助受理智能体','窗口受理'],['效能监测智能体','效能监测'],['办事推送智能体','主动推送'],['政策问答智能体','政策问答'],['材料处理智能体','材料处理']].map(([n,u])=>({name:n,type:'智能体',use:u,st:'运行中',go:'path'})),
+  ...[['企业开办联办工作流','企业开办'],['跨部门协同工作流','联办'],['证照复用工作流','证照复用'],['退补提醒工作流','退补提醒'],['审查辅助工作流','审查辅助'],['办结通知工作流','办结通知']].map(([n,u])=>({name:n,type:'工作流',use:u,st:'已配置',go:'path'}))];
+ const rows=catalog.filter(c=>!kw||c.name.includes(kw)||c.use.includes(kw));
+ return `
+${panel('能力市场 <span class="tagline">已登记的认知服务、智能体、工作流和政务接口 · 引用后进入受控调用</span>',`
+<div class="field"><label>搜索能力</label><div style="display:flex;gap:8px"><input id="market-q" type="text" value="${esc(S.marketKw||'')}" placeholder="如：证照、审查、联办" style="flex:1;border:1px solid #d5deea;border-radius:6px;padding:8px 10px">${btn('搜索','market-search','primary')}</div></div>
+${table(['能力名称','类型','适用场景','状态','操作'],rows.map(c=>[c.name,badge(c.type,c.type==='政务接口'?'blue':c.type==='智能体'?'purple':'green'),c.use,c.st==='已发布'||c.st==='运行中'?badge(c.st,'green'):badge(c.st,'amber'),`<button class="btn link sm" data-action="market-quote" data-name="${esc(c.name)}" data-go="${c.go}">引用 ›</button>`]))}
+<p class="sub" style="margin-top:8px">共 ${rows.length} 项 · 引用仅记录调用意向，实际调用须经授权范围校验与人工确认。</p>`)}`;
+},
+};
+
+/* ================= 操作 ================= */
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const actions={
+ 'nav':b=>{go(b.dataset.page);log('打开页面：'+(PAGES.find(p=>p[0]===b.dataset.page)?.[1]||b.dataset.page))},
+ 'demo-note':b=>{toast(b.dataset.msg||'演示功能')},
+ 'close-dialog':()=>closeDialog(),
+ 'open-messages':()=>openMessages(),
+ 'close-messages':()=>closeMessages(),
+ 'message-tab':b=>{messageState.tab=b.dataset.name;renderMessages();$('#message-tabs .active').focus()},
+ 'message-page':b=>{const step=+b.dataset.step;messageState.pages[messageState.tab]+=step;renderMessages();const next=$(`#message-pagination [data-step="${step}"]`);const target=next.disabled?$('#message-pagination button:not(:disabled)'):next;if(target)target.focus()},
+ 'message-go':b=>{closeMessages();actions.nav(b)},
+ 'show-help':()=>showDialog('使用说明','<p>本演示为离线单文件，数据均为演示数据，不连接任何真实业务系统。</p><p>左侧导航切换 13 个功能模块 + 总览与能力市场；每个模块均可实际操作：选择、匹配、生成、执行、采纳等动作都会更新页面状态并记入右侧操作日志。</p><p>右上角 ↻ 可重置全部演示数据。</p>'),
+ 'scroll-top':()=>window.scrollTo({top:0,behavior:'smooth'}),
+ 'reset-demo':()=>{if(confirm('确定重置全部演示数据吗？'))location.reload()},
+ 'clear-log':()=>{S.logs=[];$('#op-log').innerHTML='<div class="empty">暂无操作记录</div>';toast('操作日志已清空',true)},
+ 'right-tab':b=>{S.rightTab=b.dataset.name;renderRightTab()},
+ /* 1A */
+ 'iface-detail':b=>{const f=INTERFACES.find(x=>x.id===b.dataset.id);showDialog(f.id+' · '+f.name,`<div class="kv"><span class="k">业务动作</span><span class="v">${f.use}</span></div><div class="kv"><span class="k">适用事项</span><span class="v">${f.items.join('、')}</span></div><div class="kv"><span class="k">授权范围</span><span class="v">${f.scope}</span></div><div class="kv"><span class="k">发布方</span><span class="v">${f.pub}</span></div><div class="kv"><span class="k">状态</span><span class="v">${f.st}</span></div><p style="margin-top:10px">${esc(f.desc)}</p><p class="sub" style="margin-top:6px">接口发布仍由原平台管理；引用仅记录能力名称、适用事项与授权范围。</p><div class="actions">${btn('引用到办事路径','iface-quote','primary',`data-id="${f.id}"`)}${btn('关闭','close-dialog','ghost')}</div>`)},
+ 'iface-quote':b=>{closeDialog();const f=INTERFACES.find(x=>x.id===b.dataset.id);log('引用接口：'+f.name+'（'+f.id+'）');toast('已引用 '+f.name+'，可在路径规划中调用',true);go('path')},
+ 'auth-calc':()=>{const sc=SCENARIOS.find(s=>s.name===$('#auth-scene').value);const task=$('#auth-task').value;const usable=INTERFACES.filter(f=>sc.can.includes(f.id));
+  S._authHtml=`<div class="note ok"><b>承接完成：</b>${esc(sc.id)}；${esc(sc.perm)}；${esc(sc.auth)}。当前任务「${esc(task)}」可用接口 <b>${usable.length}</b> 个。</div>`+table(['接口编号','能力名称','授权范围','状态'],usable.map(f=>[f.id,f.name,f.scope,badge('可用','green')]));
+  S.authRecords.unshift({time:nowTime(),scene:sc.name+' · '+task,result:'可用 '+usable.length+' 个接口'});log('授权承接：'+sc.name+'，可用接口 '+usable.length+' 个');render()},
+ 'judge-run':()=>{const id=$('#judge-iface').value.split(' ')[0];const f=INTERFACES.find(x=>x.id===id);const item=$('#judge-item').value;const act=$('#judge-act').value;
+  const inScope=f.items.includes('全部事项')||f.items.includes(item);
+  let res,cls,why=[];
+  if(!inScope){res='不适用';cls='red';why.push('该接口适用事项为：'+f.items.join('、')+'，不包含「'+item+'」。');}
+  else{why.push('适用事项校验通过（'+f.items.join('、')+'）。');why.push('授权范围校验通过（'+f.scope+'）。');
+   if(act==='写'&&f.scope.startsWith('写')){res='受限通过';cls='amber';why.push('写入类动作：须人工确认与安全裁决后方可调用。');}
+   else if(act==='写'){res='不适用';cls='red';why.push('该接口仅支持读动作，不可执行写入。');}
+   else{res='通过';cls='green';why.push('读动作在授权范围内，可直接调用。');}}
+  S._judgeHtml=`<div class="note ${cls==='green'?'ok':cls==='amber'?'warn':'err'}"><b>判定结果：${res}</b><br>${why.map(w=>'▪ '+esc(w)).join('<br>')}</div>`;
+  S.judgeRecords.unshift({time:nowTime(),iface:f.id+' '+f.name,result:res});log('适用判定：'+f.name+' × '+item+'（'+act+'）→ '+res);render()},
+ /* 1B */
+ 'skill-match':()=>{const t=$('#sk-type').value,p=$('#sk-problem').value,o=$('#sk-out').value;
+  const ranked=SKILLS.map(s=>{let sc=0.5;if(s.types.includes(t))sc+=0.25;if(s.problems.includes(p))sc+=0.15;if(s.out.includes(o))sc+=0.10;return {...s,score:Math.round(sc*100)}}).sort((a,b)=>b.score-a.score).slice(0,4);
+  S._skillRanked=ranked;
+  S._skillHtml=table(['技能 / 工具','匹配度','输出','匹配原因','操作'],ranked.map(s=>[`<b>${s.name}</b><br><span class="sub">${s.id}</span>`,`<b>${s.score}%</b>`,s.out.join('、'),s.why,`<button class="btn sm" data-action="skill-pick" data-id="${s.id}">采用</button>`]));
+  log('技能匹配：'+t+' × '+p+' → 首选 '+ranked[0].name+'（'+ranked[0].score+'%）');render()},
+ 'skill-pick':b=>{const s=SKILLS.find(x=>x.id===b.dataset.id);S.pickedSkills=S.pickedSkills||[];if(S.pickedSkills.some(x=>x.id===s.id)){toast('该技能已在方案中');return}
+  const ranked=(S._skillRanked||[]).find(x=>x.id===s.id);S.pickedSkills.push({...s,score:ranked?ranked.score:85});log('采用技能：'+s.name+'（第 '+S.pickedSkills.length+' 步）');toast('已采用 '+s.name,true);render()},
+ 'skill-clear':()=>{S.pickedSkills=[];S._skillHtml='';log('已清空技能方案');render()},
+ 'skill-pop':()=>{S.pickedSkills.pop();render()},
+ 'skill-apply':()=>{if(!S.pickedSkills?.length){toast('请先采用至少一个技能');return}log('技能方案已应用到路径规划（'+S.pickedSkills.length+' 步）');toast('已应用到路径规划',true);go('path')},
+ /* 1C */
+ 'onto-tab':b=>{S.ontoTab=b.dataset.name;render()},
+ 'onto-node':b=>{S.ontoSel=b.dataset.name;render()},
+ 'onto-add':()=>{const v=$('#onto-new').value.trim();if(!v){errToast('请输入对象类型名称');return}if(S.ontoAttrs.some(o=>o.type===v)){errToast('该对象类型已存在');return}
+  S.ontoAttrs.push({type:v,color:'#8492a6',attrs:[['编码','字符串','必填，唯一','内部']]});S.ontoSel=v;log('新增本体对象类型：'+v);toast('已新增对象类型 '+v+'，请到属性字典补齐属性',true);render()},
+ 'dict-del':b=>{const obj=S.ontoAttrs.find(o=>o.type===(S.dictSel||'政务事项'));const a=obj.attrs.splice(+b.dataset.i,1);log('删除属性：'+obj.type+' · '+a[0][0]);render()},
+ 'dict-add':()=>{const name=$('#attr-name').value.trim();if(!name){errToast('请输入属性名');return}const obj=S.ontoAttrs.find(o=>o.type===(S.dictSel||'政务事项'));
+  obj.attrs.push([name,$('#attr-type').value,$('#attr-rule').value.trim()||'可空',$('#attr-level').value]);log('新增属性：'+obj.type+' · '+name);toast('已添加属性 '+name,true);render()},
+ 'rel-add':()=>{const from=$('#rel-from').value,to=$('#rel-to').value;const id='RL-'+String(S.relRules.length+1).padStart(2,'0');
+  S.relRules.push({id,from,rel:$('#rel-name').value,to,card:$('#rel-card').value,desc:$('#rel-desc').value.trim()||'—'});log('新增关联规则：'+from+' —'+$('#rel-name').value+'→ '+to);toast('已添加关联规则 '+id,true);render()},
+ /* 1D */
+ 'oquery-run':()=>{S.qKw=$('#q-kw').value;S.qTypes=$$('[data-qtype]').filter(c=>c.checked).map(c=>c.dataset.qtype);log('统一查询：关键词“'+(S.qKw||'全部')+'”，'+S.qTypes.length+' 类对象');render()},
+ 'oquery-detail':b=>{const r=QUERY_INDEX.find(x=>x.name===b.dataset.name);const rels=S.relRules.filter(x=>x.from===r.type||x.to===r.type);
+  showDialog('对象详情 · '+r.name,`<div class="kv"><span class="k">对象类型</span><span class="v">${r.type}</span></div><div class="kv"><span class="k">关键标识</span><span class="v">${r.key}</span></div><div class="kv"><span class="k">来源系统</span><span class="v">${r.src}</span></div><div class="kv"><span class="k">更新时间</span><span class="v">${r.upd}</span></div><p style="margin-top:10px"><b>关联关系：</b>${rels.length?rels.map(x=>esc(x.from+' —'+x.rel+'→ '+x.to)).join('<br>'):'暂无'}</p><div class="actions">${btn('关闭','close-dialog','ghost')}</div>`)},
+ /* 1E */
+ 'path-gen':()=>{S.pathGoal=$('#path-goal')?.value||S.pathGoal||'网申填报';S._plan=clone(PATH_GOALS[S.pathGoal].steps);S._planDone=0;S._planRunning=false;S._planLog='';log('生成编排方案：'+S.pathGoal+'（'+S._plan.length+' 步）');render()},
+ 'path-run':async b=>{if(S._planRunning||!S._plan)return;S._planRunning=true;render();
+  for(let i=0;i<S._plan.length;i++){S._planDone=i;const el=$('#ps-'+i);if(el)el.classList.add('current');const st=$('#rv-status');await sleep(650);const el2=$('#ps-'+i);if(el2){el2.classList.remove('current');el2.classList.add('done')}log('执行步骤 '+(i+1)+'：'+S._plan[i][0]+'（'+S._plan[i][2]+'）')}
+  S._planDone=S._plan.length;S._planRunning=false;S._planLog='<div class="note ok"><b>执行完成：</b>'+S._plan.length+' 步全部完成'+(S._plan.some(s=>s[4])?'，其中确认后调用步骤均已通过人工确认':'')+'。执行上下文与调用时限已分派至各能力，结果已回写业务端。</div>';log('编排方案执行完成：'+S.pathGoal);render();toast('编排方案执行完成',true)},
+ 'path-human':()=>{log('路径规划转人工：'+S.pathGoal);showDialog('转人工','<p>已将当前任务转交人工窗口，规划方案与已执行步骤一并移交。</p><p class="sub">转交内容：任务目标、事项关系、已生成的编排方案、确认节点记录。</p><div class="actions">'+btn('确认转交','close-dialog','primary')+'</div>')},
+ /* 1F */
+ 'opt-sel':b=>{S.optSel=b.dataset.name;render()},
+ 'opt-adopt':()=>{const fb=FEEDBACKS.find(f=>f.id===(S.optSel||'FB-01'));S.adopted=S.adopted.filter(a=>a.id!==fb.id);S.adopted.push({id:fb.id,status:'已采纳'});S.todos=S.todos.filter(t=>!t.t.includes(fb.id));log('采纳优化候选：'+fb.id+'（'+fb.type+'）');toast('已采纳候选，进入影响分析',true);render()},
+ 'opt-reject':()=>{const fb=FEEDBACKS.find(f=>f.id===(S.optSel||'FB-01'));S.adopted=S.adopted.filter(a=>a.id!==fb.id);S.adopted.push({id:fb.id,status:'已退回'});log('退回优化候选：'+fb.id);render()},
+ 'opt-impact':()=>{const fb=FEEDBACKS.find(f=>f.id===(S.optSel||'FB-01'));showDialog('业务配置影响分析 · '+fb.id,`<p><b>候选：</b>${esc(fb.type)}</p><p><b>可能影响：</b>${fb.impact.map(esc).join('、')}</p><p><b>受影响任务与角色：</b>涉及事项的网申填报、窗口受理与审批审查环节；客服与审批角色需同步口径。</p><p><b>灰度与回退：</b>建议先在单一事项灰度发布，观察 7 日；回退时恢复上一版本配置，受影响任务按原规则继续办理。</p><div class="actions">${btn('关闭','close-dialog','ghost')}</div>`)},
+ /* 2A */
+ 'cond-toggle':b=>{const item=ITEMS_2A.find(x=>x.name===(S.premItem||ITEMS_2A[0].name));if(!S._conds||S._condsItem!==item.name){S._conds=clone(item.conds);S._condsItem=item.name}
+  const order=['满足','待确认','不满足','不涉及'];const c=S._conds[+b.dataset.i];c[1]=order[(order.indexOf(c[1])+1)%order.length];log('前提条件更新：'+c[0]+' → '+c[1]);render()},
+ 'pref-save':()=>{const item=ITEMS_2A.find(x=>x.name===(S.premItem||ITEMS_2A[0].name));item.prefill.forEach((f,i)=>{const el=$('#pref-'+i);if(el)f[1]=el.value.trim()});S.prefillDone[item.name]=true;log('预填已保存（待办事人核对）：'+item.name);toast('预填信息已保存，请核对后运行预校验',true);render()},
+ 'precheck-run':()=>{const item=ITEMS_2A.find(x=>x.name===(S.premItem||ITEMS_2A[0].name));const rows=[];
+  item.prefill.forEach((f,i)=>{rows.push([f[0],f[1]?'通过':'不通过',f[1]?'已填写':'缺失，请补充',f[1]?'':i])});
+  const conds=S._conds&&S._condsItem===item.name?S._conds:item.conds;
+  rows.push(['证照有效期','通过','营业执照在有效期内','']);
+  rows.push(['材料齐全性',conds.some(c=>c[1]==='不满足')?'不通过':'通过',conds.some(c=>c[1]==='不满足')?'有前置条件不满足：'+conds.filter(c=>c[1]==='不满足').map(c=>c[0]).join('、'):'材料清单 8 项齐全','']);
+  const bad=rows.filter(r=>r[1]==='不通过').length;
+  S._precheckHtml=table(['校验项','结果','说明','操作'],rows.map(r=>[r[0],r[1]==='通过'?badge('通过','green'):badge('不通过','red'),r[2],r[3]!==''?`<button class="btn link sm" data-action="precheck-goto" data-i="${r[3]}">定位字段</button>`:'—']))+`<div class="note ${bad?'warn':'ok'}" style="margin-top:10px">${bad?`发现 ${bad} 项问题，请按修正提示补充后重新校验。`:'全部校验通过，可以提交受理。'}</div>`;
+  log('审查预校验：'+item.name+'，'+(rows.length-bad)+'/'+rows.length+' 项通过');render()},
+ 'precheck-goto':b=>{const el=$('#pref-'+b.dataset.i);if(el){el.focus();el.scrollIntoView({block:'center'});el.style.borderColor='#ed4014';setTimeout(()=>el.style.borderColor='',1600)}},
+ /* 2B */
+ 'mat-fix':b=>{S.matFixed[b.dataset.k]=true;log('材料修正：'+({tilt:'倾斜纠正',contrast:'对比度增强',seal:'印章遮挡修复'})[b.dataset.k]);render()},
+ 'mat-rerec':()=>{if(S.matFixed.tilt&&S.matFixed.contrast&&S.matFixed.seal){toast('重新识别完成，字段完整度 100%',true);log('材料重新识别完成')}else toast('请先完成倾斜纠正、对比度增强、遮挡修复三项修正')},
+ 'mat-adopt':()=>{log('确认采用修正结果：营业执照（实质内容不变）');addTodo('修正后的营业执照已采用，可用于要素映射','mapping');toast('已确认采用修正结果',true);render()},
+ 'recipe-save':()=>{const name=$('#recipe-name').value.trim();if(!name){errToast('请输入配方名称');return}S.recipes.push({name,items:$('#recipe-item').value,mats:'营业执照、经营场所证明、法定代表人身份证',note:'新建配方，可复用于联办流程。'});log('新建办事配方：'+name);toast('配方已保存',true);render()},
+ 'recipe-apply':b=>{const r=S.recipes[+b.dataset.i];const it=ITEMS_2A.find(x=>r.items.includes(x.name));if(it)S.premItem=it.name;log('应用办事配方：'+r.name);toast('已应用配方「'+r.name+'」，进入办事前提规划',true);go('premise')},
+ 'recipe-del':b=>{const r=S.recipes.splice(+b.dataset.i,1)[0];log('删除办事配方：'+r.name);render()},
+ /* 2C */
+ 'map-one':b=>{const f=FIELDS_2C[+b.dataset.i];S.mappings[f.field]=f.val;log('映射字段：'+f.field+'（置信度 '+f.conf.toFixed(2)+'）');render()},
+ 'map-confirm':b=>{const f=FIELDS_2C[+b.dataset.i];S.confirmed[f.field]=true;S.todos=S.todos.filter(t=>!t.t.includes(f.field));log('人工确认低置信度字段：'+f.field);toast('已人工确认 '+f.field,true);render()},
+ 'map-all':()=>{FIELDS_2C.forEach(f=>S.mappings[f.field]=f.val);log('一键映射全部字段（5/5）');render()},
+ 'map-fill':()=>{if(Object.keys(S.mappings).length<FIELDS_2C.length){toast('请先完成全部字段映射');return}const low=FIELDS_2C.filter(f=>f.conf<0.7&&!S.confirmed[f.field]);if(low.length){toast('低置信度字段须人工确认后方可回填：'+low.map(f=>f.field).join('、'));return}S._mapMsg='已回填到申报表单，低置信度字段均已人工确认。';log('要素回填完成：5/5 项，高置信度直接采用，低置信度已人工确认');toast('回填完成',true);render()},
+ 'map-clear':()=>{S.mappings={};S.confirmed={};S._mapMsg='';render()},
+ /* 2D */
+ 'stuck-sim':()=>{const f=S.pageState?.focus&&S.pageState.focus!=='未聚焦'?S.pageState.focus:'身份证号';S.stuck={field:f,dwell:45,edits:3};S.trace.unshift({time:nowTime(),text:'卡顿检测：字段「'+f+'」停留 45 秒、反复修改 3 次'});log('检测到填报卡顿：'+f);render()},
+ 'stuck-clear':()=>{S.stuck=null;S._askHtml='';log('已清除卡顿状态');render()},
+ 'ask-guide':()=>{S._askHtml='<div class="chat-row"><div class="chat-bubble"><b>办事指南 · 身份证号填写：</b>请输入 18 位居民身份证号码，系统将自动校验格式与有效期；如为港澳台居民，请使用通行证号码并选择对应证件类型。</div></div>';log('主动问询：已推送办事指南');const el=$('#ask-answer');if(el)el.innerHTML=S._askHtml},
+ 'ask-sample':()=>{S._askHtml='<div class="chat-row"><div class="chat-bubble"><b>材料示例：</b>身份证正面照片须完整露出姓名、号码与有效期，四角无遮挡；示例图见办事指南附件 2。</div></div>';log('主动问询：已推送材料示例');const el=$('#ask-answer');if(el)el.innerHTML=S._askHtml},
+ 'ask-human':()=>{S._askHtml='<div class="chat-row"><div class="chat-bubble"><b>已转人工客服：</b>工号 KF-028 正在接入，预计等待 2 分钟；您的填报进度已同步给客服。</div></div>';log('主动问询：已转人工客服');const el=$('#ask-answer');if(el)el.innerHTML=S._askHtml},
+ /* 2E */
+ 'rp-gen':()=>{const q=($('#rp-q').value||'').trim();if(!q){errToast('请输入审查人员的问题');return}
+  let np;if(/地址|租赁|住所/.test(q))np={name:'注册地址与租赁合同一致性核查',obj:'经营场所证明',rule:'《市场主体登记管理条例》第二十一条',risk:'高'};
+  else if(/资本|出资|认缴/.test(q))np={name:'注册资本认缴出资核查',obj:'营业执照',rule:'《公司法》第二十六条',risk:'中'};
+  else if(/法人|身份|任职/.test(q))np={name:'法定代表人任职资格核查',obj:'法定代表人身份证',rule:'《市场主体登记管理条例》第十二条',risk:'高'};
+  else if(/证照|执照|有效期/.test(q))np={name:'营业执照有效期核查',obj:'营业执照',rule:'《公司登记管理条例》第十八条',risk:'中'};
+  else if(/材料|缺失/.test(q))np={name:'材料齐全性补充核查',obj:'申请材料清单',rule:'事项材料目录',risk:'中'};
+  else np={name:'办件信息一致性核查',obj:'办件信息',rule:'事项受理规范',risk:'低'};
+  np.code='RP-'+String(S.reviewPoints.length+1).padStart(3,'0');np.src='审查人员提问';
+  S.reviewPoints.push(np);log('即席生成审查要点：'+np.name+'（'+np.code+'）');toast('已新增审查要点 '+np.code,true);render()},
+ 'rp-risk':b=>{const p=S.reviewPoints[+b.dataset.i];const order=['高','中','低'];p.risk=order[(order.indexOf(p.risk)+1)%3];log('调整审查要点风险：'+p.name+' → '+p.risk);render()},
+ 'rp-del':b=>{const p=S.reviewPoints.splice(+b.dataset.i,1)[0];log('删除审查要点：'+p.name);render()},
+ 'rp-adopt':b=>{const base=REVIEW_BASE.find(x=>x.code===b.dataset.code);S.reviewPoints.push({...base,src:'要点库推荐'});log('采用要点库推荐：'+base.name);render()},
+ /* 2F */
+ 'review-run':async()=>{if(S._reviewRunning)return;S._reviewRunning=true;render();
+  for(let i=0;i<REVIEW_RULES.length;i++){const bar=$('#rv-bar'),st=$('#rv-status');if(bar)bar.style.width=Math.round((i+1)/REVIEW_RULES.length*100)+'%';if(st)st.textContent='正在执行：'+REVIEW_RULES[i].rule+'（'+REVIEW_RULES[i].tool+'）';await sleep(600)}
+  S.reviewResult={time:nowTime(),rows:[
+   {name:'营业执照真实性核查',res:'通过',ev:'证照库比对一致，有效期内',rule:'《公司登记管理条例》第十八条'},
+   {name:'法定代表人身份一致性核查',res:'通过',ev:'统一身份核验通过',rule:'统一身份核验规范'},
+   {name:'注册地址有效性核查',res:'存疑',ev:'注册地址“示例路88号”与经营场所证明“示例路88号之二”表述不一致',rule:'《市场主体登记管理条例》第二十一条'},
+   {name:'材料齐全性核查',res:'通过',ev:'材料清单 8 项齐全',rule:'事项材料目录'},
+   {name:'重复办件核查',res:'通过',ev:'无重复在办办件',rule:'办件状态查询接口'}]};
+  S._reviewRunning=false;log('智能化审查执行完成：4 项通过，1 项存疑');render();toast('审查完成：1 项存疑待复核',true)},
+ 'review-adopt':b=>{S.reviewFeedback.push({i:+b.dataset.i,text:'已采纳审查提示，纳入复核意见。',time:nowTime()});log('采纳审查提示（存疑项）');render()},
+ 'review-fix':b=>{S.reviewFeedback.push({i:+b.dataset.i,text:'已修正：地址表述已统一，复核通过。',time:nowTime()});if(S.reviewResult)S.reviewResult.rows[2].res='通过';log('存疑项已修正，复核通过');render()},
+ 'review-note':b=>{const i=+b.dataset.i;showDialog('补充意见',`<div class="field"><label>对存疑项的补充意见</label><textarea id="rn-text" rows="4" style="width:100%;border:1px solid #d5deea;border-radius:6px;padding:8px 10px" placeholder="如：已电话核实经营场所，地址表述差异为门牌编制原因。"></textarea></div><div class="actions">${btn('保存意见','review-note-save','primary',`data-i="${i}"`)}${btn('取消','close-dialog','ghost')}</div>`)},
+ 'review-note-save':b=>{const t=($('#rn-text').value||'').trim();if(!t){errToast('请输入补充意见');return}S.reviewFeedback.push({i:+b.dataset.i,text:'补充意见：'+t,time:nowTime()});closeDialog();log('补充审查意见已记录');render()},
+ /* 2G */
+ 'mon-tab':b=>{S.monTab=b.dataset.name;render()},
+ 'guide-run':()=>{S.monItem=$('#mon-item').value;S.guideResult=S.monItem;const g=GUIDE_ITEMS.find(x=>x.name===S.monItem);const bad=g.checks.filter(c=>c[1]==='存疑').length;log('指南检测：'+S.monItem+'，'+(g.checks.length-bad)+'/'+g.checks.length+' 项通过');if(bad)addTodo('指南检测发现 '+bad+' 项存疑：'+S.monItem,'monitor');render()},
+ 'form-run':()=>{S.formResult=true;log('表单检测完成：4/5 项通过，1 项存疑（超长经营范围未触发提示）');addTodo('表单检测存疑 1 项：超长经营范围未触发字数上限提示','monitor');render()},
+ /* 市场 */
+ 'market-search':()=>{S.marketKw=$('#market-q').value;render()},
+ 'market-quote':b=>{log('引用能力：'+b.dataset.name);toast('已引用 '+b.dataset.name+'，进入受控调用流程',true);go(b.dataset.go)},
+};
+
+/* ================= 全局事件 ================= */
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-action]');
+ if(b){const fn=actions[b.dataset.action];if(!fn){errToast('未定义操作：'+b.dataset.action);return}
+  try{const r=fn(b);if(r&&r.catch)r.catch(err=>errToast(err.message))}catch(err){errToast(err.message)}
+  return}
+ const row=e.target.closest('tr[data-iface]');
+ if(row){actions['iface-detail']({dataset:{id:row.dataset.iface}})}
+});
+document.addEventListener('change',e=>{
+ const id=e.target.id;
+ if(id==='dict-type'){S.dictSel=e.target.value;render()}
+ else if(id==='prem-item'){S.premItem=e.target.value;S._conds=null;render()}
+ else if(id==='path-goal'){S.pathGoal=e.target.value;S._plan=null;S._planLog='';render()}
+ else if(id==='ask-freq'){S.askFreq=e.target.value;log('提醒频率调整为：'+S.askFreq)}
+ else if(id==='mon-item'){S.monItem=e.target.value}
+});
+document.addEventListener('focusin',e=>{
+ const t=e.target;
+ if(t.dataset&&t.dataset.pg){S.pageState=S.pageState||{focus:'未聚焦',filled:0,page:'网申填报 · 企业开办一件事'};S.pageState.focus=t.dataset.pg;S.focusSince=Date.now();
+  const ff=$('#focus-field');if(ff)ff.textContent=t.dataset.pg;
+  S.trace.unshift({time:nowTime(),text:'聚焦字段「'+t.dataset.pg+'」'});S.trace=S.trace.slice(0,20)}
+});
+document.addEventListener('input',e=>{
+ const t=e.target;
+ if(t.id&&t.id.startsWith('pg-f')){S[t.id]=t.value;
+  const filled=[0,1,2,3].filter(i=>(S['pg-f'+i]||'').trim()).length;
+  S.pageState=S.pageState||{focus:'未聚焦',filled:0,page:'网申填报 · 企业开办一件事'};S.pageState.filled=filled;
+  const fc=$('#fill-count'),fb=$('#fill-bar');if(fc)fc.textContent=filled+' / 4 项';if(fb)fb.style.width=(filled/4*100)+'%'}
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Enter'&&e.target.id==='top-search'){S.marketKw=e.target.value.trim();go('market')}
+ if(e.key==='Enter'&&e.target.id==='market-q'){S.marketKw=e.target.value.trim();render()}
+ if(e.key==='Enter'&&e.target.id==='q-kw'){actions['oquery-run']()}
+ if(e.key==='Enter'&&e.target.id==='rp-q'){actions['rp-gen']()}
+ if(e.key==='Escape'){closeMessages();closeDialog();}
+});
+setInterval(()=>{if(S.page==='page'&&S.focusSince){const el=$('#dwell-time');if(el)el.textContent=Math.floor((Date.now()-S.focusSince)/1000)}},1000);
+
+/* ================= 启动 ================= */
+S.pageState={focus:'未聚焦',filled:0,page:'网申填报 · 企业开办一件事'};
+render();
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 display_name: "好记星"
 first_name: "好记星"
 summary: "Virtual goal-character for 随心记 in the AI 3D office; keeps Nakamura's saved articles and sends a weekly knowledge briefing every Friday at 19:00."
-rank: "6"
+rank: 6
 updated: "2026-11-24"
 ---
 

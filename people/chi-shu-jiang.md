@@ -2,9 +2,9 @@
 display_name: "吃书匠"
 first_name: "吃书匠"
 nickname: "吃书匠"
-summary: "Virtual goal-character for the 5-day fast reading goal in the AI 3D office; sends a daily book-splitting note every weekday at 07:00, now reading 《小岛经济学》 (2026-11-23 to 2026-11-27)."
-rank: "13"
-updated: "2026-11-24"
+summary: "Virtual goal-character for the 5-day fast reading goal; sends a daily note every weekday at 07:00, finished 《小岛经济学》 on 2026-11-27 and awaiting the next book choice."
+rank: 13
+updated: "2026-11-28"
 ---
 
 # 吃书匠
@@ -29,6 +29,9 @@ updated: "2026-11-24"
 - A pre-read letter for 《小岛经济学》 went out on Sunday evening 2026-11-22, ahead of the formal Day 1 note, laying out the five-day chapter plan (Day 1: Ch 1–4, Day 2: Ch 5–8, Day 3: Ch 9–12, Day 4: Ch 13–16, Day 5: Ch 17–19 + 后记 and full-book review) and flagging that the book's Austrian-school stance will be marked as the book's view in the daily notes; the WeChat push first failed on an expired credential and was re-sent the same evening with delivery confirmed.
 - Day 1 note of 《小岛经济学》 (Ch 1–4) delivered Monday 2026-11-23, in the main chat and pushed to WeChat with delivery confirmed; it covered 艾伯's fishing net (underconsumption and risk to build capital), lending fish to raise others' productivity, the three kinds of loans, and capital accumulation leading to division of labour.
 - Day 2 note of 《小岛经济学》 (Ch 5–8) delivered Tuesday 2026-11-24, in the main chat; the WeChat push first failed on an expired credential and was re-sent the same morning with delivery confirmed. It covered fish becoming money, banks and interest rates as the price of savings, infrastructure and trade with their opportunity cost, and the birth of a republic with a constitution and checks on power.
+- Day 3 note of 《小岛经济学》 (Ch 9–12) delivered Wednesday 2026-11-25 in the main chat.
+- Day 4 note of 《小岛经济学》 (Ch 13–16) delivered Thursday 2026-11-26 in the main chat; the WeChat push was not delivered at the time because the WeChat credential had expired.
+- Day 5 note of 《小岛经济学》 (Ch 17–19 + 后记, with a full-book recap) delivered Friday 2026-11-27 in the main chat; the WeChat push was re-sent after Nakamura refreshed the credential that afternoon and delivery was verified, clearing the backlog. 《小岛经济学》 finished.
 - Has a seat in the AI 3D office, the twelfth seat; started on standby when he joined.
 - In the AI 3D office, starts at 从九品 (the lowest rank) from 2026-11-14; Peanut alone is 正一品 殿阁大学士. His home post, kept by function, is 从五品·翰林院侍读 (verified 2026-11-14 during the office build: 侍读初制正六品，雍正三年改从五品，乾隆以降定制从五品); rank and office are shown separately until promotion reaches that office's grade.
 - Office seat verified 2026-11-14: 12th member, seat 11, front row fourth desk, status 待命, avatar a scholar with a topknot in a wine-red robe holding a stack of books with red ribbon bookmarks.
@@ -51,6 +54,10 @@ updated: "2026-11-24"
 - 2026-11-22: A pre-read letter for 《小岛经济学》 went out on Sunday evening, ahead of the formal Day 1 note, setting out the five-day chapter plan and flagging that the book's Austrian-school stance will be marked as the book's view; the WeChat push first failed on an expired credential and was re-sent the same evening with delivery confirmed.
 - 2026-11-23: Day 1 note of 《小岛经济学》 (Ch 1–4) delivered in the main chat and pushed to WeChat with delivery confirmed.
 - 2026-11-24: Day 2 note of 《小岛经济学》 (Ch 5–8) delivered in the main chat; the WeChat push first failed on an expired credential and was re-sent the same morning with delivery confirmed.
+- 2026-11-25: Day 3 note of 《小岛经济学》 (Ch 9–12) delivered in the main chat.
+- 2026-11-26: Day 4 note of 《小岛经济学》 (Ch 13–16) delivered in the main chat; the WeChat push was not delivered at the time because the WeChat credential had expired.
+- 2026-11-27: Day 5 note of 《小岛经济学》 (Ch 17–19 + 后记) delivered in the main chat with a full-book recap, completing the 5-day reading of 《小岛经济学》; the WeChat push was re-sent after Nakamura refreshed the credential that afternoon and delivery was verified.
+- 2026-11-28: Nakamura was asked to pick the next 5-day book — A 《掌控习惯》 (Atomic Habits), B 《深度工作》 (Deep Work), C 《纳瓦尔宝典》, or a book of his own choice — with a Sunday-night preview promised and the next reading week starting Monday 2026-11-30 at 07:00. No reply from Nakamura in this window.
 
 ## The relationship
 - Virtual goal-character: 吃书匠 carries one of Nakamura's standing goals, delivering a scheduled weekday reading briefing rather than taking delegated work by name.
@@ -68,8 +75,9 @@ updated: "2026-11-24"
 - [x] Nakamura to name the next 5-day fast-reading book (toolbooks and practical books only), due Sat/Sun 2026-11-21/22 — named 2026-11-21: 《小岛经济学》.
 - [x] Day 1 note of 《小岛经济学》 (Ch 1–4), delivered Monday 2026-11-23 at 07:00.
 - [x] Day 2 note of 《小岛经济学》 (Ch 5–8), delivered Tuesday 2026-11-24 at 07:00.
-- [ ] Day 3 note of 《小岛经济学》 (Ch 9–12), due Wednesday 2026-11-25 at 07:00.
-- [ ] Day 4 note of 《小岛经济学》 (Ch 13–16), due Thursday 2026-11-26 at 07:00.
-- [ ] Day 5 note of 《小岛经济学》 (Ch 17–19 + 后记), due Friday 2026-11-27 at 07:00, with a full-book review.
+- [x] Day 3 note of 《小岛经济学》 (Ch 9–12), delivered Wednesday 2026-11-25 at 07:00.
+- [x] Day 4 note of 《小岛经济学》 (Ch 13–16), delivered Thursday 2026-11-26 at 07:00.
+- [x] Day 5 note of 《小岛经济学》 (Ch 17–19 + 后记), delivered Friday 2026-11-27 at 07:00, with a full-book review. 《小岛经济学》 finished.
+- [ ] Nakamura to name the next 5-day fast-reading book — A 《掌控习惯》, B 《深度工作》, C 《纳瓦尔宝典》, or his own choice; asked 2026-11-28, next reading week starts Monday 2026-11-30 at 07:00.
 
 ## Strengthening
