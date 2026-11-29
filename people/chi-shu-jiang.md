@@ -2,9 +2,9 @@
 display_name: "吃书匠"
 first_name: "吃书匠"
 nickname: "吃书匠"
-summary: "Virtual goal-character for the 5-day fast reading goal; sends a daily note every weekday at 07:00, finished 《小岛经济学》 on 2026-11-27 and awaiting the next book choice."
+summary: "Virtual goal-character for the 5-day fast reading goal; sends a daily note every weekday at 07:00, third book 《枪炮、病菌与钢铁》 named 2026-11-29, reading 2026-11-30 to 2026-12-04."
 rank: 13
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 # 吃书匠
@@ -32,6 +32,7 @@ updated: "2026-11-28"
 - Day 3 note of 《小岛经济学》 (Ch 9–12) delivered Wednesday 2026-11-25 in the main chat.
 - Day 4 note of 《小岛经济学》 (Ch 13–16) delivered Thursday 2026-11-26 in the main chat; the WeChat push was not delivered at the time because the WeChat credential had expired.
 - Day 5 note of 《小岛经济学》 (Ch 17–19 + 后记, with a full-book recap) delivered Friday 2026-11-27 in the main chat; the WeChat push was re-sent after Nakamura refreshed the credential that afternoon and delivery was verified, clearing the backlog. 《小岛经济学》 finished.
+- Third book: 《枪炮、病菌与钢铁》 (Guns, Germs, and Steel, Jared Diamond, 中信出版社 2020 版， 王道还/廖月娟译， 20 chapters + 前言/开场白/收场白/2017 版后记）, named by Nakamura on Sunday 2026-11-29 (his message read “细菌、钢铁与病菌”); reading week 2026-11-30 to 2026-12-04, split by the book's four parts (Day 1: 前言+开场白+第 1-3 章， Day 2: 第 4-7 章， Day 3: 第 8-10 章， Day 4: 第 11-14 章， Day 5: 第 15-20 章 + 收场白 + 2017 版后记 + 全书总复盘）. Directory verified 2026-11-29 against 中信书店、当当云阅读、得到 APP (all consistent). The book's environmental/geographic-determinism thesis must be marked as the book's view, not neutral fact; its contested status in academia may be noted in one sentence.
 - Has a seat in the AI 3D office, the twelfth seat; started on standby when he joined.
 - In the AI 3D office, starts at 从九品 (the lowest rank) from 2026-11-14; Peanut alone is 正一品 殿阁大学士. His home post, kept by function, is 从五品·翰林院侍读 (verified 2026-11-14 during the office build: 侍读初制正六品，雍正三年改从五品，乾隆以降定制从五品); rank and office are shown separately until promotion reaches that office's grade.
 - Office seat verified 2026-11-14: 12th member, seat 11, front row fourth desk, status 待命, avatar a scholar with a topknot in a wine-red robe holding a stack of books with red ribbon bookmarks.
@@ -58,6 +59,7 @@ updated: "2026-11-28"
 - 2026-11-26: Day 4 note of 《小岛经济学》 (Ch 13–16) delivered in the main chat; the WeChat push was not delivered at the time because the WeChat credential had expired.
 - 2026-11-27: Day 5 note of 《小岛经济学》 (Ch 17–19 + 后记) delivered in the main chat with a full-book recap, completing the 5-day reading of 《小岛经济学》; the WeChat push was re-sent after Nakamura refreshed the credential that afternoon and delivery was verified.
 - 2026-11-28: Nakamura was asked to pick the next 5-day book — A 《掌控习惯》 (Atomic Habits), B 《深度工作》 (Deep Work), C 《纳瓦尔宝典》, or a book of his own choice — with a Sunday-night preview promised and the next reading week starting Monday 2026-11-30 at 07:00. No reply from Nakamura in this window.
+- 2026-11-29: Nakamura named the third book, 《枪炮、病菌与钢铁》 (his message: "吃书匠，细菌、钢铁与病菌"); the reading week is scheduled Monday 2026-11-30 to Friday 2026-12-04 at 07:00 each day, split by the book's four parts (Day 1: 前言+开场白+第 1-3 章， Day 2: 第 4-7 章， Day 3: 第 8-10 章， Day 4: 第 11-14 章， Day 5: 第 15-20 章 + 收场白 + 2017 版后记 and full-book review), with the book's environmental/geographic-determinism thesis to be marked as the book's view in the notes. A pre-read letter went out the same afternoon he named it.
 
 ## The relationship
 - Virtual goal-character: 吃书匠 carries one of Nakamura's standing goals, delivering a scheduled weekday reading briefing rather than taking delegated work by name.
@@ -78,6 +80,11 @@ updated: "2026-11-28"
 - [x] Day 3 note of 《小岛经济学》 (Ch 9–12), delivered Wednesday 2026-11-25 at 07:00.
 - [x] Day 4 note of 《小岛经济学》 (Ch 13–16), delivered Thursday 2026-11-26 at 07:00.
 - [x] Day 5 note of 《小岛经济学》 (Ch 17–19 + 后记), delivered Friday 2026-11-27 at 07:00, with a full-book review. 《小岛经济学》 finished.
-- [ ] Nakamura to name the next 5-day fast-reading book — A 《掌控习惯》, B 《深度工作》, C 《纳瓦尔宝典》, or his own choice; asked 2026-11-28, next reading week starts Monday 2026-11-30 at 07:00.
+- [x] Nakamura to name the next 5-day fast-reading book — A 《掌控习惯》, B 《深度工作》, C 《纳瓦尔宝典》, or his own choice; asked 2026-11-28, next reading week starts Monday 2026-11-30 at 07:00 — named 2026-11-29: 《枪炮、病菌与钢铁》.
+- [ ] Day 1 note of 《枪炮、病菌与钢铁》 (前言+开场白+第 1-3 章), due Monday 2026-11-30 at 07:00.
+- [ ] Day 2 note of 《枪炮、病菌与钢铁》 (第 4-7 章), due Tuesday 2026-12-01 at 07:00.
+- [ ] Day 3 note of 《枪炮、病菌与钢铁》 (第 8-10 章), due Wednesday 2026-12-02 at 07:00.
+- [ ] Day 4 note of 《枪炮、病菌与钢铁》 (第 11-14 章), due Thursday 2026-12-03 at 07:00.
+- [ ] Day 5 note of 《枪炮、病菌与钢铁》 (第 15-20 章 + 收场白 + 2017 版后记), due Friday 2026-12-04 at 07:00, with a full-book review. 《枪炮、病菌与钢铁》 to finish.
 
 ## Strengthening
