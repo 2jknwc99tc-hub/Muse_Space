@@ -2,9 +2,9 @@
 display_name: "古典老师"
 first_name: "古典老师"
 nickname: "古典老师"
-summary: "Virtual goal-character for daily classical-essence study in the AI 3D office; sends 5 essences daily at 18:00, studying 《盐铁论》 first from 2026-11-21."
+summary: "Virtual goal-character for daily classical-essence study in the AI 3D office; sends 5 essences daily at 18:00, studying 《盐铁论》 first, through 卷七 by 2026-11-29 with 卷八 next."
 rank: 14
-updated: "2026-11-24"
+updated: "2026-11-30"
 ---
 
 # 古典老师
@@ -20,6 +20,13 @@ updated: "2026-11-24"
 - Second issue delivered 2026-11-21 at 18:00 in the main chat and pushed to WeChat with delivery confirmed; the first issue under the 《盐铁论》-first order, its 5 items from 《盐铁论·本议》 (two), 《盐铁论·力耕》 (two), and 《盐铁论·通有》 (one).
 - Third issue delivered 2026-11-22 at 18:00 in the main chat, its 5 items from 《盐铁论·通有》, 《盐铁论·错币》, 《盐铁论·禁耕》, 《盐铁论·复古》, and 《盐铁论·非鞅》; the WeChat push first failed on an expired credential and was re-sent the same evening with delivery confirmed.
 - Fourth issue delivered 2026-11-23 at 18:00 in the main chat and pushed to WeChat with delivery confirmed; its 5 items from 《盐铁论·晁错》, 《盐铁论·刺权》, 《盐铁论·刺复》, 《盐铁论·论儒》, and 《盐铁论·忧边》.
+- Fifth issue delivered 2026-11-24 at 18:00 in the main chat and pushed to WeChat with delivery confirmed; its 5 items from 《盐铁论》第 13–17 篇 (园池、轻重、未通、地广、贫富).
+- Sixth issue delivered 2026-11-25 at 18:00 in the main chat and pushed to WeChat with delivery confirmed; its 5 items from 《盐铁论》第 18–22 篇 (毁学、褒贤、相刺、殊路、讼贤).
+- Seventh issue delivered 2026-11-26 at 18:00 in the main chat; its 5 items from 《盐铁论》第 23–27 篇 (遵道、论诽、孝养、刺议、利议). The WeChat push was re-sent and verified 2026-11-27 after the credential refresh.
+- Eighth issue delivered 2026-11-27 at 18:00 in the main chat and pushed to WeChat with delivery confirmed; its 5 items from 《盐铁论》第 28–32 篇 (国疾、散不足、救匮、箴石、除狭).
+- Ninth issue delivered 2026-11-28 at 18:00 in the main chat; its 5 items from 《盐铁论》卷六后四篇 to 卷七首篇 (疾贪、后刑、授时、水旱、崇礼). The WeChat push first failed on an expired credential and was re-sent and verified 2026-11-30.
+- Tenth issue delivered 2026-11-29 at 18:00 in the main chat; its 5 items from 《盐铁论·卷七》 (备胡、执务、能言、取下、击之). The WeChat push first failed on an expired credential and was re-sent and verified 2026-11-30.
+- Eleventh issue, due 2026-11-30 at 18:00, is to take its 5 items from 《盐铁论·卷八》.
 - Context: Nakamura decided on 2026-11-20 that classical literature does not suit the 5-day fast reading (he felt he absorbed little from 《盐铁论》); classical texts move to this slow daily study instead, and 吃书匠 keeps the fast-reading goal for toolbooks only.
 - Joined the AI 3D office 2026-11-20 at Nakamura's request ("进3D办公室"), the thirteenth seat, starting on standby.
 - In the AI 3D office, starts at 从九品 (the lowest rank) from 2026-11-20; Peanut alone is 正一品 殿阁大学士. His home post, kept by function, is 正四品·翰林院侍读学士； rank and office are shown separately until promotion reaches that office's grade.
@@ -33,6 +40,12 @@ updated: "2026-11-24"
 - 2026-11-21: Second issue delivered at 18:00, the first under the 《盐铁论》-first order, with 5 items from 《盐铁论·本议》 (two), 《盐铁论·力耕》 (two), and 《盐铁论·通有》 (one), in the main chat and pushed to WeChat with delivery confirmed.
 - 2026-11-22: Third issue delivered at 18:00, with 5 items from 《盐铁论·通有》, 《盐铁论·错币》, 《盐铁论·禁耕》, 《盐铁论·复古》, and 《盐铁论·非鞅》, in the main chat; the WeChat push first failed on an expired credential and was re-sent the same evening with delivery confirmed.
 - 2026-11-23: Fourth issue delivered at 18:00, with 5 items from 《盐铁论·晁错》, 《盐铁论·刺权》, 《盐铁论·刺复》, 《盐铁论·论儒》, and 《盐铁论·忧边》, in the main chat and pushed to WeChat with delivery confirmed.
+- 2026-11-24: Fifth issue delivered at 18:00, with 5 items from 《盐铁论》第 13–17 篇 (园池、轻重、未通、地广、贫富), in the main chat and pushed to WeChat with delivery confirmed.
+- 2026-11-25: Sixth issue delivered at 18:00, with 5 items from 《盐铁论》第 18–22 篇 (毁学、褒贤、相刺、殊路、讼贤), in the main chat and pushed to WeChat with delivery confirmed.
+- 2026-11-26: Seventh issue delivered at 18:00, with 5 items from 《盐铁论》第 23–27 篇 (遵道、论诽、孝养、刺议、利议), in the main chat; the WeChat push was re-sent and verified 2026-11-27.
+- 2026-11-27: Eighth issue delivered at 18:00, with 5 items from 《盐铁论》第 28–32 篇 (国疾、散不足、救匮、箴石、除狭), in the main chat and pushed to WeChat with delivery confirmed.
+- 2026-11-28: Ninth issue delivered at 18:00, with 5 items from 《盐铁论》卷六后四篇 to 卷七首篇 (疾贪、后刑、授时、水旱、崇礼), in the main chat; the WeChat push was re-sent and verified 2026-11-30.
+- 2026-11-29: Tenth issue delivered at 18:00, with 5 items from 《盐铁论·卷七》 (备胡、执务、能言、取下、击之), in the main chat; the WeChat push was re-sent and verified 2026-11-30.
 
 ## The relationship
 - Virtual goal-character: 古典老师 carries one of Nakamura's standing goals, delivering a scheduled daily study briefing rather than taking delegated work by name.
@@ -45,6 +58,13 @@ updated: "2026-11-24"
 - [x] Second issue delivered Saturday 2026-11-21 at 18:00, the first 《盐铁论》 issue.
 - [x] Third issue delivered Sunday 2026-11-22 at 18:00, and re-sent to WeChat the same evening with delivery confirmed.
 - [x] Fourth issue delivered Monday 2026-11-23 at 18:00, and pushed to WeChat with delivery confirmed.
+- [x] Fifth issue delivered Tuesday 2026-11-24 at 18:00, and pushed to WeChat with delivery confirmed.
+- [x] Sixth issue delivered Wednesday 2026-11-25 at 18:00, and pushed to WeChat with delivery confirmed.
+- [x] Seventh issue delivered Thursday 2026-11-26 at 18:00, and re-sent to WeChat with delivery verified 2026-11-27.
+- [x] Eighth issue delivered Friday 2026-11-27 at 18:00, and pushed to WeChat with delivery confirmed.
+- [x] Ninth issue delivered Saturday 2026-11-28 at 18:00, and re-sent to WeChat with delivery verified 2026-11-30.
+- [x] Tenth issue delivered Sunday 2026-11-29 at 18:00, and re-sent to WeChat with delivery verified 2026-11-30.
+- [ ] Eleventh issue due Monday 2026-11-30 at 18:00, with 5 items from 《盐铁论·卷八》.
 - [x] Office home post confirmed from the office build: 正四品·翰林院侍读学士， seat 12, front-row centre desk.
 - [ ] Study 《盐铁论》 first from 2026-11-21, essences picked in chapter order; move to other classics only after 《盐铁论》 is covered.
 
