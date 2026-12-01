@@ -2,8 +2,8 @@
 display_name: "贾维斯"
 first_name: "贾维斯"
 summary: "Virtual goal-character for the daily embodied-intelligence trends in the AI 3D office; sends new scenes, products, services, and financing news every day at 10:00."
-rank: 10
-updated: "2026-11-24"
+rank: "10"
+updated: "2026-12-01"
 ---
 
 # 贾维斯
@@ -28,6 +28,7 @@ updated: "2026-11-24"
 - Ninth issue delivered Sunday 2026-11-22 at 10:00 in the main chat and pushed to WeChat with delivery confirmed, with no verifiable new item in any of the four categories (new scenes, new products, new services, financing) in the window.
 - Tenth issue delivered Monday 2026-11-23 at 10:00 in the main chat and pushed to WeChat with delivery confirmed, with two financing items — 至简动力's reported $100 million Pre-A round led by Ant Group, at a reported $1.6 billion valuation (per Bloomberg and the company's chairman), and 微亿智造 restarting its Hong Kong IPO, seeking up to about HK$585 million — and no verifiable new scene, new product, or new service that day. The issue also noted, as a window-out item, 光锥交互's 2026-11-21 launch of the "小唯" bionic emotional robot (half-body from ¥69,800).
 - Eleventh issue delivered Tuesday 2026-11-24 at 10:00 in the main chat and pushed to WeChat with delivery confirmed, with three new items — one new scene (four ministries' "一老一小" plan encouraging service robots for elderly care in institutions and communities), one new product (至简动力's wheeled humanoid iX for public service), and one financing item (章鱼动力 / SynapX's reported new round of several hundred million yuan, with Midea among the new investors) — and no verifiable new service that day.
+- The 2026-11-30 issue was delivered Monday 2026-11-30 at 10:00 in the main chat, verified with 6 new moves led by Walker S3. The WeChat push failed on an expired credential and was not sent; it was one of four backlogged items on 2026-11-30 (that day's Douyin, GitHub, and embodied-intelligence issues, plus the classical-teacher issue), awaiting Nakamura refreshing the credential by sending the WeChat bot a message.
 - Has a seat in the AI 3D office, the ninth seat, in the third row; started on standby when he joined.
 - Look as set out when he joined the office: orange antenna hairpin and a small robot dog.
 - In the AI 3D office, starts at 从九品 (the lowest rank) from 2026-11-13; Peanut alone is 正一品 殿阁大学士. His home post, kept by function, is 工部员外郎; rank and office are shown separately until promotion reaches that office's grade.
@@ -51,6 +52,7 @@ updated: "2026-11-24"
 - 2026-11-22: Ninth issue of the daily embodied-intelligence trends delivered at 10:00, with no verifiable new item in any of the four categories in the window, and pushed to WeChat with delivery confirmed.
 - 2026-11-23: Tenth issue of the daily embodied-intelligence trends delivered at 10:00, with two financing items — 至简动力's reported $100 million Pre-A round led by Ant Group and 微亿智造's restarted Hong Kong IPO — and no verifiable new scene, new product, or new service that day, and pushed to WeChat with delivery confirmed.
 - 2026-11-24: Eleventh issue of the daily embodied-intelligence trends delivered at 10:00, with one new scene (the four-ministry "一老一小" plan encouraging elderly-care service robots), one new product (至简动力's wheeled humanoid iX), and one financing item (章鱼动力 / SynapX's reported new round) — and no verifiable new service that day, and pushed to WeChat with delivery confirmed.
+- 2026-11-30: The 2026-11-30 issue of the daily embodied-intelligence trends delivered at 10:00, verified with 6 new moves led by Walker S3, in the main chat; the WeChat push failed on an expired credential and was not sent, leaving it backlogged until Nakamura refreshes the credential.
 
 ## The relationship
 - Virtual goal-character: 贾维斯 carries one of Nakamura's standing goals, delivering a scheduled daily briefing rather than taking delegated work by name.
@@ -70,6 +72,7 @@ updated: "2026-11-24"
 - [x] Ninth issue of the daily embodied-intelligence trends, delivered Sunday 2026-11-22 at 10:00, with no verifiable new item in any category.
 - [x] Tenth issue of the daily embodied-intelligence trends, delivered Monday 2026-11-23 at 10:00.
 - [x] Eleventh issue of the daily embodied-intelligence trends, delivered Tuesday 2026-11-24 at 10:00.
-- [ ] Next daily embodied-intelligence trends issue, due Wednesday 2026-11-25 at 10:00.
+- [x] The 2026-11-30 issue of the daily embodied-intelligence trends, delivered Monday 2026-11-30 at 10:00 in the main chat, verified with 6 new moves led by Walker S3; WeChat push failed on an expired credential, to be re-sent after Nakamura refreshes it.
+- [ ] Next daily embodied-intelligence trends issue, due Tuesday 2026-12-01 at 10:00.
 
 ## Strengthening
