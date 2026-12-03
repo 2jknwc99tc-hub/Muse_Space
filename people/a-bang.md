@@ -4,7 +4,7 @@ first_name: "大佬G"
 nickname: "大佬G"
 summary: "Virtual goal-character for the GitHub daily TOP 10 in the AI 3D office; sends three Agent Skills TOP 10 lists every day at 09:30."
 rank: "7"
-updated: "2026-12-01"
+updated: "2026-12-03"
 ---
 
 # 大佬G
@@ -16,7 +16,9 @@ updated: "2026-12-01"
 - Every listed skill carries a one-sentence Chinese summary of what it is for, based on its SKILL.md, README, or repo description, with no invented functions.
 - The weekly-growth list needs a 7-day snapshot baseline; the first complete list is from 2026-11-19.
 - The first complete weekly-growth list (against the 2026-11-12 baseline) was delivered Thursday 2026-11-19, led by mattpocock/skills, affaan-m/ECC, and obra/superpowers; the day's three lists were pushed to WeChat.
-- The 2026-11-30 daily lists were delivered in the main chat only; the WeChat push failed on an expired credential and was not sent, leaving them backlogged awaiting Nakamura refreshing the credential by sending the WeChat bot a message.
+- The 2026-11-30 daily lists were delivered in the main chat only; the WeChat push first failed on an expired credential, and they were re-sent and verified on 2026-12-01, as one of eight backlogged items cleared that day after Nakamura refreshed the credential.
+- The 2026-12-02 daily lists were delivered in the main chat only; the WeChat push first failed on an expired credential, and they were re-sent on the evening of 2026-12-02 after the credential was restored, with delivery verified, clearing the backlog of six. The total-Stars top 10 was unchanged from the day before, mattpocock/skills still first at 337,190 stars and leading obra/superpowers (330,605) by 6,585; elementalsouls/Claude-BugHunter stayed the fastest riser of the week at +10,285 stars in seven days (+47.8%).
+- The 2026-12-03 daily lists were delivered in the main chat as a corrected version: the morning WeChat push had two errors — the one-sentence summaries were left in English instead of Chinese, and the video list included false positives (generic collections and knowledge-graph tools) — so the lists were reworked and the corrected version was sent in the main chat instead. The corrected WeChat re-send then failed on an expired credential (after 8 sends since the morning refresh) and was still pending Nakamura refreshing it by sending the WeChat bot any message; the erroneous WeChat version already sent cannot be recalled. In the corrected lists, mattpocock/skills still led the total-Stars list at 337,923 stars, ahead of obra/superpowers (331,461) by 6,462; Leonxlnx/taste-skill passed JuliusBrussee/caveman by 250 stars, swapping 7th and 8th; elementalsouls/Claude-BugHunter stayed the fastest riser of the week at +10,160 stars in seven days (+44.1%); on the video list, kajisho5/ffmpeg-skill passed kangarooking/cangjie-skill by 210 stars, swapping 3rd and 4th, and bangtutorial/bang-motion held 10th, 68 stars ahead of the 11th entry.
 - Results are delivered directly to Nakamura on WeChat via the iLink bridge proactive push, not only in the main chat.
 - Nakamura scored the 2026-11-13 daily lists 4 via WeChat, for the Friday 20:00 office review.
 - Has a seat in the AI 3D office, where Nakamura can see 大佬G's status; started on standby when the office expanded on 2026-11-12.
@@ -29,7 +31,9 @@ updated: "2026-12-01"
 - 2026-11-12: Nakamura asked for the four goals — 随心记, GitHub 每日榜单, 每周 AI 大事, and 抖音每日热梗 — to be made into characters in the 3D office so he could see their status, and 大佬G joined the office as the GitHub 每日榜单 character that day.
 - 2026-11-13: Nakamura scored the day's GitHub TOP 10 lists 4 via WeChat, for the Friday 20:00 office review.
 - 2026-11-19: The first complete weekly-growth TOP 10 list (against the 2026-11-12 baseline) was delivered, led by mattpocock/skills, affaan-m/ECC, and obra/superpowers; the total-Stars and video lists were unchanged from the day before, with no new entries and none dropping out.
-- 2026-11-30: The day's three TOP 10 lists were delivered in the main chat only; the WeChat push failed on an expired credential, leaving them backlogged until Nakamura refreshes the credential.
+- 2026-11-30: The day's three TOP 10 lists were delivered in the main chat only; the WeChat push first failed on an expired credential, and they were re-sent and verified on 2026-12-01.
+- 2026-12-02: The day's three TOP 10 lists were delivered in the main chat only; the WeChat push first failed on an expired credential, and they were re-sent on the evening of 2026-12-02 with delivery verified, clearing the backlog of six.
+- 2026-12-03: The day's three TOP 10 lists were delivered in the main chat as a corrected version, after the morning WeChat push went out with two errors (summaries left in English; video list padded with false positives); the corrected WeChat re-send failed on an expired credential and was still pending a credential refresh.
 
 ## The relationship
 - Virtual goal-character: 大佬G carries one of Nakamura's standing goals, delivering a scheduled daily briefing rather than taking delegated work by name.
@@ -38,6 +42,7 @@ updated: "2026-12-01"
 - The GitHub Agent Skills ecosystem Nakamura tracks each morning.
 
 ## Open threads
-- [ ] WeChat re-send of the 2026-11-30 daily lists, pending Nakamura refreshing the credential.
+- [x] WeChat re-send of the 2026-11-30 daily lists, re-sent and verified 2026-12-01; and of the 2026-12-02 daily lists, re-sent and verified on the evening of 2026-12-02.
+- [ ] WeChat re-send of the corrected 2026-12-03 daily lists, pending Nakamura refreshing the credential by sending the WeChat bot any message; the erroneous morning WeChat version cannot be recalled.
 
 ## Strengthening

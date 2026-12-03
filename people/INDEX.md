@@ -15,4 +15,4 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **经济哥** — `~/memory/people/jing-ji-ge.md` — Virtual goal-character for the weekly China-economy trends in the AI 3D office; sends a roundup drawn only from eight named banks every Wednesday at 12:00.
 - **Bengji** — `~/memory/people/bengji.md` — Virtual goal-character for the weekly ontology research trends in the AI 3D office; sends a weekly roundup every Friday at 18:00.
 - **吃书匠** — `~/memory/people/chi-shu-jiang.md` — Virtual goal-character for the 5-day fast reading goal; sends a daily note every weekday at 07:00, third book 《枪炮、病菌与钢铁》 named 2026-11-29, reading 2026-11-30 to 2026-12-04.
-- **古典老师** — `~/memory/people/gu-dian-lao-shi.md` — Virtual goal-character for daily classical-essence study in the AI 3D office; sends 5 essences daily at 18:00, studying 《盐铁论》 first, twelfth issue from 卷九 delivered 2026-12-01.
+- **古典老师** — `~/memory/people/gu-dian-lao-shi.md` — Virtual goal-character for daily classical-essence study in the AI 3D office; sends 5 essences daily at 18:00, studying 《盐铁论》 first, thirteenth issue from 卷九 delivered 2026-12-02.
