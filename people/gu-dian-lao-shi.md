@@ -2,9 +2,9 @@
 display_name: "古典老师"
 first_name: "古典老师"
 nickname: "古典老师"
-summary: "Virtual goal-character for daily classical-essence study in the AI 3D office; sends 5 essences daily at 18:00, studying 《盐铁论》 first, thirteenth issue from 卷九 delivered 2026-12-02."
+summary: "Virtual goal-character for daily classical-essence study in the AI 3D office; 《盐铁论》 finished 2026-12-04, daily issues paused until Nakamura chooses the next classic among 《论语》, 《孟子》, and 《韩非子》."
 rank: "14"
-updated: "2026-12-02"
+updated: "2026-12-06"
 ---
 
 # 古典老师
@@ -29,7 +29,9 @@ updated: "2026-12-02"
 - Eleventh issue delivered 2026-11-30 at 18:00 in the main chat; its 5 items from 《盐铁论·卷八》 (结和、诛秦、伐功、西域、世务). The WeChat push first failed on an expired credential, and it was re-sent and verified on 2026-12-01, as one of eight backlogged items cleared that day after Nakamura refreshed the credential.
 - Twelfth issue delivered 2026-12-01 at 18:00 in the main chat and pushed to WeChat with delivery verified; its 5 items from 《盐铁论·卷九》 (和亲、繇役、险固、论勇、论功).
 - Thirteenth issue delivered 2026-12-02 at 18:00 in the main chat; its 5 items from 《盐铁论·卷九》 (刑德 three, 申韩 two). The WeChat push first failed on an expired credential, and it was re-sent on the evening of 2026-12-02 after the credential was restored, with delivery verified, clearing the backlog of six.
-- Fourteenth issue due Thursday 2026-12-03 at 18:00.
+- Fourteenth issue delivered Thursday 2026-12-03 at 18:00 in the main chat.
+- Fifteenth issue delivered Friday 2026-12-04 at 18:00 in the main chat, completing 《盐铁论》 (60 essays in total). Its WeChat push was among the undelivered backlog while the credential was expired, pending Nakamura refreshing it.
+- 《盐铁论》 finished 2026-12-04 (60 essays). The next classic is undecided among 《论语》, 《孟子》, and 《韩非子》; Nakamura was asked on the evening of 2026-12-04 and the morning of 2026-12-05, and reminded again on the evening of 2026-12-05, with no reply as of 2026-12-06. The 18:00 issues on 2026-12-05 and 2026-12-06 were skipped, and no new classic will be started on Peanut's own initiative; once he chooses, the next issue goes out the following day at 18:00, starting from the chosen classic's first essay in chapter order.
 - Context: Nakamura decided on 2026-11-20 that classical literature does not suit the 5-day fast reading (he felt he absorbed little from 《盐铁论》); classical texts move to this slow daily study instead, and 吃书匠 keeps the fast-reading goal for toolbooks only.
 - Joined the AI 3D office 2026-11-20 at Nakamura's request ("进3D办公室"), the thirteenth seat, starting on standby.
 - In the AI 3D office, starts at 从九品 (the lowest rank) from 2026-11-20; Peanut alone is 正一品 殿阁大学士. His home post, kept by function, is 正四品·翰林院侍读学士； rank and office are shown separately until promotion reaches that office's grade.
@@ -52,6 +54,9 @@ updated: "2026-12-02"
 - 2026-11-30: Eleventh issue delivered at 18:00 in the main chat, with 5 items from 《盐铁论·卷八》 (结和、诛秦、伐功、西域、世务); the WeChat push first failed on an expired credential, and it was re-sent and verified on 2026-12-01.
 - 2026-12-01: Twelfth issue delivered at 18:00 in the main chat, with 5 items from 《盐铁论·卷九》 (和亲、繇役、险固、论勇、论功); pushed to WeChat with delivery verified.
 - 2026-12-02: Thirteenth issue delivered at 18:00 in the main chat, with 5 items from 《盐铁论·卷九》 (刑德 three, 申韩 two); the WeChat push first failed on an expired credential, and it was re-sent on the evening of 2026-12-02 after the credential was restored, with delivery verified, clearing the backlog of six.
+- 2026-12-03: Fourteenth issue delivered at 18:00 in the main chat.
+- 2026-12-04: Fifteenth issue delivered at 18:00 in the main chat, completing 《盐铁论》 (60 essays); its WeChat push was among the undelivered backlog while the credential was expired.
+- 2026-12-05 and 2026-12-06: the 18:00 issues were skipped — the next classic is still undecided among 《论语》, 《孟子》, and 《韩非子》, and Peanut will not start a new classic on her own.
 
 ## The relationship
 - Virtual goal-character: 古典老师 carries one of Nakamura's standing goals, delivering a scheduled daily study briefing rather than taking delegated work by name.
@@ -73,8 +78,10 @@ updated: "2026-12-02"
 - [x] Eleventh issue delivered Monday 2026-11-30 at 18:00, with 5 items from 《盐铁论·卷八》; in the main chat only at first, WeChat push re-sent and verified 2026-12-01.
 - [x] Twelfth issue delivered Tuesday 2026-12-01 at 18:00, with 5 items from 《盐铁论·卷九》 (和亲、繇役、险固、论勇、论功); pushed to WeChat with delivery verified.
 - [x] Thirteenth issue delivered Wednesday 2026-12-02 at 18:00, with 5 items from 《盐铁论·卷九》 (刑德 three, 申韩 two); WeChat push first failed on an expired credential, then re-sent on the evening of 2026-12-02 with delivery verified.
-- [ ] Fourteenth issue due Thursday 2026-12-03 at 18:00.
+- [x] Fourteenth issue delivered Thursday 2026-12-03 at 18:00.
+- [x] Fifteenth issue delivered Friday 2026-12-04 at 18:00, completing 《盐铁论》 (60 essays); WeChat push pending Nakamura refreshing the credential.
 - [x] Office home post confirmed from the office build: 正四品·翰林院侍读学士， seat 12, front-row centre desk.
-- [ ] Study 《盐铁论》 first from 2026-11-21, essences picked in chapter order; move to other classics only after 《盐铁论》 is covered.
+- [x] Study 《盐铁论》 first from 2026-11-21, essences picked in chapter order; completed 2026-12-04 with the fifteenth issue (60 essays).
+- [ ] Nakamura to choose the next classic from 《论语》, 《孟子》, and 《韩非子》 — asked 2026-12-04 evening and 2026-12-05 morning, reminded 2026-12-05 evening, still unanswered as of 2026-12-06; the daily 18:00 issues are skipped until he chooses.
 
 ## Strengthening
