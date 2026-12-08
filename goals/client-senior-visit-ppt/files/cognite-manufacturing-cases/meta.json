@@ -1,0 +1,15 @@
+{
+  "title": "Cognite 制造业案例（按案例模板）",
+  "type": "presentation",
+  "slide_count": 12,
+  "status": "complete",
+  "description": "12 页可编辑文字 PPTX：封面结论页 + 10 个案例（每案目标、场景痛点、解决方案、价值；痛点与解决方案配图，解决方案含图谱示意图）+ 末页未公开清单与来源。10 案：Aarbakke、Aker BP、TotalEnergies、Cosmo Oil、Moelven、Statnett、北美石化周转、零部件供应商文档抽取，另冰淇淋工厂与延迟焦化/火炬两则 Cognite 官方 Demo（已标为 Demo，非客户部署）。只用已核实数字，未公开项以虚线标示；价值数字保留“预计/最高/估计/厂商口径”等限定。",
+  "primary_output": "cognite-manufacturing-cases.pptx",
+  "outputs": [
+    {
+      "kind": "pptx",
+      "path": "cognite-manufacturing-cases.pptx"
+    }
+  ],
+  "source_content": "workspace/cognite-manufacturing-ppt/cognite-cases-content.md（未纳入备份，为构建源文件）"
+}

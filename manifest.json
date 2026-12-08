@@ -1,12 +1,12 @@
 {
   "format_version": "1",
-  "backup_date": "2026-12-07",
+  "backup_date": "2026-12-08",
   "backup_timezone": "Asia/Shanghai",
   "assistant": "Peanut",
   "owner": "Nakamura",
   "repository": "2jknwc99tc-hub/Muse_Space",
   "notes": "Muse 备份导出格式 v1。manifest.json 本身不在文件列表中（自引用无法校验）。导入时按清单逐个核对 sha256，缺文件或哈希不符就先停下、不要猜。",
-  "file_count": 158,
+  "file_count": 167,
   "files": [
     {
       "path": "README.md",
@@ -139,6 +139,11 @@
       "sha256": "6ffad1917a82005504df0d8dce5a9e1bc1b32500d4cd9ce466c09d2efb96453f"
     },
     {
+      "path": "achievements/2026-12-08.md",
+      "purpose": "当日成果清单（人类可读）",
+      "sha256": "77494ff08f92b4beb07c93829593ceced740a0645fc7e812c689e805206675bd"
+    },
+    {
       "path": "deliverables/2026-11-14-anthropic-ipo-roadshow/Anthropic-IPO-Roadshow-Deck-2026-11-10.pdf",
       "purpose": "工作成果：Anthropic IPO 路演幻灯片 PDF（从路演视频抽帧还原，共 56 页）",
       "sha256": "449f0349702abfea82ae9ceda3a88a731fd713b5cee3359fdebbde6aed115c14"
@@ -186,7 +191,7 @@
     {
       "path": "goals/5/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "12f9d589ae2259de19e5050d17a59668cbf72c9f6e00ec943a40291cf33b351c"
+      "sha256": "67a09239171897cf86fc657d4b0830d6a6f219b852c21e39e0672b3bd026be9d"
     },
     {
       "path": "goals/ai-3d-office-weekly-review/GOAL.md",
@@ -206,7 +211,7 @@
     {
       "path": "goals/ai/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "697ffc44ec98d14fcd434d0ec8f69aff3a44dc34dd7e2dc7d5a0b7a7f3c75089"
+      "sha256": "8ab0194aff5300410b04bc661cd142b8cd59cd54a40642e3649ea4a2ef996e39"
     },
     {
       "path": "goals/chaoshan-weekend-trip/GOAL.md",
@@ -234,6 +239,16 @@
       "sha256": "03946b4bdb1255ae110e1b040f6787cec4887b197563bd9fb5199087486aeb10"
     },
     {
+      "path": "goals/client-senior-visit-ppt/files/cognite-manufacturing-cases/cognite-manufacturing-cases.pptx",
+      "purpose": "工作成果：Cognite 制造业案例 PPT（12 页可编辑文字，按案例模板：目标、场景痛点、解决方案、价值，配图谱示意图）",
+      "sha256": "2a8c23e51c3c37d8ab162b7e728b8bf7c0f3f5e5a63ae613cf697c234279abf7"
+    },
+    {
+      "path": "goals/client-senior-visit-ppt/files/cognite-manufacturing-cases/meta.json",
+      "purpose": "工作成果元数据：Cognite 制造业案例 PPT 结构说明（对应新助手 workspace/goals/client-senior-visit-ppt/files/）",
+      "sha256": "2fabab73596ed128e537a835dc56f2fee6abb33bd476b8dd74732af30d1eaf91"
+    },
+    {
       "path": "goals/client-senior-visit-ppt/files/cognite-manufacturing-ppt-draft/cognite-manufacturing-ppt-draft.pptx",
       "purpose": "工作成果：Cognite 制造业 PPT 12 页草稿（幻灯仔按终稿第十二节大纲制作；整页图片版式，Nakamura 审阅中）",
       "sha256": "062a92d5083e04f05e846cc48f9717a5b952e7c1686e6995f57a42bac3561587"
@@ -242,6 +257,16 @@
       "path": "goals/client-senior-visit-ppt/files/cognite-manufacturing-ppt-draft/meta.json",
       "purpose": "工作成果元数据：Cognite 制造业 PPT 草稿结构说明（对应新助手 workspace/goals/client-senior-visit-ppt/files/）",
       "sha256": "b7a79769b563a238e847e1678882ba2d542a36aecddac51bc68364b38df8ae95"
+    },
+    {
+      "path": "goals/client-senior-visit-ppt/files/palantir-neo4j-tigergraph-cases/meta.json",
+      "purpose": "工作成果元数据：三厂商制造业案例 PPT 结构说明（对应新助手 workspace/goals/client-senior-visit-ppt/files/）",
+      "sha256": "4c2d39cbaee9fd9d0f1f87a46c9cc0a5ec64df6b0b62edb40ef9518d32a0fac6"
+    },
+    {
+      "path": "goals/client-senior-visit-ppt/files/palantir-neo4j-tigergraph-cases/palantir-neo4j-tigergraph-cases.pptx",
+      "purpose": "工作成果：Palantir / Neo4j / TigerGraph 制造业案例 PPT（14 页可编辑文字，按案例模板：目标、场景痛点、解决方案、价值，配图谱示意图）",
+      "sha256": "9941afc2f8d076f57a825cd37bb6ed776435a0ed59a3d6fe384882ac959306f9"
     },
     {
       "path": "goals/client-senior-visit-ppt/files/senior-visit-generic-materials-v6/meta.json",
@@ -256,7 +281,7 @@
     {
       "path": "goals/client-senior-visit-ppt/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "e99854b720ecbdce48c9750a290f466b82c8f74dbd92b47a364be560da2d4e75"
+      "sha256": "75cfe487de6887a1d3f6b5997a36d76ab720a7cbc9cea77522f2677e4f8e07e1"
     },
     {
       "path": "goals/codex-github/GOAL.md",
@@ -321,7 +346,7 @@
     {
       "path": "goals/github/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "eed6ed57fb280de9e734156131acabd20c5fa13ca7cccc7023f69d8a8ddba49c"
+      "sha256": "4d8794bd72dabb7ab134b374cf413bbb620924ed3ec862bcf6443e32d561b2a2"
     },
     {
       "path": "goals/goal-2/GOAL.md",
@@ -331,7 +356,7 @@
     {
       "path": "goals/goal-2/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "d9ba7620dd080f4d9c154ee1ebd267e8682c64517a81d2d658c24bd98a718d0e"
+      "sha256": "aa3415d9204b19d2e8bb0d457aad2c2948751efe722ee5dcd3327eb251ab6ad7"
     },
     {
       "path": "goals/goal-3/GOAL.md",
@@ -366,7 +391,7 @@
     {
       "path": "goals/goal-5/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "6b0990a0970b83d7ab7a21f89c4637e97503353ac851e44e76f3921a13c216f5"
+      "sha256": "9feb6d16d65d980183705dc39507e44c40002198174f48f8840c7323f0490aad"
     },
     {
       "path": "goals/goal/GOAL.md",
@@ -544,6 +569,21 @@
       "sha256": "d833a67bace08ed544a02ef60d8160662ba292cac5872fdd44448cb3978ad3ed"
     },
     {
+      "path": "goals/sanwei-tiandi-technical-exchange-preparation/GOAL.md",
+      "purpose": "目标说明（对应新助手 workspace/goals/<slug>/GOAL.md）",
+      "sha256": "80106e400c347fa6f47dfa7262cf9a13d4df861e878037b0617e134c22ddc042"
+    },
+    {
+      "path": "goals/sanwei-tiandi-technical-exchange-preparation/files/sanweitiandi-technical-exchange-outline-20261208.md",
+      "purpose": "工作成果：三维天地技术交流提纲一页版（对方速览、合作点位图、5 个耦合点、轻/中/深三档合作模式、会上核实问题与红线）",
+      "sha256": "2cfd51565ac04710457ec6d10e07090e6dbfb22c9e544cf461710b3b9cb9d3ab"
+    },
+    {
+      "path": "goals/sanwei-tiandi-technical-exchange-preparation/goal.json",
+      "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
+      "sha256": "d25d4bffa78876d331484bbf59c3b50a6d64a98d0d3587295eb22a5ca859f2d1"
+    },
+    {
       "path": "goals/shanwei-and-shantou-travel-guide/GOAL.md",
       "purpose": "目标说明（对应新助手 workspace/goals/<slug>/GOAL.md）",
       "sha256": "90d0a1b36e7adc943c31b5067f45f07bff4e8953b90ac760d5154d568a4b1ba7"
@@ -566,7 +606,7 @@
     {
       "path": "goals/top-20/goal.json",
       "purpose": "目标结构化记录：标题、状态、日程、角色名、用途",
-      "sha256": "01ebd6e4768781b43eebb6a9e10cdbb5e08b5982cf0836554896311e113219ba"
+      "sha256": "0d457d76a2f8162d1765b481fd22c1eb26dd7eada9d17997ed1a45f6fbae4064"
     },
     {
       "path": "groups/INDEX.md",
@@ -581,7 +621,7 @@
     {
       "path": "memory/MEMORY.md",
       "purpose": "长期记忆（对应新助手的 ~/MEMORY.md）",
-      "sha256": "3c386c01fe375d21f3db86a360211b6f23cf57571b0884a21ec8783f4ab3ce09"
+      "sha256": "7a79bead990b91f1ba8db0c7fffb3cb963ac35184ec3d3f2aca0b649186ba519"
     },
     {
       "path": "memory/daily/2026-11-12.md",
@@ -714,6 +754,11 @@
       "sha256": "9e80e715c2a70f9aeec1be725df67dc1b6f3ad1fbc9e07a81e0b26c366492c53"
     },
     {
+      "path": "memory/daily/2026-12-08.md",
+      "purpose": "每日日志（对应新助手的 ~/memory/YYYY-MM-DD.md）",
+      "sha256": "eb75a184dd8feebccc2887124a292d24711e5310852cb012d1a69ecf5f1cd87a"
+    },
+    {
       "path": "people/INDEX.md",
       "purpose": "人物索引",
       "sha256": "0bcb224bbab245b95a771fa12792d5fe0c6207b9c758f2332b0a6af31191d497"
@@ -791,12 +836,12 @@
     {
       "path": "tasks/scheduled.json",
       "purpose": "定时任务清单：标题、日程、用途（不含执行凭证）",
-      "sha256": "7ebf68e39349c342cd6f2ba19d7c078cfbb11146aa2e64750992c21283888ac8"
+      "sha256": "e1392563a1297410fd93a6eafc4629c93997a3dae780e3ac11c0225f14e4434d"
     },
     {
       "path": "tasks/tracked.json",
       "purpose": "跟踪事项清单：标题、状态、说明",
-      "sha256": "a5fc510e35d25a0ea58951ab217eaf6abfeec45e2187de41d70e259798a49af9"
+      "sha256": "37716c2702d27dabc8d1908c65af9234278a5a15c855f324a07049bdc42f5b85"
     }
   ]
 }

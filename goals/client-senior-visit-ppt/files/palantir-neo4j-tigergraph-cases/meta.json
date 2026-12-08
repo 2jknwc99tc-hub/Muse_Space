@@ -1,0 +1,15 @@
+{
+  "title": "Palantir / Neo4j / TigerGraph 制造业案例（按案例模板）",
+  "type": "presentation",
+  "slide_count": 14,
+  "status": "complete",
+  "description": "14 页可编辑文字 PPTX：封面结论页 + 12 个案例（每案目标、场景痛点、解决方案、价值；痛点与解决方案配图，解决方案含图谱示意图）+ 末页未公开清单与来源。12 案：Palantir 4（Airbus、Ursa Major、Eaton 演示、bp）、Neo4j 4（BASF、波士顿科学、卡特彼勒、美国陆军）、EcocomityChain 参考模型 1、TigerGraph 3（JLR、Ford、Illumina）。只用调研报告已核实数字，未公开的本体名/算法名/阈值在图中以虚线标示，不冒充厂商公布模型；价值数字保留厂商口径等限定。",
+  "primary_output": "palantir-neo4j-tigergraph-cases.pptx",
+  "outputs": [
+    {
+      "kind": "pptx",
+      "path": "palantir-neo4j-tigergraph-cases.pptx"
+    }
+  ],
+  "source_content": "workspace/cognite-manufacturing-ppt/vendor-cases-content.md（未纳入备份，为构建源文件）"
+}
