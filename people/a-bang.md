@@ -3,7 +3,7 @@ display_name: "大佬G"
 first_name: "大佬G"
 nickname: "大佬G"
 summary: "Virtual goal-character for the GitHub Agent Skills TOP 10 in the AI 3D office; sends two TOP 10 lists weekly, every Thursday at 12:00."
-rank: "7"
+rank: 7
 updated: "2026-12-06"
 ---
 

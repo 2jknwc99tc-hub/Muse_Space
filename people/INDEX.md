@@ -15,4 +15,4 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **经济哥** — `~/memory/people/jing-ji-ge.md` — Virtual goal-character for the weekly China-economy trends in the AI 3D office; sends a roundup drawn only from eight named banks every Wednesday at 12:00.
 - **Bengji** — `~/memory/people/bengji.md` — Virtual goal-character for the weekly ontology research trends in the AI 3D office; sends a weekly roundup every Friday at 18:00.
 - **吃书匠** — `~/memory/people/chi-shu-jiang.md` — Virtual goal-character for the book-reading goal; re-reading 《小岛经济学》 then 《枪炮、病菌与钢铁》 in depth over 6 weeks from 2026-12-07, with a daily note at 07:00.
-- **古典老师** — `~/memory/people/gu-dian-lao-shi.md` — Virtual goal-character for daily classical-essence study in the AI 3D office; 《盐铁论》 finished 2026-12-04, daily issues paused until Nakamura chooses the next classic among 《论语》, 《孟子》, and 《韩非子》.
+- **古典老师** — `~/memory/people/gu-dian-lao-shi.md` — Virtual goal-character for daily classical-essence study; 《盐铁论》 finished 2026-12-04, Nakamura chose 《韩非子》 on 2026-12-09, issues resuming that evening.

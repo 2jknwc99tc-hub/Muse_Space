@@ -3,7 +3,7 @@ display_name: "吃书匠"
 first_name: "吃书匠"
 nickname: "吃书匠"
 summary: "Virtual goal-character for the book-reading goal; re-reading 《小岛经济学》 then 《枪炮、病菌与钢铁》 in depth over 6 weeks from 2026-12-07, with a daily note at 07:00."
-rank: "13"
+rank: 13
 updated: "2026-12-06"
 ---
 
