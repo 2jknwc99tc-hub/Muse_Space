@@ -3,8 +3,8 @@ display_name: "古典老师"
 first_name: "古典老师"
 nickname: "古典老师"
 summary: "Virtual goal-character for daily classical-essence study; 《盐铁论》 finished 2026-12-04, Nakamura chose 《韩非子》 on 2026-12-09, issues resuming that evening."
-rank: 14
-updated: "2026-12-09"
+rank: "14"
+updated: "2026-12-10"
 ---
 
 # 古典老师
@@ -33,6 +33,7 @@ updated: "2026-12-09"
 - Fifteenth issue delivered Friday 2026-12-04 at 18:00 in the main chat, completing 《盐铁论》 (60 essays in total). Its WeChat push was among the undelivered backlog while the credential was expired, pending Nakamura refreshing it.
 - 《盐铁论》 finished 2026-12-04 (60 essays). Nakamura chose the next classic on 2026-12-09: 《韩非子》 (option C, from 《论语》, 《孟子》, and 《韩非子》). Daily issues resume 2026-12-09 at 18:00, starting from 《韩非子》's first essay, 5 essences a day in chapter order, in the same 4-part format (原文、出处、白话、短评).
 - 《韩非子》 is 55 篇 in 20 卷, over 100,000 characters; at 5 excerpts a day it will take about 3–4 months (Peanut's arithmetic from the daily pace, not a figure from the book). Its final 《盐铁论》 essays were on 刑德 and 申韩, so 《韩非子》 follows directly from them.
+- The first 《韩非子》 issue was delivered 2026-12-09 at 18:00 in the main chat, with 5 essences from 《韩非子》's first essay, 《初见秦》 (First Audience with Qin), in the same 4-part format. The WeChat push was pending on the expired credential, among the undelivered backlog; the next issue is due 2026-12-10 at 18:00.
 - The 18:00 issues were skipped 2026-12-05 through 2026-12-08 while no classic had been chosen; Nakamura was asked on the evening of 2026-12-04 and the morning of 2026-12-05, and reminded again on the evening of 2026-12-05, with no reply until his 2026-12-09 choice.
 - Context: Nakamura decided on 2026-11-20 that classical literature does not suit the 5-day fast reading (he felt he absorbed little from 《盐铁论》); classical texts move to this slow daily study instead, and 吃书匠 keeps the fast-reading goal for toolbooks only.
 - Joined the AI 3D office 2026-11-20 at Nakamura's request ("进3D办公室"), the thirteenth seat, starting on standby.
@@ -60,6 +61,7 @@ updated: "2026-12-09"
 - 2026-12-04: Fifteenth issue delivered at 18:00 in the main chat, completing 《盐铁论》 (60 essays); its WeChat push was among the undelivered backlog while the credential was expired.
 - 2026-12-05 to 2026-12-08: the 18:00 issues were skipped — the next classic was still undecided among 《论语》, 《孟子》, and 《韩非子》, and Peanut would not start a new classic on her own.
 - 2026-12-09: Nakamura chose 《韩非子》 (option C) as the next classic; daily issues resume that evening at 18:00 from its first essay, 5 essences a day in the same format.
+- 2026-12-09: First 《韩非子》 issue delivered at 18:00 in the main chat, with 5 essences from its first essay 《初见秦》; the WeChat push was pending on the expired credential.
 
 ## The relationship
 - Virtual goal-character: 古典老师 carries one of Nakamura's standing goals, delivering a scheduled daily study briefing rather than taking delegated work by name.
@@ -86,6 +88,8 @@ updated: "2026-12-09"
 - [x] Office home post confirmed from the office build: 正四品·翰林院侍读学士， seat 12, front-row centre desk.
 - [x] Study 《盐铁论》 first from 2026-11-21, essences picked in chapter order; completed 2026-12-04 with the fifteenth issue (60 essays).
 - [x] Nakamura to choose the next classic from 《论语》, 《孟子》, and 《韩非子》 — asked 2026-12-04 evening and 2026-12-05 morning, reminded 2026-12-05 evening, and asked again 2026-12-09; chosen 2026-12-09: 《韩非子》.
-- [ ] First 《韩非子》 issue, due 2026-12-09 at 18:00, starting from its first essay.
+- [x] First 《韩非子》 issue, delivered 2026-12-09 at 18:00 in the main chat, starting from its first essay 《初见秦》.
+- [ ] WeChat re-send of the first 《韩非子》 issue, pending Nakamura refreshing the credential by sending the WeChat bot any message.
+- [ ] Next 《韩非子》 issue, due 2026-12-10 at 18:00.
 
 ## Strengthening
