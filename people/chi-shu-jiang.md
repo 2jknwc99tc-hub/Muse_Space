@@ -3,8 +3,8 @@ display_name: "吃书匠"
 first_name: "吃书匠"
 nickname: "吃书匠"
 summary: "Virtual goal-character for the book-reading goal; re-reading 《小岛经济学》 then 《枪炮、病菌与钢铁》 in depth over 6 weeks from 2026-12-07, with a daily note at 07:00."
-rank: 13
-updated: "2026-12-06"
+rank: "13"
+updated: "2026-12-11"
 ---
 
 # 吃书匠
@@ -39,6 +39,7 @@ updated: "2026-12-06"
 - Day 5 note of 《枪炮、病菌与钢铁》 (第 15-20 章 + 收场白 + 2017 版后记, with a full-book review) delivered Friday 2026-12-04 at 07:00. 《枪炮、病菌与钢铁》 finished.
 - Re-read decision, 2026-12-07 00:31: Nakamura said the 5-day fast reads of the two books were too rough and he had not absorbed them, and asked to re-read them in depth, with Peanut setting the pace. The plan is 6 weeks in total, 《小岛经济学》 first for 2 weeks (2026-12-07 to 2026-12-18, 2 chapters a day), then 《枪炮、病菌与钢铁》 for 4 weeks (2026-12-21 to 2027-01-15, 1 chapter a day). 《盐铁论》 is not re-read, because 古典老师 has already studied it essay by essay. The two books are Peanut's reading of Nakamura's words "这两本书": he did not name them, and Peanut told him so at the time ("要是理解错了你说一声"); he had not confirmed or corrected the identification by the end of that conversation. If he corrects it later, the correction governs.
 - Re-read format, set with the decision: no longer a 15-minute fast read — each day's note is about 2500–3000 words, about 25 minutes, structured as 今日范围 / 论证链条 / 关键证据 / 反方与争议 / 今日金句 / 读后一问 / 明日预告, with a full-book review on the last day. The 反方与争议 section is to be written seriously: 《小岛经济学》 is an Austrian-school view, and the environmental determinism of 《枪炮、病菌与钢铁》 is contested in academia. The scheduled task `book-reading-weekly` was renamed “精读重读两本书” and its text updated; the re-read notes are archived with a -reread suffix.
+- Re-read Day 5 of 《小岛经济学》 (Ch 9–10, on the government learning to spend without taxing and on inflation as money growing faster than fish) delivered Friday 2026-12-11 in the main chat; the WeChat push was not delivered because the credential had not been restored, and the undelivered backlog then stood at 2 items. Day 6 (Ch 11–12) is due Monday 2026-12-14 at 07:00.
 - Has a seat in the AI 3D office, the twelfth seat; started on standby when he joined.
 - In the AI 3D office, starts at 从九品 (the lowest rank) from 2026-11-14; Peanut alone is 正一品 殿阁大学士. His home post, kept by function, is 从五品·翰林院侍读 (verified 2026-11-14 during the office build: 侍读初制正六品，雍正三年改从五品，乾隆以降定制从五品); rank and office are shown separately until promotion reaches that office's grade.
 - Office seat verified 2026-11-14: 12th member, seat 11, front row fourth desk, status 待命, avatar a scholar with a topknot in a wine-red robe holding books with red ribbon bookmarks.
@@ -56,6 +57,7 @@ updated: "2026-12-06"
 - 2026-11-30 to 2026-12-04: Daily notes for 《枪炮、病菌与钢铁》 delivered Mon–Fri (前言+开场白+第 1-3 章, 第 4-7, 8-10, 11-14, 15-20 章 + 收场白 + 2017 版后记 + full-book review); WeChat pushes were re-sent and verified on 2026-12-01 and 2026-12-02.
 - 2026-12-05: Nakamura was offered three options for the next fast-reading book — A 《原则》, B 《刻意练习》, C 《底层逻辑》 — to decide by Sunday night 2026-12-06.
 - 2026-12-07 00:31: Nakamura asked to re-read the two fast-read books in depth over 6 weeks (see Facts); this replaces naming a new book from the 2026-12-05 options, and the identification of the two books is Peanut's reading, offered for correction and not yet confirmed by him.
+- 2026-12-07 to 2026-12-11: Re-read of 《小岛经济学》 reached Day 5 (Ch 9–10), delivered Friday 2026-12-11 in the main chat; Day 6 (Ch 11–12) is due Monday 2026-12-14 at 07:00.
 
 ## The relationship
 - Virtual goal-character: 吃书匠 carries one of Nakamura's standing goals, delivering a scheduled weekday reading briefing rather than taking delegated work by name.
@@ -64,7 +66,7 @@ updated: "2026-12-06"
 - Books Nakamura wants to read fast, one per week, five days at a time.
 
 ## Open threads
-- [x] First note of 《盐铁论》 Day 1 (第 1-12 篇), delivered Monday 2026-11-16.
+- [x] First note of 《盐铁论》 Day 1 (第 1–12 篇), delivered Monday 2026-11-16.
 - [x] Day 2 note of 《盐铁论》 (第 13–24 篇), delivered Tuesday 2026-11-17.
 - [x] Day 3 note of 《盐铁论》 (第 25–36 篇), delivered Wednesday 2026-11-18.
 - [x] Day 4 note of 《盐铁论》 (第 37–48 篇), delivered Thursday 2026-11-19.
@@ -83,7 +85,9 @@ updated: "2026-12-06"
 - [x] Day 4 note of 《枪炮、病菌与钢铁》 (第 11-14 章), delivered Thursday 2026-12-03 at 07:00.
 - [x] Day 5 note of 《枪炮、病菌与钢铁》 (第 15-20 章 + 收场白 + 2017 版后记), delivered Friday 2026-12-04 at 07:00, with a full-book review. 《枪炮、病菌与钢铁》 finished.
 - [ ] Nakamura to confirm or correct Peanut's reading that the two books to re-read in depth are 《小岛经济学》 and 《枪炮、病菌与钢铁》 — offered 2026-12-07 00:31, not yet confirmed.
-- [ ] Re-read Day 1 note of 《小岛经济学》 (Ch 1–2), due Monday 2026-12-07 at 07:00, in the new in-depth format.
+- [x] Re-read Day 1 note of 《小岛经济学》 (Ch 1–2), delivered Monday 2026-12-07 in the new in-depth format.
+- [x] Re-read Day 5 note of 《小岛经济学》 (Ch 9–10), delivered Friday 2026-12-11 in the main chat; WeChat push not delivered (credential not restored).
+- [ ] Re-read Day 6 note of 《小岛经济学》 (Ch 11–12), due Monday 2026-12-14 at 07:00.
 - [ ] Re-read 《小岛经济学》 over 2 weeks, 2026-12-07 to 2026-12-18, 2 chapters a day.
 - [ ] Re-read 《枪炮、病菌与钢铁》 over 4 weeks, 2026-12-21 to 2027-01-15, 1 chapter a day.
 
