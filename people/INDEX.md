@@ -8,7 +8,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **幻灯仔** — `~/memory/people/a-ying.md` — Virtual PPT teammate; Nakamura delegates turning content into slides, structure, layout, and speaker notes to her through Peanut.
 - **方案哥** — `~/memory/people/a-wen.md` — Virtual Word-proposal teammate; Nakamura delegates Word schemes and briefing materials in the V8 format, conclusion-first and boss/customer-safe, to him through Peanut.
 - **好记星** — `~/memory/people/a-ji.md` — Virtual goal-character for 随心记 in the AI 3D office; keeps Nakamura's saved articles and sends a weekly knowledge briefing every Friday at 19:00.
-- **大佬G** — `~/memory/people/a-bang.md` — Virtual goal-character for the GitHub Agent Skills TOP 10 in the AI 3D office; sends two TOP 10 lists weekly, every Thursday at 12:00.
+- **大佬G** — `~/memory/people/a-bang.md` — Virtual goal-character for the GitHub Agent Skills TOP 10 in the AI 3D office; sends two TOP 10 lists weekly, every Thursday at 12:00, with a Unitree RobotSkills watch section.
 - **A讯仔** — `~/memory/people/a-xun.md` — Virtual goal-character for the weekly AI major events in the AI 3D office; sends a weekly roundup every Friday at 12:00.
 - **DoinB** — `~/memory/people/a-geng.md` — Virtual goal-character for the Douyin daily memes TOP 20 in the AI 3D office; sends the hot-memes list every day at 09:30.
 - **贾维斯** — `~/memory/people/jia-wei-si.md` — Virtual goal-character for the daily embodied-intelligence trends in the AI 3D office; sends new scenes, products, services, and financing news every day at 10:00.

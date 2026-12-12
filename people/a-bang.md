@@ -2,9 +2,9 @@
 display_name: "大佬G"
 first_name: "大佬G"
 nickname: "大佬G"
-summary: "Virtual goal-character for the GitHub Agent Skills TOP 10 in the AI 3D office; sends two TOP 10 lists weekly, every Thursday at 12:00."
+summary: "Virtual goal-character for the GitHub Agent Skills TOP 10 in the AI 3D office; sends two TOP 10 lists weekly, every Thursday at 12:00, with a Unitree RobotSkills watch section."
 rank: "7"
-updated: "2026-12-10"
+updated: "2026-12-12"
 ---
 
 # 大佬G
@@ -22,6 +22,7 @@ updated: "2026-12-10"
 - The 2026-12-03 daily lists were delivered in the main chat as a corrected version: the morning WeChat push had two errors — the one-sentence summaries were left in English instead of Chinese, and the video list included false positives (generic collections and knowledge-graph tools) — so the lists were reworked and the corrected version was sent in the main chat instead. The corrected WeChat re-send then failed on an expired credential (after 8 sends since the morning refresh) and was still pending Nakamura refreshing it by sending the WeChat bot any message; the erroneous WeChat version already sent cannot be recalled. In the corrected lists, mattpocock/skills still led the total-Stars list at 337,923 stars, ahead of obra/superpowers (331,461) by 6,462; Leonxlnx/taste-skill passed JuliusBrussee/caveman by 250 stars, swapping 7th and 8th; elementalsouls/Claude-BugHunter stayed the fastest riser of the week at +10,160 stars in seven days (+44.1%); on the video list, kajisho5/ffmpeg-skill passed kangarooking/cangjie-skill by 210 stars, swapping 3rd and 4th, and bangtutorial/bang-motion held 10th, 68 stars ahead of the 11th entry.
 - The 2026-12-06 daily lists were delivered in the main chat; the three lists' members and rankings were unchanged from the day before. mattpocock/skills led the total-Stars list at 340,512 stars, ahead of obra/superpowers (333,351) by 7,161; elementalsouls/Claude-BugHunter stayed the fastest riser of the week at +8,214 stars in seven days (+30.0%). The WeChat push failed on the expired credential and the lists were among the undelivered backlog awaiting Nakamura refreshing it. These were the last daily lists: from 2026-12-07 the lists go weekly (see the role line above).
 - The first weekly issue was delivered Thursday 2026-12-10 at 12:00 in the main chat: the two TOP 10 lists, by total Stars and by Star increase in the past week (baseline 2026-12-03). mattpocock/skills still led the total-Stars list at 343,755 stars, ahead of obra/superpowers (335,573) by 8,182, and also led the weekly-growth list (+5,832 stars in seven days). The WeChat push failed on the expired credential; the undelivered backlog stood at seven items, pending Nakamura refreshing the credential by sending the WeChat bot any message.
+- Watch list added 2026-12-12 at Nakamura's instruction ("加，周报末尾报它的技能数和 Star 变化"): unitreerobotics/unitree_robotskills (Unitree's official robot skill library, SKILL.md + safety.md per skill) is reported at the end of each weekly issue — skill count and Star change — without occupying a TOP 10 slot. Baseline on 2026-12-12: 129 stars, 17 skills / 15 task kinds (README; the 6 R1-D household skills' end-to-end hardware validation was still pending).
 - Results are delivered directly to Nakamura on WeChat via the iLink bridge proactive push, not only in the main chat.
 - Nakamura scored the 2026-11-13 daily lists 4 via WeChat, for the Friday 20:00 office review.
 - Has a seat in the AI 3D office, where Nakamura can see 大佬G's status; started on standby when the office expanded on 2026-11-12.
@@ -40,6 +41,7 @@ updated: "2026-12-10"
 - 2026-12-06: The day's three TOP 10 lists were delivered in the main chat, with members and rankings unchanged; the WeChat push failed on the expired credential. These were the last daily lists.
 - 2026-12-07 00:33: Nakamura changed the GitHub skill lists to weekly: the short-video / voiceover list is cut, the two remaining lists go out every Thursday at 12:00, the first weekly issue is Thursday 2026-12-10 at 12:00, and there are no lists 2026-12-07 to 2026-12-09. The scheduled task was changed to weekly Thursday 12:00 and retitled “GitHub skill 每周榜单”; 大佬G's office review changes from a daily post to a weekly post, using the rolling 4-week mean.
 - 2026-12-10: The first weekly issue of the two remaining TOP 10 lists was delivered at 12:00 in the main chat, led by mattpocock/skills on both lists; the WeChat push failed on the expired credential and was pending a credential refresh.
+- 2026-12-12: Nakamura approved adding unitreerobotics/unitree_robotskills to the weekly report's fixed watch list ("加，周报末尾报它的技能数和 Star 变化"), after Peanut corrected that morning's embodied-intelligence item against the repo README (17 skills / 15 task kinds, 129 stars, 6 R1-D household skills still pending end-to-end hardware validation) and proposed tracking it at the end of the Thursday report without a TOP 10 slot. The first watch section is due in the Thursday 2026-12-17 issue, against the 2026-12-12 baseline.
 
 ## The relationship
 - Virtual goal-character: 大佬G carries one of Nakamura's standing goals, delivering a scheduled briefing rather than taking delegated work by name.
@@ -53,6 +55,6 @@ updated: "2026-12-10"
 - [ ] WeChat re-send of the 2026-12-06 daily lists, pending Nakamura refreshing the credential by sending the WeChat bot any message.
 - [x] First weekly issue of the two remaining TOP 10 lists, delivered Thursday 2026-12-10 at 12:00 in the main chat.
 - [ ] WeChat re-send of the first weekly issue (2026-12-10), pending Nakamura refreshing the credential by sending the WeChat bot any message.
-- [ ] Next weekly issue of the two remaining TOP 10 lists, due Thursday 2026-12-17 at 12:00.
+- [ ] Next weekly issue of the two remaining TOP 10 lists, due Thursday 2026-12-17 at 12:00, with the first Unitree RobotSkills watch section at the end (Star count, weekly change, and skill-count change against the 2026-12-12 baseline of 129 stars and 17 skills).
 
 ## Strengthening
