@@ -1,8 +1,8 @@
 ---
 display_name: "虚拟队友"
 summary: "Nakamura's virtual team in the AI 3D office — 克劳德, 幻灯仔, and 方案哥 plus nine goal-characters — who work for him through Peanut."
-rank: 1
-updated: "2026-11-22"
+rank: "1"
+updated: "2026-12-13"
 ---
 
 # 虚拟队友
@@ -21,14 +21,14 @@ updated: "2026-11-22"
 - [幻灯仔](../people/a-ying.md): PPT authoring teammate; turns content into slides, structure, layout, and speaker notes.
 - [方案哥](../people/a-wen.md): Word proposal-writing teammate; writes Word schemes and briefing materials in the V8 format, conclusion-first and boss/customer-safe.
 - [好记星](../people/a-ji.md): 随心记 goal-character; keeps Nakamura's saved articles and sends a weekly knowledge briefing every Friday at 19:00.
-- [大佬G](../people/a-bang.md): GitHub 每日榜单 goal-character; sends three Agent Skills TOP 10 lists every day at 09:30.
+- [大佬G](../people/a-bang.md): GitHub Agent Skills goal-character; since 2026-12-07 sends two TOP 10 lists weekly, every Thursday at 12:00 (by total Stars and by past-week Star increase), with a Unitree RobotSkills watch section added 2026-12-12.
 - [A讯仔](../people/a-xun.md): 每周 AI 大事 goal-character; sends a weekly AI major-events roundup every Friday at 12:00.
 - [DoinB](../people/a-geng.md): 抖音每日热梗 goal-character; sends the Douyin hot-memes TOP 20 every day at 09:30.
 - [贾维斯](../people/jia-wei-si.md): 每日具身智能新动向 goal-character; sends new scenes, products, services, and financing news every day at 10:00.
 - [经济哥](../people/jing-ji-ge.md): 每周中国经济新动向 goal-character; sends a China-economy roundup drawn only from eight named banks every Wednesday at 12:00.
 - [Bengji](../people/bengji.md): 每周本体论研究动向 goal-character; sends a weekly ontology research roundup every Friday at 18:00.
-- [吃书匠](../people/chi-shu-jiang.md): 5-day fast reading goal-character; sends a daily book-splitting note every weekday at 07:00, one book per week, for toolbooks and practical books only since 2026-11-20.
-- [古典老师](../people/gu-dian-lao-shi.md): 每日古典精华研读 goal-character; sends 5 carefully studied classical essences every day at 18:00, studying 《盐铁论》 first in chapter order from 2026-11-21.
+- [吃书匠](../people/chi-shu-jiang.md): book-reading goal-character; since 2026-12-07 re-reading 《小岛经济学》 then 《枪炮、病菌与钢铁》 in depth over 6 weeks, with a daily note at 07:00.
+- [古典老师](../people/gu-dian-lao-shi.md): 每日古典精华研读 goal-character; sends 5 carefully studied classical essences every day at 18:00; 《盐铁论》 finished 2026-12-04 and 《韩非子》 chosen by Nakamura on 2026-12-09.
 - Peanut (the assistant): chief secretary in the 3D office; dispatches tasks to the teammates when Nakamura names one, and returns their results to him.
 
 ## Dynamics
@@ -62,19 +62,21 @@ updated: "2026-11-22"
 - 2026-11-21: The daily lists (DoinB's Douyin TOP 20 and 大佬G's GitHub TOP 10) were delivered in the main chat and pushed to WeChat with delivery confirmed. 贾维斯 delivered his eighth daily embodied-intelligence issue at 10:00 (one reported financing item, no verifiable new scene, product, or service); its WeChat push first failed on an expired credential and was re-sent the same afternoon with delivery confirmed. 古典老师 delivered his second issue at 18:00, the first under the 《盐铁论》-first order, in the main chat and pushed to WeChat with delivery confirmed.
 - 2026-11-22: The daily lists and 贾维斯's ninth daily embodied-intelligence issue (no verifiable new item in any category) were delivered in the main chat and pushed to WeChat with delivery confirmed. 古典老师's third issue and 吃书匠's 《小岛经济学》 pre-read letter were delivered in the main chat in the evening; both WeChat pushes first failed on an expired credential and were re-sent the same evening, after the credential refresh, with delivery confirmed.
 - 2026-11-22: Peanut sent Nakamura the next week's schedule (2026-11-23 to 2026-11-27) and proposed closing out the office review: the 2026-11-13 summary and the 2026-11-20 period both with no promotion or demotion (for the 2026-11-20 period, the only score recorded in chat is 贾维斯's 1 for the 2026-11-15 issue, still in his 2-week no-demotion protection, reminder only), each awaiting Nakamura's confirmation ("好，按这个记") to be recorded; if he had already scored in the office page, Peanut would recount. The client senior-visit素材库 V6 (cover + 56 pages) was also flagged for his review when he has time, not urgent.
+- 2026-12-13: At Nakamura's request Peanut made a one-page comparison table of the 13 seats, classifying only Peanut and 好记星 as meta-work and the other 11 as output, and suggesting DoinB's and 贾维斯's daily reports switch to exception-only while 吃书匠's and 古典老师's stay full-text. Peanut stated no scheduled task had been changed and offered to apply exception-only pushes to DoinB, 贾维斯, and 大佬G next; Nakamura had not decided in this window.
 
 ## Themes
 - Coding work through 克劳德, including Nakamura's Codex projects, now synced to his GitHub repo Codex_Space.
 - PPTs through 幻灯仔.
 - Word schemes and briefing materials through 方案哥, including the AI property pilot proposal in the V8 format.
-- The four scheduled briefings: the weekly 随心记 knowledge briefing (好记星), the daily GitHub TOP 10 (大佬G), the weekly AI major events (A讯仔), and the daily Douyin memes TOP 20 (DoinB).
-- The two newer scheduled briefings: the daily embodied-intelligence trends (贾维斯) and the weekly China-economy trends (经济哥).
-- The newest scheduled briefing: the weekly ontology research trends (Bengji), every Friday at 18:00.
-- The newest scheduled briefing: the 5-day fast reading notes (吃书匠), every weekday at 07:00, starting with 《盐铁论》 on Monday 2026-11-16.
-- The newest scheduled briefing: the daily classical-essence study (古典老师), every day at 18:00, starting Friday 2026-11-20 and studying 《盐铁论》 first from 2026-11-21.
+- The scheduled briefings: the weekly 随心记 knowledge briefing （好记星）, the weekly GitHub Agent Skills TOP 10 lists （大佬G, Thursdays 12:00 since 2026-12-07), the weekly AI major events (A讯仔), and the daily Douyin memes TOP 20 (DoinB).
+- The daily embodied-intelligence trends （贾维斯） and the weekly China-economy trends （经济哥）.
+- The weekly ontology research trends (Bengji), every Friday at 18:00.
+- The book re-reading notes （吃书匠）: 《小岛经济学》 then 《枪炮、病菌与钢铁》 in depth over 6 weeks from 2026-12-07, daily at 07:00.
+- The daily classical-essence study （古典老师）, every day at 18:00; 《盐铁论》 finished 2026-12-04, 《韩非子》 from 2026-12-09.
 
 ## Open threads
 - [ ] Nakamura to give 好记星 a score for her 2026-11-13 随心记 briefing, if he chooses to (asked 2026-11-13; unanswered at the end of the window).
 - [ ] Nakamura to decide whether to make the Friday 20:00 office review a scheduled task (proposed 2026-11-13).
 - [x] Nakamura to name the next 5-day fast-reading book (toolbooks and practical books only) for 吃书匠, due Sat/Sun 2026-11-21/22 — named 2026-11-21: 《小岛经济学》, reading week 2026-11-23 to 2026-11-27.
 - [ ] Nakamura to confirm the office-review close-out proposed 2026-11-22: the 2026-11-13 summary and the 2026-11-20 period both recorded with no promotion or demotion (for the 2026-11-20 period, the only score recorded in chat is 贾维斯's 1 for the 2026-11-15 issue, in his 2-week no-demotion protection, reminder only); if he scored in the office page instead, Peanut to recount.
+- [ ] Nakamura to decide whether DoinB, 贾维斯, and 大佬G switch to exception-only pushes, as proposed 2026-12-13; no scheduled task changed yet.

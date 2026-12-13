@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>13 席对照表：产出与元工作</title>
+<style>
+@page { size: A4 landscape; margin: 10mm 12mm 8mm; }
+* { box-sizing: border-box; }
+body {
+  font-family: "Noto Sans CJK SC", sans-serif;
+  color: #202124;
+  margin: 0;
+  font-size: 9.2pt;
+  line-height: 1.42;
+}
+header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2.2pt solid #c15f3c; padding-bottom: 3.2mm; margin-bottom: 3.6mm; }
+h1 { font-size: 19pt; margin: 0; line-height: 1.2; }
+.subtitle { color: #5f6368; font-size: 9.5pt; margin-top: 1.2mm; }
+.date { color: #80868b; font-size: 8.5pt; white-space: nowrap; }
+.principle {
+  background: #faf3ef; border-left: 3pt solid #c15f3c;
+  padding: 2.6mm 3.5mm; margin-bottom: 3.6mm; color: #4a3428;
+}
+.principle b { color: #9c4520; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th {
+  background: #2f3437; color: #fff; text-align: left;
+  padding: 2mm 2.4mm; font-size: 8.8pt; font-weight: 700;
+}
+td { padding: 1.42mm 2.4mm; border-bottom: .55pt solid #e3e5e7; vertical-align: top; }
+tr:nth-child(even) td { background: #fafafa; }
+.seat { font-weight: 700; white-space: nowrap; }
+.tag { display: inline-block; border-radius: 999px; padding: .35mm 2mm; font-size: 8pt; white-space: nowrap; }
+.meta { background: #e8def8; color: #4a2c82; }
+.output { background: #e6f0e6; color: #245c2e; }
+.sense { background: #fff1d6; color: #7a4a00; }
+.learn { background: #dcecf7; color: #174a6b; }
+.read { font-weight: 700; white-space: nowrap; }
+.exception { color: #b3261e; }
+.summary { color: #8a5a00; }
+.full { color: #174a6b; }
+.accept { color: #245c2e; }
+.verdict {
+  display: flex; gap: 3mm; margin-top: 3mm;
+}
+.card { flex: 1; border: .8pt solid #ddd; border-radius: 2.5mm; padding: 2.4mm 3.2mm; background: #fff; }
+.card h2 { font-size: 10pt; margin: 0 0 1.4mm; }
+.card p { margin: 0; color: #444; }
+.card.red { border-top: 2.4pt solid #b3261e; }
+.card.blue { border-top: 2.4pt solid #2b6ea6; }
+.card.purple { border-top: 2.4pt solid #6b4fa1; }
+footer { color: #80868b; font-size: 8pt; margin-top: 2.4mm; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>13 席对照表：产出与元工作</h1>
+    <div class="subtitle">产出岗交成品或信号，元工作岗交可见性；你的注意力只花在断事、验收和学习上。</div>
+  </div>
+  <div class="date">2026-12-13 · Peanut 整理</div>
+</header>
+
+<div class="principle">
+  <b>一句话结论：</b>13 席里元工作只有 2 席（Peanut、好记星），其余 11 席都在产出。瓶颈不在席位不够，而在感知型日报默认要求你读全文。
+  日报 4 份中，<b>2 份改“只报异常”</b>（DoinB、贾维斯），<b>2 份保留全文</b>（吃书匠、古典老师——那是学习，不是监控）。
+</div>
+
+<table>
+  <colgroup>
+    <col style="width:11%"><col style="width:16%"><col style="width:25%"><col style="width:15%"><col style="width:33%">
+  </colgroup>
+  <thead>
+    <tr><th>席位</th><th>类型</th><th>节奏 / 交付</th><th>建议读法</th><th>触发读全文 / 找你的条件</th></tr>
+  </thead>
+  <tbody>
+    <tr><td class="seat">Peanut</td><td><span class="tag meta">元工作 · 调度考核</span></td><td>随时；周五 20:00 考核汇总</td><td class="read exception">只看裁决项</td><td>冲突、失败、需要你拍板时才找你；其余自己收口</td></tr>
+    <tr><td class="seat">好记星</td><td><span class="tag meta">元工作 · 记忆</span></td><td>周五 19:00 随心记简报</td><td class="read summary">摘要优先</td><td>与当前项目强相关、能直接复用时再读全文</td></tr>
+
+    <tr><td class="seat">克劳德</td><td><span class="tag output">产出 · 代码</span></td><td>按需派活</td><td class="read accept">只验收</td><td>测试失败、架构分歧、上线或合并前</td></tr>
+    <tr><td class="seat">幻灯仔</td><td><span class="tag output">产出 · PPT</span></td><td>按需派活</td><td class="read accept">只验收</td><td>大纲定稿、对外汇报前</td></tr>
+    <tr><td class="seat">方案哥</td><td><span class="tag output">产出 · Word 方案</span></td><td>按需派活</td><td class="read accept">只验收</td><td>关键数字、承诺口径、对外发送前</td></tr>
+
+    <tr><td class="seat">DoinB</td><td><span class="tag sense">产出 · 感知</span></td><td>每日 09:30 抖音梗 TOP 20</td><td class="read exception">只报异常 ★</td><td>新梗簇出现、热度破阈值、连续霸榜；周五再看一周全榜</td></tr>
+    <tr><td class="seat">贾维斯</td><td><span class="tag sense">产出 · 感知</span></td><td>每日 10:00 具身智能日报</td><td class="read exception">只报异常 ★★</td><td>新产品落地、大额融资、政策标准、新场景；无事只报一句</td></tr>
+    <tr><td class="seat">大佬G</td><td><span class="tag sense">产出 · 感知</span></td><td>周四 12:00 GitHub 双 TOP 10</td><td class="read exception">只报异常 ★</td><td>新项目入榜、周增异常、Unitree 技能数或 Star 异动</td></tr>
+    <tr><td class="seat">A讯仔</td><td><span class="tag sense">产出 · 感知</span></td><td>周五 12:00 每周 AI 大事</td><td class="read summary">摘要优先</td><td>重要模型发布、新商业模式成立、厂商上市级事件</td></tr>
+    <tr><td class="seat">经济哥</td><td><span class="tag sense">产出 · 感知</span></td><td>周三 12:00 中国经济周报</td><td class="read summary">摘要优先</td><td>多家机构同向修正预测、政策出现转向信号</td></tr>
+    <tr><td class="seat">Bengji</td><td><span class="tag sense">产出 · 感知</span></td><td>周五 18:00 本体论周报</td><td class="read summary">摘要优先</td><td>新标准、新工具、能直接落地的框架或案例</td></tr>
+
+    <tr><td class="seat">吃书匠</td><td><span class="tag learn">产出 · 学习</span></td><td>工作日 07:00 精读笔记</td><td class="read full">保留全文</td><td>忙时先读金句和“读后一问”，全文周末补——精读不能只报异常</td></tr>
+    <tr><td class="seat">古典老师</td><td><span class="tag learn">产出 · 学习</span></td><td>每日 18:00 古典精华 5 条</td><td class="read full">保留全文</td><td>忙时先读原文与释义，点评后补——这是修身，不是监控</td></tr>
+  </tbody>
+</table>
+
+<div class="verdict">
+  <div class="card red">
+    <h2>改只报异常：3 席</h2>
+    <p>DoinB、贾维斯、大佬G。平时只推异常信号和一句话结论，全榜留档可查，不再默认占你的阅读时间。</p>
+  </div>
+  <div class="card blue">
+    <h2>保留全文：2 席</h2>
+    <p>吃书匠、古典老师。学习型产出的价值在过程本身，压成异常通报就等于没读。</p>
+  </div>
+  <div class="card purple">
+    <h2>元工作补强：Peanut</h2>
+    <p>周五考核汇总时附一页“本周异常清单”：谁触发了阈值、谁无事、谁需要你裁决。你只断事，不巡逻。</p>
+  </div>
+</div>
+
+<footer>注：本表是建议，未改动任何现有定时任务。确认后，再逐项调整 DoinB、贾维斯、大佬G 的推送格式。</footer>
+</body>
+</html>
