@@ -2,7 +2,7 @@
 display_name: "虚拟队友"
 summary: "Nakamura's virtual team in the AI 3D office — 克劳德, 幻灯仔, and 方案哥 plus nine goal-characters — who work for him through Peanut."
 rank: "1"
-updated: 2026-12-15
+updated: 2026-12-19
 ---
 
 # 虚拟队友
@@ -10,7 +10,6 @@ updated: 2026-12-15
 ## Purpose
 - Nakamura's thirteen-seat AI 3D office, built 2026-11-12 to 2026-11-20: Peanut as chief secretary dispatching work, three on-demand teammates （克劳德 coding, 幻灯仔 PPTs, 方案哥 Word proposals), and nine goal-characters carrying his standing scheduled briefings so he can see each one's status and deliveries.
 - The team exists to carry out Nakamura's work in defined roles, rather than as a social circle.
-- Since 2026-12-15 the nine goal-characters' reports also feed a weekly growth-memory distillation on Nakamura's local Mac (Obsidian), so other agents he uses can draw on concrete accumulated knowledge by role.
 
 ## Members
 - [克劳德](../people/a-ma.md): programming teammate, Codex-powered; writes and changes code, fixes bugs, runs tests, and does code review.
@@ -23,7 +22,7 @@ updated: 2026-12-15
 - [贾维斯](../people/jia-wei-si.md): 每日具身智能新动向 goal-character; sends new scenes, products, services, and financing news every day at 10:00.
 - [经济哥](../people/jing-ji-ge.md): 每周中国经济新动向 goal-character; sends a China-economy roundup drawn only from eight named banks every Wednesday at 12:00.
 - [Bengji](../people/bengji.md): 每周本体论研究动向 goal-character; sends a weekly ontology research roundup every Friday at 18:00.
-- [吃书匠](../people/chi-shu-jiang.md): book-reading goal-character; since 2026-12-07 re-reading 《小岛经济学》 then 《枪炮、病菌与钢铁》 in depth over 6 weeks, with a daily note at 07:00.
+- [吃书匠](../people/chi-shu-jiang.md): book-reading goal-character; 《小岛经济学》 re-read finished 2026-12-18, 《枪炮、病菌与钢铁》 re-read from 2026-12-21, with a daily note at 07:00.
 - [古典老师](../people/gu-dian-lao-shi.md): 每日古典精华研读 goal-character; sends 5 carefully studied classical essences every day at 18:00; 《盐铁论》 finished 2026-12-04 and 《韩非子》 chosen by Nakamura on 2026-12-09.
 - Peanut (the assistant): chief secretary in the 3D office; dispatches tasks to the teammates when Nakamura names one, and returns their results to him.
 
@@ -31,16 +30,16 @@ updated: 2026-12-15
 - Nakamura names a teammate in the main chat, and Peanut passes the work to that teammate in its role. Names, looks and roles are provisional; Nakamura can rename or change them anytime. New members start on standby without overwriting existing members' status or tasks.
 - Office ranks (Qing nine-rank system, set 2026-11-13): Peanut is 正一品 殿阁大学士 and stays there; all twelve others start at 从九品. Each member's function-based office is their home post, shown separately from rank until promotion reaches the office's grade. Home posts are on each member's page.
 - Office review (set 2026-11-13): Nakamura scores every task 1–5 （准 35%, 准时 25%, 全 20%, 好用 20%); daily posts use the week's mean, weekly and ad-hoc posts a rolling 4-week mean. Promote one grade at a composite of 4.5 or higher with no score below 3; demote below 3.0 or on a score of 1. New joiners and the newly promoted have 2-week no-demotion protection; taskless weeks are skipped. Peanut tallies and proposes Fridays 20:00 and does not grade herself; Nakamura decides.
-- WeChat delivery rule (from 2026-11-13, after silent failures on an expired credential): after every proactive push, verify a new message_id before reporting it sent; if absent, say so and re-send after Nakamura refreshes the credential. The 8-item backlog was cleared and verified on 2026-12-15.
+- WeChat delivery rule (from 2026-11-13, after silent failures on an expired credential): after every proactive push, verify a new message_id before reporting it sent; if absent, say so and re-send after Nakamura refreshes the credential. Current state: the credential expired again after the 2026-12-17 07:00 book note and was still expired on 2026-12-19 morning, with a 10-item backlog through 2026-12-18 (2026-12-17 Douyin, embodied, GitHub and 古典老师， plus 2026-12-18 book Day 10, Douyin, embodied, AI major-events, 古典老师 and ontology weekly) and the 2026-12-19 Douyin list also unpushed; earlier backlogs cleared on 2026-12-15 and again on 2026-12-16 after Nakamura sent “，收到”.
 - 克劳德, 幻灯仔 and 方案哥 sync finished work automatically to Nakamura's Codex_Space GitHub repo and report once synced or on failure (rule set 2026-11-13).
 - Growth memory (set 2026-12-15): Mondays 19:00 Asia/Shanghai, first run 2026-12-21, the past week's role reports are distilled into concrete reusable knowledge in Nakamura's local Obsidian vault — rules or scope alone do not count, after he found the first baseline thin and it was backfilled the same day with dated, sourced knowledge from 2026-11-12 to 2026-12-15. Weekly updates change only what changed: additions and in-place updates with date and old→new value, no blind stacking, unchanged content not rewritten. Routing: technical-solution / technology-selection work draws on 大佬G; industry / scenario solutions on A讯仔, 贾维斯, 经济哥, Bengji, 好记星; architecture design and brainstorming on 经济哥, 好记星, 吃书匠, 古典老师. DoinB has a role file but no named route.
 
 ## Themes
 - Coding through 克劳德, PPTs through 幻灯仔, Word schemes through 方案哥 in the V8 conclusion-first format.
 - Scheduled briefings: DoinB daily 09:30, 贾维斯 daily 10:00, 吃书匠 weekdays 07:00, 古典老师 daily 18:00, 大佬G Thursdays 12:00, 经济哥 Wednesdays 12:00, A讯仔 Fridays 12:00, Bengji Fridays 18:00, 好记星 Fridays 19:00.
-- Weekly growth-memory distillation of the nine goal-characters' accumulated knowledge, routed by use and updated only where it changed.
 
 ## Open threads
+- [ ] When Nakamura next messages the WeChat bot and refreshes the credential, re-send the backlogged reports and verify each by a new delivery record before claiming delivery.
 - [ ] Nakamura to decide whether DoinB, 贾维斯 and 大佬G switch to exception-only pushes, as proposed 2026-12-13; no scheduled task changed yet.
 - [ ] First weekly growth-memory update, due Monday 2026-12-21 at 19:00, under the only-what-changed rule.
 - [ ] Nakamura to decide whether the Friday 20:00 office review becomes a fixed scheduled task (proposed 2026-11-13), and to confirm the 2026-11-13 / 2026-11-20 review close-outs with no promotion or demotion (proposed 2026-11-22).

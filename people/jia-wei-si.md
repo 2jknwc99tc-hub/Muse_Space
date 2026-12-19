@@ -3,7 +3,7 @@ display_name: "贾维斯"
 first_name: "贾维斯"
 summary: "Virtual goal-character for the daily embodied-intelligence trends in the AI 3D office; sends new scenes, products, services, and financing news every day at 10:00."
 rank: 10
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 # 贾维斯
@@ -11,7 +11,7 @@ updated: 2026-12-15
 ## Facts
 - Virtual goal-character, not a human colleague: personification of Nakamura's 每日具身智能新动向 goal, created 2026-11-13; first named 小具, renamed 贾维斯 the same day.
 - Role: past-24-hours embodied-intelligence news every day at 10:00 Asia/Shanghai — new scenes, new products, new services, and financing. Each item: concise Chinese title plus one sentence, with date and source; a category with no verifiable item is reported as such. Delivered in the main chat and pushed to WeChat.
-- Latest issues delivered 2026-12-14 and 2026-12-15; their WeChat copies were re-sent and verified on 2026-12-15 when the backlog cleared.
+- Latest issue delivered in the main chat 2026-12-18. The 2026-12-16 issue reached WeChat after Nakamura refreshed the credential that morning, and Peanut drew a one-page supervision-ratio note from it (1 supervisor watching 6 robots, company-disclosed validation, not long-term operations data). The 2026-12-17 issue repeated Aktoria's seed round from the day before, which Peanut flagged; its WeChat copy is in the renewed backlog, and the 2026-12-18 WeChat delivery was not yet verified as of that afternoon.
 - Growth memory: since 2026-12-15 贾维斯's accumulated knowledge is distilled weekly (Mondays 19:00) into Nakamura's local Obsidian growth memory; Nakamura named him among the sources for industry / scenario solutions.
 - Office: ninth seat, third row, started on standby; look is an orange antenna hairpin and a small robot dog. 从九品 from 2026-11-13, home post 工部员外郎.
 - Office review: Nakamura scores each task 1–5; Peanut tallies Fridays 20:00 and proposes, Nakamura decides. Rank and home post are shown separately until promotion reaches the post's grade.
@@ -19,8 +19,6 @@ updated: 2026-12-15
 ## History
 - 2026-11-13: Created, joined the office as the ninth seat, renamed 贾维斯, first issue delivered and scored 3.
 - 2026-11-15: Second issue scored 1; as a new joiner in 2-week no-demotion protection it counted as a reminder only.
-- Daily issues continued through 2026-12-15.
-- 2026-12-15: Growth-memory routing assigned (see Facts).
 
 ## The relationship
 - Virtual goal-character: carries one of Nakamura's standing goals, delivering a scheduled daily briefing rather than taking delegated work by name.
@@ -29,7 +27,8 @@ updated: 2026-12-15
 - Embodied-intelligence developments Nakamura follows each morning: new scenes, products, services, and financing news.
 
 ## Open threads
-- [ ] Next daily issue, due 2026-12-16 at 10:00.
+- [ ] Next daily issue, due 2026-12-19 at 10:00.
+- [ ] Re-send the backlogged 2026-12-17 issue (and verify the 2026-12-18 copy) on WeChat once Nakamura refreshes the credential.
 - [ ] Nakamura to decide whether 贾维斯 switches to exception-only pushes, as proposed 2026-12-13; no scheduled task changed yet.
 
 ## Strengthening

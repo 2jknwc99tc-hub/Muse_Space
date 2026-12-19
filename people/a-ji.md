@@ -3,7 +3,7 @@ display_name: "好记星"
 first_name: "好记星"
 summary: "Virtual goal-character for 随心记 in the AI 3D office; keeps Nakamura's saved articles and sends a weekly knowledge briefing every Friday at 19:00."
 rank: 6
-updated: 2026-12-15
+updated: 2026-12-19
 ---
 
 # 好记星
@@ -11,15 +11,14 @@ updated: 2026-12-15
 ## Facts
 - Virtual goal-character, not a human colleague: personification of Nakamura's 随心记 goal, created in the AI 3D office expansion on 2026-11-12; renamed from 阿记 on 2026-11-13.
 - Role: keeps the articles Nakamura saves in 随心记, learns and records them, and applies that knowledge when a matching project need arises. Weekly knowledge briefing Fridays 19:00 Beijing time, by default to the 随心记 side chat unless Nakamura asks for a WeChat push.
-- Standing: 34 articles recorded. Fifth briefing delivered 2026-12-11 covering articles 29–33. Article 34, on Open Ontologies and evidence chains for ontology reasoning, was sent by Nakamura and recorded 2026-12-15 toward the 2026-12-18 briefing; a one-page mapping to his products was prepared the same day.
+- Standing: 38 articles recorded. Nakamura sent articles 36 《Databricks Unity Ontology》 (2026-12-18), 37 《本体不是知识图谱：美团让 Agent 看懂业务数据》 (2026-12-18) and 38 《七家巨头八个月扎堆发布「本体」》 (early 2026-12-19), all recorded and counting toward the 2026-12-25 briefing. On 2026-12-18 Nakamura chose “只借话术” for article 34; Peanut wrote the one-page three-verdict proposal from it.
 - Growth memory: since 2026-12-15 好记星's accumulated knowledge is distilled weekly (Mondays 19:00) into Nakamura's local Obsidian growth memory; Nakamura named her among the sources for industry / scenario solutions and for solution-architecture design and brainstorming.
 - Office: seat in the AI 3D office, started on standby; 从九品 from 2026-11-13, home post 翰林院编修.
 - Office review: Nakamura scores each task 1–5; Peanut tallies Fridays 20:00 and proposes, Nakamura decides. Rank and home post are shown separately until promotion reaches the post's grade.
 
 ## History
 - 2026-11-12: Joined the office as the 随心记 character; 2026-11-13 renamed 好记星, first briefing covering articles 1–10.
-- 2026-11-20, 2026-11-27, 2026-12-04, 2026-12-11: Weekly briefings delivered, covering articles 11–23, 24–27, 28, and 29–33 respectively.
-- 2026-12-15: Article 34 recorded; growth-memory routing assigned (see Facts).
+- 2026-11-20, 2026-11-27, 2026-12-04, 2026-12-11, 2026-12-18: Weekly briefings delivered, covering articles 11–23, 24–27, 28, 29–33, and 34–35 respectively.
 
 ## The relationship
 - Virtual goal-character: carries one of Nakamura's standing goals rather than taking delegated work by name.
@@ -29,8 +28,9 @@ updated: 2026-12-15
 - The articles Nakamura saves in 随心记 and the knowledge in them.
 
 ## Open threads
-- [ ] Next weekly briefing, due Friday 2026-12-18 at 19:00, including article 34.
-- [ ] Nakamura to choose how to use the Open Ontologies one-page mapping: borrow the wording into a one-page proposal, trial the inference-to-certificate-to-tamper-rejection flow, or leave it to the Friday briefing.
+- [ ] Weekly briefing due Friday 2026-12-25 at 19:00, covering articles 36–38 so far.
+- [ ] Nakamura to review the three-verdict one-page proposal; if the wording works, 方案哥 merges it into the agent-platform proposal's trust chapter.
+- [ ] Peanut's 2026-12-17 security-audit merge offer and 2026-12-18 Databricks Unity Ontology line offer remain unanswered; the 2026-12-18 briefing was delivered without a decision — leave both resting, do not stack another ask.
 
 ## Strengthening
 

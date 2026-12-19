@@ -3,7 +3,7 @@ display_name: "经济哥"
 first_name: "经济哥"
 summary: "Virtual goal-character for the weekly China-economy trends in the AI 3D office; sends a roundup drawn only from eight named banks every Wednesday at 12:00."
 rank: 11
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 # 经济哥
@@ -11,15 +11,14 @@ updated: 2026-12-15
 ## Facts
 - Virtual goal-character, not a human colleague: personification of Nakamura's 每周中国经济新动向 goal, created 2026-11-13; first named 阿经, renamed 经济哥 the same day.
 - Role: weekly China-economy trends roundup Wednesdays 12:00 Asia/Shanghai, drawn only from the eight banks Nakamura named — Goldman Sachs, Morgan Stanley, J.P. Morgan, Citi, Bank of America, Barclays, UBS, Deutsche Bank. Their full research is mostly paywalled, so a bank with no publicly verifiable view in a week is reported as such, never invented. Delivered in the main chat and pushed to WeChat.
-- Four issues delivered by 2026-12-09.
+- Latest issue delivered 2026-12-16 (window 2026-12-09 to 2026-12-16) and verified on WeChat that day.
 - Growth memory: since 2026-12-15 经济哥's accumulated knowledge is distilled weekly (Mondays 19:00) into Nakamura's local Obsidian growth memory; Nakamura named him among the sources for industry / scenario solutions and for solution-architecture design and brainstorming.
 - Office: tenth seat, third row, started on standby; look is a gold headband and dark blue suit. 从九品 from 2026-11-13, home post 户部侍郎.
 - Office review: Nakamura scores each task 1–5; Peanut tallies Fridays 20:00 and proposes, Nakamura decides. Rank and home post are shown separately until promotion reaches the post's grade.
 
 ## History
 - 2026-11-13: Created and joined the office as the tenth seat; renamed 经济哥.
-- 2026-11-18: First issue delivered; weekly issues continued through 2026-12-09.
-- 2026-12-15: Growth-memory routing assigned (see Facts).
+- 2026-11-18: First issue delivered.
 
 ## The relationship
 - Virtual goal-character: carries one of Nakamura's standing goals, delivering a scheduled weekly briefing rather than taking delegated work by name.
@@ -28,7 +27,7 @@ updated: 2026-12-15
 - Chinese-economy trends as seen by the eight named banks, which Nakamura follows each week.
 
 ## Open threads
-- [ ] Next weekly issue, due Wednesday 2026-12-16 at 12:00.
+- [ ] Next weekly issue, due Wednesday 2026-12-23 at 12:00.
 
 ## Strengthening
 
