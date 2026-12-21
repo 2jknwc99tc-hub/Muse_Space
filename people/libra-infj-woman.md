@@ -2,7 +2,7 @@
 display_name: "天秤座 INFJ 女生"
 summary: "Woman Nakamura is pursuing; they have shared several meals, she knows he is pursuing her, and she is willing to get to know each other mutually."
 rank: "1"
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 # 天秤座 INFJ 女生
@@ -11,8 +11,7 @@ updated: 2026-12-15
 - Libra (天秤座), INFJ, as Nakamura described her; INFJ is nicknamed “绿老头” in Chinese MBTI slang, per Nakamura 2026-12-11. Her name has not been given.
 - Nakamura is pursuing her; she knows it, they have eaten together several times, and she is willing to try getting to know each other mutually (Nakamura, 2026-11-17).
 - Last evidenced reply from her: 2026-12-11 around 01:00, a reciprocal keep-warm reply to his cold-snap opener.
-- On 2026-12-14 evening Nakamura was in Ningde on a business trip and she was in Beijing on a business trip; they had not chatted yet that day.
-- As of 2026-12-15 evening she had not yet replied to his previous day's message, and he still wanted to continue that day. She had previously told him she would return from Beijing the week after next （下下周回）.
+- In mid-December 2026 both were travelling separately for work (he in Ningde, she in Beijing); she had told him she would return from Beijing the week after next （下下周回）.
 
 ## History
 - 2026-11-17: Nakamura asked how to start daily chats with her and described their standing (see Facts). Three opening lines were drafted, one referring to a dish she had ordered, with the dish names left blank.
@@ -22,6 +21,7 @@ updated: 2026-12-15
 - 2026-12-11 evening: He watched Les Misérables, was most moved by the bishop's gift of the candlesticks to Valjean, and sent her his reflection plus a joke on her “绿老头” nickname, both in his own words.
 - 2026-12-14 evening: Both travelling separately (Ningde / Beijing), no chat yet that day; he wanted a caring opener.
 - 2026-12-15 evening: No reply yet to the previous day's message; he drafted a brief caring message from Ningde wishing her rest in Beijing, which Peanut lightly polished. Whether he sent it is not evidenced.
+- 2026-12-21 ~00:37: Nakamura said they have not seen each other for several weeks and he misses her a bit, and asked how to express that euphemistically.
 
 ## The relationship
 - Early getting-to-know-each-other stage, past first meetings, with no labelled relationship. She knows his intent and is open to mutual acquaintance, as Nakamura described it on 2026-11-17.
@@ -33,6 +33,6 @@ updated: 2026-12-15
 
 ## Open threads
 - [ ] Getting to know each other mutually, ongoing since 2026-11-17; she is willing to try.
-- [ ] Waiting for her reply while she is in Beijing and he is in Ningde, as of 2026-12-15 evening; a brief caring follow-up was drafted and polished that evening, with no evidence yet that he sent it.
+- [ ] Peanut suggested a subtle “想起你” line on 2026-12-21 ~00:37 for Nakamura to send later that day; no evidence yet that he sent it or that she replied.
 
 ## Strengthening

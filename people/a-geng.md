@@ -4,7 +4,7 @@ first_name: "DoinB"
 nickname: "DoinB"
 summary: "Virtual goal-character for the Douyin daily memes TOP 20 in the AI 3D office; sends the hot-memes list every day at 09:30."
 rank: 9
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # DoinB
@@ -13,7 +13,7 @@ updated: 2026-12-19
 - Virtual goal-character, not a human colleague: personification of Nakamura's 抖音每日热梗 goal, created in the AI 3D office expansion on 2026-11-12; renamed from 阿梗 on 2026-11-13.
 - Role: China Douyin hot memes, popular elements and topics TOP 20 every day at 09:30 Asia/Shanghai — not the news hot-search list. Each entry has a one-sentence Chinese explanation, origin marked unverified when it cannot be verified. Delivered in the main chat and pushed to WeChat.
 - Michael大麦哥 and 9妹 were scope examples only, not targets to track or verify.
-- Latest list generated 2026-12-19; its WeChat push failed on the expired credential, as did the 2026-12-17 and 2026-12-18 copies (all in the backlog). The 2026-12-16 list had reached WeChat after Nakamura refreshed the credential that morning.
+- Latest list delivered in main chat 2026-12-20; WeChat copies 2026-12-17–20 are in the expired-credential backlog (2026-12-16 reached WeChat). Full-width bracket markers were stripped from the 2026-12-19 summary sentences; the 2026-12-20 plain-worded summaries arrived intact, but the task text is still unamended.
 - Growth memory: since 2026-12-15 DoinB's accumulated knowledge is distilled weekly (Mondays 19:00) into Nakamura's local Obsidian growth memory; he was not named in the three use routes Nakamura specified that day.
 - Office: seat in the AI 3D office, started on standby; 从九品 from 2026-11-13, home post 教坊司奉銮.
 - Office review: Nakamura scores each task 1–5; Peanut tallies Fridays 20:00 and proposes, Nakamura decides. Rank and home post are shown separately until promotion reaches the post's grade.
@@ -28,8 +28,9 @@ updated: 2026-12-19
 - Chinese Douyin memes, popular elements and topics Nakamura follows each morning.
 
 ## Open threads
-- [ ] Next daily TOP 20, due 2026-12-20 at 09:30.
-- [ ] Re-send the backlogged 2026-12-17, 2026-12-18 and 2026-12-19 lists on WeChat and verify each once Nakamura refreshes the credential.
+- [ ] Next daily TOP 20, due 2026-12-21 at 09:30.
+- [ ] Re-send the backlogged 2026-12-17–20 lists on WeChat and verify each once Nakamura refreshes the credential.
+- [ ] Nakamura to decide on Peanut's plain-marker fix for the Douyin task (proposed 2026-12-19, repeated 2026-12-20); unapproved so far.
 - [ ] Nakamura to decide whether DoinB switches to exception-only pushes, as proposed 2026-12-13; no scheduled task changed yet.
 
 ## Strengthening
