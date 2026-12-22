@@ -22,6 +22,7 @@ updated: 2026-12-20
 - 2026-12-14 evening: Both travelling separately (Ningde / Beijing), no chat yet that day; he wanted a caring opener.
 - 2026-12-15 evening: No reply yet to the previous day's message; he drafted a brief caring message from Ningde wishing her rest in Beijing, which Peanut lightly polished. Whether he sent it is not evidenced.
 - 2026-12-21 ~00:37: Nakamura said they have not seen each other for several weeks and he misses her a bit, and asked how to express that euphemistically.
+- 2026-12-22 (evening, Dongzhi): Nakamura wanted a caring message for Winter Solstice, when the custom is to eat dumplings.
 
 ## The relationship
 - Early getting-to-know-each-other stage, past first meetings, with no labelled relationship. She knows his intent and is open to mutual acquaintance, as Nakamura described it on 2026-11-17.

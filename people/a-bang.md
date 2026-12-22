@@ -4,7 +4,7 @@ first_name: "大佬G"
 nickname: "大佬G"
 summary: "Virtual goal-character for the GitHub Agent Skills TOP 10 in the AI 3D office; sends two TOP 10 lists weekly, every Thursday at 12:00, with a Unitree RobotSkills watch section."
 rank: "7"
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # 大佬G
@@ -22,7 +22,7 @@ updated: 2026-12-18
 - 2026-12-06: Last daily lists. On 2026-12-07 Nakamura cut the short-video/voiceover list and moved the two remaining lists to Thursdays 12:00.
 - 2026-12-10: First weekly issue delivered, led by mattpocock/skills on both lists.
 - 2026-12-12: Nakamura approved the Unitree RobotSkills watch section.
-- 2026-12-17: Peanut flagged cloudflare/security-audit-skill (Δ7d #2 in that week's list) as the same producer/verifier separation as 随心记 article 34.
+- 2026-12-17: Weekly issue delivered in main chat; Peanut flagged cloudflare/security-audit-skill (Δ7d #2 in that week's list) as the same producer/verifier separation as 随心记 article 34. Its WeChat copy was re-sent and verified delivered 2026-12-22.
 
 ## The relationship
 - Virtual goal-character: carries one of Nakamura's standing goals, delivering a scheduled briefing rather than taking delegated work by name.
@@ -32,7 +32,7 @@ updated: 2026-12-18
 
 ## Open threads
 - [ ] Next weekly issue, due Thursday 2026-12-24 at 12:00, with the Unitree watch section.
-- [ ] Re-send the 2026-12-17 issue to WeChat and verify delivery once Nakamura refreshes the credential; at the same time verify whether the corrected 2026-12-03, 2026-12-06 and 2026-12-10 lists were ever re-sent.
+- [ ] Verify whether the corrected 2026-12-03, 2026-12-06 and 2026-12-10 lists were ever re-sent to WeChat.
 - [ ] Nakamura to decide whether 大佬G switches to exception-only pushes, as proposed 2026-12-13; no scheduled task changed yet.
 
 ## Strengthening
