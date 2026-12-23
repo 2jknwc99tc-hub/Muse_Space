@@ -4,7 +4,7 @@ first_name: "Bengji"
 nickname: "Bengji"
 summary: "Virtual goal-character for the weekly ontology research trends in the AI 3D office; sends a weekly roundup every Friday at 18:00."
 rank: 12
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 # Bengji
@@ -13,7 +13,7 @@ updated: 2026-12-21
 - Virtual goal-character, not a human colleague: personification of Nakamura's 每周本体论研究动向 goal, created and named by Nakamura on 2026-11-13.
 - Role: weekly ontology research trends roundup Fridays 18:00 Asia/Shanghai — new papers/preprints, frameworks/methods, tools/standards, and applications/cases. Each item: concise Chinese title plus one sentence, with date and source. Delivered in the main chat and pushed to WeChat.
 - Scans include release channels, not only papers, since 2026-11-14 after the first issue missed two tool releases.
-- Sixth issue delivered in the main chat 2026-12-18 (window 2026-12-11 to 2026-12-17); its WeChat copy is first among 11 reports still not verified delivered after the 2026-12-22 partial backlog re-send.
+- Sixth issue delivered in the main chat 2026-12-18 (window 2026-12-11 to 2026-12-17); its WeChat copy is in the 20-item backlog still not verified delivered as of 2026-12-23 evening, and is in the first 9 of Peanut's updated 2026-12-23 value-priority resend proposal.
 - Growth memory: since 2026-12-15 Bengji's accumulated knowledge is distilled weekly (Mondays 19:00) into Nakamura's local Obsidian growth memory; Nakamura named him among the sources for industry / scenario solutions.
 - Office: eleventh seat, third row centre, started on standby; look is dark green hair, round brass-framed glasses, a book with a floating knowledge graph. 从九品 from 2026-11-13, home post 从六品·翰林院修撰. Weekly post, review composite uses the rolling 4-week mean.
 - Office review: Nakamura scores each task 1–5; Peanut tallies Fridays 20:00 and proposes, Nakamura decides. Rank and home post are shown separately until promotion reaches the post's grade.
@@ -31,7 +31,7 @@ updated: 2026-12-21
 
 ## Open threads
 - [ ] Next weekly roundup, due Friday 2026-12-25 at 18:00.
-- [ ] Re-send the 2026-12-18 issue to WeChat and verify delivery once Nakamura refreshes the credential again.
+- [ ] Re-send the 2026-12-18 issue to WeChat and verify delivery once Nakamura decides the backlog resend basis and refreshes the credential again.
 
 ## Strengthening
 

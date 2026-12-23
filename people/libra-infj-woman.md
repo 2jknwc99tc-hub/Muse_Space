@@ -2,7 +2,7 @@
 display_name: "天秤座 INFJ 女生"
 summary: "Woman Nakamura is pursuing; they have shared several meals, she knows he is pursuing her, and she is willing to get to know each other mutually."
 rank: "1"
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 # 天秤座 INFJ 女生
@@ -22,7 +22,7 @@ updated: 2026-12-20
 - 2026-12-14 evening: Both travelling separately (Ningde / Beijing), no chat yet that day; he wanted a caring opener.
 - 2026-12-15 evening: No reply yet to the previous day's message; he drafted a brief caring message from Ningde wishing her rest in Beijing, which Peanut lightly polished. Whether he sent it is not evidenced.
 - 2026-12-21 ~00:37: Nakamura said they have not seen each other for several weeks and he misses her a bit, and asked how to express that euphemistically.
-- 2026-12-22 (evening, Dongzhi): Nakamura wanted a caring message for Winter Solstice, when the custom is to eat dumplings.
+- 2026-12-22 19:00 (Dongzhi / winter solstice): Nakamura asked how to express care when the custom is to eat dumplings; Peanut suggested a “今天冬至，突然想起你” line asking whether she had eaten dumplings in Beijing and telling her to eat something warm and keep her ears from freezing. No evidence he sent it.
 
 ## The relationship
 - Early getting-to-know-each-other stage, past first meetings, with no labelled relationship. She knows his intent and is open to mutual acquaintance, as Nakamura described it on 2026-11-17.
@@ -34,6 +34,6 @@ updated: 2026-12-20
 
 ## Open threads
 - [ ] Getting to know each other mutually, ongoing since 2026-11-17; she is willing to try.
-- [ ] Peanut suggested a subtle “想起你” line on 2026-12-21 ~00:37 for Nakamura to send later that day; no evidence yet that he sent it or that she replied.
+- [ ] Whether Nakamura sent either suggested line — the 2026-12-21 “想起你” line or the 2026-12-22 winter-solstice dumpling line — or she replied is not evidenced.
 
 ## Strengthening

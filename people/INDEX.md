@@ -14,6 +14,6 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **贾维斯** — `~/memory/people/jia-wei-si.md` — Virtual goal-character for the daily embodied-intelligence trends in the AI 3D office; sends new scenes, products, services, and financing news every day at 10:00.
 - **经济哥** — `~/memory/people/jing-ji-ge.md` — Virtual goal-character for the weekly China-economy trends in the AI 3D office; sends a roundup drawn only from eight named banks every Wednesday at 12:00.
 - **Bengji** — `~/memory/people/bengji.md` — Virtual goal-character for the weekly ontology research trends in the AI 3D office; sends a weekly roundup every Friday at 18:00.
-- **吃书匠** — `~/memory/people/chi-shu-jiang.md` — Virtual goal-character for the book-reading goal; 《小岛经济学》 re-read finished 2026-12-18, 《枪炮、病菌与钢铁》 re-read Day 1 delivered 2026-12-21, with a daily note at 07:00.
+- **吃书匠** — `~/memory/people/chi-shu-jiang.md` — Virtual goal-character for the book-reading goal; 《小岛经济学》 re-read finished 2026-12-18, 《枪炮、病菌与钢铁》 re-read Day 3 delivered 2026-12-23, with a daily note at 07:00.
 - **古典老师** — `~/memory/people/gu-dian-lao-shi.md` — Virtual goal-character for daily classical-essence study; 《盐铁论》 finished 2026-12-04, 《韩非子》 chosen 2026-12-09 and in progress.
 - **Eric** — `~/memory/people/eric-lievancool.md` — X creator (@LiEvancool) whose Meta Muse Video posts Nakamura reads and turns into Word documents.
